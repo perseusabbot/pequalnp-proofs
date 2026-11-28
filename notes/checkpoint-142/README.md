@@ -36,7 +36,7 @@ A 14-rectangle cover would have to cover some cell at least three times. Each of
 
 Independently of the search, Lean proves that any cover of size at most 14 with no triply covered cell needs total area at least 420. Write $D_{pq}$ for coverage at a zero cell beyond its first hit, and zero at the other entries. Set $A$ equal to total area and $k$ equal to the number of rectangles. A row-by-row bound gives
 $$A-336+24(21-k) \le 6\sum_p\sqrt{\sum_qD_{pq}^2}.$$
-The proof uses the signed incidence matrix of the posted board and the orthogonal complement of the span of the rectangle row indicators. Applying the scalar inequality $2ax\le x^2+a^2$ and summing gives rational bounds on $\sum_{pq}\binom{D_{pq}}2$. With total area at most 392, 400, 408 or 416 and at most fourteen rectangles, this sum is at least 6, 4, 3 or 1 respectively. A second list theorem takes the count of positions above area 28 directly and derives the triple-covered cell for three or fewer such positions. Both statements count repeated entries. [Concentration proof](src/ShapeConcentration.lean) · [List area bound](src/ShapeProfile.lean)
+The proof uses the signed incidence matrix of the posted board and the orthogonal complement of the span of the rectangle row indicators. Applying the scalar inequality $2ax\le x^2+a^2$ and summing gives rational bounds on $\sum_{pq}\binom{D_{pq}}2$. With total area at most 392, 400, 408 or 416 and at most fourteen rectangles, this sum is at least 6, 4, 3 or 1 respectively. If every cell is covered at most three times, the sum counts the triply covered cells. A fourteen-cover using only exceptional rectangles would therefore need either a fourfold hit or at least six distinct triple hits. A second list theorem takes the count of positions above area 28 directly and derives the triple-covered cell for three or fewer such positions. Both statements count repeated entries. [Concentration proof](src/ShapeConcentration.lean) · [List area bound](src/ShapeProfile.lean)
 
 ## Improving the 334-cell example
 
@@ -52,6 +52,7 @@ matrix="$upstream/lean/PEqualNP/Outside/L_meta_9338.lean"
 python3 -B pairs.py "$matrix"
 python3 -B inputs.py "$matrix"
 python3 -B terminals.py "$matrix"
+python3 -B proofs.py "$upstream" --build /tmp/checkpoint142-lean --jobs 1
 python3 -B weight_search.py "$matrix"
 python3 -B weight_controls.py "$matrix"
 python3 -B near_nine.py --replay
@@ -63,3 +64,7 @@ python3 -B frontier.py replay --limit 3
 ```
 
 The size-14 search records each completed marked case. The saved journals and restart commands are in the [frontier notes](frontier.md).
+
+The Lean replay uses Lean 4.36.0 and the upstream checkout’s mathlib lockfile. It builds the transitive checkpoint imports and checks every printed axiom report. The verified build contains 37 modules and 86 audited declarations. [Verification record](verification.json)
+
+The public build used the kernel-checked PairRoutes object from the source-identical working checkout. The receipt records its source and object hashes.

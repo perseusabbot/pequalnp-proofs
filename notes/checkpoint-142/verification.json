@@ -1,0 +1,672 @@
+{
+  "previous_commit": "7759c725c062d716a90aa2ca25547a9a445248bf",
+  "saved_utc": "2026-11-28T19:32:13.069685+00:00",
+  "proof_replayed_commit": "66bef727767d1b4317a7be938c34a06c8a57b732",
+  "verified_worktree_cache": [
+    "PairRoutes"
+  ],
+  "computational_bounds": [
+    14,
+    15
+  ],
+  "desk_checked_bounds": [
+    13,
+    15
+  ],
+  "minimum_maxima_in_normalized_thirteen_cover_lean": 7,
+  "full_size_thirteen_exclusion": "exhaustive computation",
+  "maximum_maxima_in_normalized_fourteen_cover_computational": 3,
+  "minimum_exceptional_rectangles_at_fourteen": 11,
+  "forced_multiplicity_at_fourteen": "At least 3, from the computational area ceiling of 416 and kernel-checked strict area threshold of 420.",
+  "physical_pairs_formally_excluded": 14028,
+  "four_orbits_excluded_at_fourteen": 235,
+  "three_marked_cases_excluded_at_fourteen": 228,
+  "complete_maximum_triple_orbits_at_fourteen": [
+    18
+  ],
+  "formal_terminal_families": 14,
+  "checked_weight_entries": 169785,
+  "near_example_retaining_five_optimum": 334,
+  "near_search_states": 211012447801,
+  "independent_identical_olean_sha256": {
+    "ReductionCore": "14f0f59bd9bd58fcfc2b996a53a0676422751f0306d4abb49bffbc0f57ca1c58",
+    "QuadSixEscape": "7daa00f4d590150fde89c694883012b9ea34c84a4087107117455831ab7e3cd7",
+    "QuadMotion": "f8c1914e750fbab6c1d19c45306359c0e868a889e44133a62988c2ea3704a477",
+    "ReductionSymmetry": "a857979a6b170e127b69eebdacf809e57ca3d31ee13dd648309cd70db3eeed5a",
+    "ReductionAction": "9df20f43017760eba07052557bd3a56cb9212d97533102fd4da02ae27bfea577",
+    "QuadSixWeights": "158e0b42428faff1e9a8f856f84e9d239d6bc5f8a4a5833df5014d540e949080",
+    "QuadWeights": "aa22a3e23d46486275212655874b870287f08f0526ebde947815f6b4240a6294",
+    "PairRoots": "4da66babe5b138efcde5bf6b316dd16badba19d1993e412335824f66b64d6cf4",
+    "PairTables": "a1c66c9dbe707d2709b46a3e4c8500a23e103fa81b5162a0fb5d697757b62c6a",
+    "PairCover": "df70472714466a68eacb95a7fd35f503c6eb9dc3545ce7e2c26aebb02252ad9c",
+    "ShapeConcentration": "7c68559b83cdc4c2b3db49c598ba8d6de7cee8959d71862a34ba384376dee95b",
+    "ShapeProfile": "3159d2790d37808f1dc68a2eca179d4d9130f3713da7b302da930d4258b63fa2",
+    "UnionBound": "11be2e24f8de1192c55313a90456afe1904f9c4fe7b18682abe285563ebd7cbb",
+    "ReductionPair": "623b336a4c4d61718074cf4aa5aaca59923b6371ee594d1bb12d696829ec6eda",
+    "PairWeights": "52f59d4615f9f412b138f0b7f5058a70a403e5b43fc572626d203b3ea85bbec4",
+    "PairFinish": "fa1ec5204181ccfeef2dd7ed74663becd922dc2687e0bf6c2ececdadca3ac85d",
+    "PairMarked": "b4e37e4994f6bbbb25c12e2e1eeef8a44814a999eb342ff629f5577868fe4249",
+    "PairRoutes": "35626380cfc6420bb0dd4f4d5670ebc229a885c4a6b0f95c86e29afd25e7d265",
+    "TerminalWeights": "0ef7974e99263dfd955501b7e813efea341e7bd1a56310255515dfdcab54dcc6",
+    "QuadSix": "507c050f60d7ce7ecc5a5b4d6e9463c1d96435f5c5298e1f4e321c727660eedb",
+    "ReductionPairFinish": "2c93ec20fcf4eb70c4481135e6fc9a7aebf922a29cfd07d5b1607648cc3e9d33",
+    "Reduction": "f807c574f6f53d16206d2494c0968f122327f158a0408ae42a2286237650dfc3",
+    "ReductionSeven": "fa231220388ae4e6c42e403ec7010c60ea31ae523f09d33310a472865d8be156",
+    "ReductionFinish": "424ad009035ccbeb6ca2f24f94f301aa84d82f08b97917b714d3551f5e6fb500"
+  },
+  "size_thirteen_weight_search_nodes": 356203,
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "upstream": "501dda8586110abcaebe0ea32060309d020bb2ee",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "modules": {
+    "PairCover": {
+      "source_sha256": "0c327c94105c8443ab964c00e790af9507de66f99994599021cd17168ecf7e9e",
+      "audits": {
+        "Checkpoint142.Pairs.heavyCompanion": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "QuadWeights": {
+      "source_sha256": "93b7c6f87661689ac97367903d8fd7e4f25b1a2928e630cc4f0e77d194d5f18d",
+      "audits": {
+        "Checkpoint142.Quad.fourRepresentatives": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Quad.fiveRepresentatives": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RankBound": {
+      "source_sha256": "671dc8e08a5c413596f2328526b31f8d90e79f45e7b992d433afa9e073901456",
+      "audits": {
+        "Checkpoint141.boardGram": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.oneArea": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.twoLargeAreas": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.boardProduct": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.boardDifference": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.boardEnergy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.entryCost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.rankArea": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.listRankArea": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.thirteenArea": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.fourteenArea": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "QuadSymmetry": {
+      "source_sha256": "e27a7800396632d85b2836384967287b4472159eefcf987d46ca01ca5551faa2",
+      "audits": {
+        "Checkpoint142.QuadSymmetry.normalizeCover": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "TripleWeights": {
+      "source_sha256": "58d0fe6b008d424cc78596efbf5181b320beeaac129102d17d41230c421bf501",
+      "audits": {
+        "Checkpoint141.Triples.tOrdinaryBound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Triples.supportFacts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Triples.massFacts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Fooling": {
+      "source_sha256": "c006a712beee106811496be0a1c190edb0e6650ede60c697221bf293457265df",
+      "audits": {
+        "Checkpoint140.distinctLabels": [
+          "propext"
+        ],
+        "Checkpoint140.onePerRectangle": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint140.incidenceMoments": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint140.incidenceUpper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint140.pairLower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint140.atMostSeven": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint140.sevenAttained": [
+          "propext"
+        ]
+      }
+    },
+    "OvalCount": {
+      "source_sha256": "dd7da3b046ef56f77c4479e53e80cac69b1f7f718db6708f64e2415a7e7e2fc9",
+      "audits": {
+        "Checkpoint141.Geometry.sixFullCompanions": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Geometry.twoOvalDeficit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Geometry.exceptionalArea": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Geometry.twoLarge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Geometry.anotherOval": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ColorCover": {
+      "source_sha256": "78dbdb1a56ce50b3b356c912f69ad6347b9f9defeb9f0e385713130dea325bf0",
+      "audits": {
+        "Checkpoint140.colorsCover": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PairTables": {
+      "source_sha256": "f88e6d579df7e35d34568a06682e411232d2870f217a8d5fe96be7d4812d1b20",
+      "audits": {}
+    },
+    "PairRoots": {
+      "source_sha256": "64357788a2b162e74594105c5f5454fd3e3588123c93fba6d5ec5d592eba079a",
+      "audits": {
+        "Checkpoint142.Pairs.heavyRoute": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PairWeights": {
+      "source_sha256": "30f388317455b34e4c247969a9a446cdb9d84afbe6e13d9c07eab025ae5da6bd",
+      "audits": {
+        "Checkpoint142.Pairs.tOrdinaryBound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Pairs.leafFacts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "QuadSixWeights": {
+      "source_sha256": "1276fa82861e7677ff082e352407c6e8dfa82d960f39b8fdeb338da2ff4cc745",
+      "audits": {
+        "Checkpoint142.QuadSix.sixRepresentatives": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ReductionAction": {
+      "source_sha256": "50dc53b4ccf6e14f948f548c87fcbb3cc30ceedfa7a22b55a90f11b146dfcfc1",
+      "audits": {}
+    },
+    "PairRoutes": {
+      "source_sha256": "ba38ed7d38c901c1881ead58c9a39bd0f7e468b0fe2314e83ab4ba2fa59d7dd3",
+      "audits": {
+        "Checkpoint142.Pairs.routeCorrect": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ReductionSymmetry": {
+      "source_sha256": "5fb9502156cce5c72f36856ce148f839172472a69acfb50fa17729a7714f87cb",
+      "audits": {
+        "Checkpoint142.Reduction.promote": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Reduction.follow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PairMarked": {
+      "source_sha256": "4f78c6393e28af416d2b0889f52168d45905ecd7f12529de21656e0583bb9b0a",
+      "audits": {
+        "Checkpoint142.Pairs.markedImpossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "QuadMotion": {
+      "source_sha256": "65def529d994f7a0f4d42482ee15cf98ef8729c56889d4df17b0d62a53f44b79",
+      "audits": {
+        "Checkpoint142.QuadSymmetry.transportBy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "QuadSixEscape": {
+      "source_sha256": "4d3ddf954b03352de133ca58351d540784642d162d0593489c44ad8598c7973c",
+      "audits": {
+        "Checkpoint142.QuadSix.exceptionalRepresentatives": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "QuadSix": {
+      "source_sha256": "15fd91753ee849ffd26054d868b15a4863f129ed20e692e2df64d9cd8058eba9",
+      "audits": {
+        "Checkpoint142.QuadSix.noSixMaximum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ReductionPair": {
+      "source_sha256": "d616e824ceea26199076f0b5d53a65e5d2b677d8073c21c22ff0581e1607da8f",
+      "audits": {
+        "Checkpoint142.Reduction.pairRepresentative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ShapeConcentration": {
+      "source_sha256": "cc9fc1ca135b4b5c62a482d6864e0aad6d5661098c6e08c25b64c08337bc01ec",
+      "audits": {
+        "Checkpoint142.Concentration.rowOverlap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Concentration.fourteenEveryRow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Concentration.pairsWhenAtMostThree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Concentration.fourteenProfile": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Concentration.listFourteenTriple": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Concentration.overlapMoment": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Concentration.twoMaximumPairs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Concentration.thirteenTriple": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Concentration.fourteenTriple": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ShapeProfile": {
+      "source_sha256": "e0c58f6695f1f877f421b992ec37f0bf272f9e41ee9a21ede10b9fbe0df2917f",
+      "audits": {
+        "Checkpoint142.Concentration.listAreaByLarge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Concentration.listTripleOfThreeLarge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "TerminalWeights": {
+      "source_sha256": "516709c60b50b4a2cb7d07613e4eb5453ee338c9858445c27d2cd1affc57901b",
+      "audits": {
+        "Checkpoint142.Terminals.terminalFamilies": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "TripleRouting": {
+      "source_sha256": "0c196cbab6fc9dce7bbd9f9848e3b72e1a7692058a6792aac9614ec9966488ca",
+      "audits": {
+        "Checkpoint141.Triples.eligiblePivot": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "TripleCover": {
+      "source_sha256": "a20be0a0f4cbbf8f0cc263beb48bd91f2ea1f3ea04f1145616d9806d7f6b8954",
+      "audits": {
+        "Checkpoint141.Triples.leafImpossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Triples.branchImpossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Triples.tripleRepresentatives": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "TripleSymmetry": {
+      "source_sha256": "c2ed741a10b188a68623d0f1c4dd4d80b370032bfae767086d5bb1f7cb1326fa",
+      "audits": {
+        "Checkpoint141.TripleSymmetry.normalize": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "AllTriples": {
+      "source_sha256": "f8ebd5c88db0f427c9875f677d1a6c07873b58b4b65081309e0abdc942834abe",
+      "audits": {
+        "Checkpoint141.Triples.noThreeMaximum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ReductionCore": {
+      "source_sha256": "d0e16bf16dd6600ce440fc19d811e046de5189824907a38eb8c26b075c5b5a31",
+      "audits": {
+        "Checkpoint142.Reduction.deskNormalized": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Reduction.extractOvals": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Reduction.atLeastTwo": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Reduction.keepSeeds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Reduction": {
+      "source_sha256": "3be8dd1c79729ad440f76f6f110a36d3cb3318f0fe2edc702870fc036e855a51",
+      "audits": {
+        "Checkpoint142.Reduction.deskCases": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "UnionBound": {
+      "source_sha256": "cc2234a0d2d2861794ed6bb8b081cda2864f09b71bd1f95d5db02351507225f7",
+      "audits": {
+        "Checkpoint142.UnionBound.extensionBound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.UnionBound.fixedUnionBound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Weights": {
+      "source_sha256": "0fa0b97d148743405643a94391f24d7ff5c409e5f8b267bf8180d5f8747d2f8a",
+      "audits": {
+        "Checkpoint140.totalLoad": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint140.heavyMember": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint140.memberFloor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Disjoint": {
+      "source_sha256": "7312286fc93d4897d756158a4197e09bd76428926756c242ff8b338e578d4703",
+      "audits": {
+        "Checkpoint140.disjointTotals": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint140.disjointTile": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint140.disjointPairImpossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PairFinish": {
+      "source_sha256": "597c7a0f8c45d36ac25fdf39f3097620b643eb743585aa6c75309672e5e241b1",
+      "audits": {
+        "Checkpoint142.Pairs.rootImpossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Pairs.pairRepresentatives": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Pairs.noTwoMaxima": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ReductionPairFinish": {
+      "source_sha256": "b57065b8c9e32c5126b9879ed3a7e58f1f3b877f1aa96ccdf83c83e84dfb0f5d",
+      "audits": {
+        "Checkpoint142.Reduction.deskFour": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Reduction.deskFourNormalized": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "QuadCover": {
+      "source_sha256": "2dfdbb775154055ab908b7cba97370e174295456c26a70a715e7a870d8cb0c39",
+      "audits": {
+        "Checkpoint142.Quad.noFourMaximum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Quad.noFiveMaximum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ReductionFinish": {
+      "source_sha256": "742e77788adfea734982f589de1a1bbe325f7e263a7c457522aebe8370ae99c0",
+      "audits": {
+        "Checkpoint142.Reduction.deskTargetIff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Reduction.deskSix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Reduction.deskSixNormalized": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ReductionSeven": {
+      "source_sha256": "dd65bbd5bf3dab3a2546f3d088c55267eaf584bf5e104df66d17cdb5c689b335",
+      "audits": {
+        "Checkpoint142.Reduction.deskSevenNormalized": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Reduction.deskSeven": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  }
+}
