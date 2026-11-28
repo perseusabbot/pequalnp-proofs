@@ -4,7 +4,7 @@ import TripleSymmetry
 namespace Checkpoint141.Triples
 open Finset PEqualNP.Outside.L_meta_9338
 
-/-- No three distinct legal six-by-six rectangles admit ten exceptional companions. -/
+/-- Three distinct legal six-by-six rectangles and at most ten exceptional companions cannot cover the board. -/
 theorem noThreeMaximum (a b c : H) (ab : a ≠ b) (ac : a ≠ c) (bc : b ≠ c)
     (T : Finset Box) (budget : T.card ≤ 10) (ok : family T)
     (exceptional : ∀ r ∈ T, ∀ h : H, ¬fits r (oval h)) : ¬covered [a,b,c] T := by
