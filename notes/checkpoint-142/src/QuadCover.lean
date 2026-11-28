@@ -7,7 +7,7 @@ open Checkpoint142.QuadSymmetry
 
 private theorem rootsAgree (k : tK) : quadMarks k = markedIds k := rfl
 
-/-- No four distinct maximum rectangles admit a cover with nine exceptional companions. -/
+/-- Four distinct maximum rectangles and nine exceptional companions leave a cell uncovered. -/
 theorem noFourMaximum (a b c d : H) (ab : a ≠ b) (ac : a ≠ c) (bc : b ≠ c)
     (fresh : d ∉ [a,b,c]) (T : Finset Box) (size : T.card ≤ 9) (ok : family T)
     (ex : ∀ r ∈ T, ∀ h : H, ¬fits r (oval h)) : ¬covered [a,b,c,d] T := by

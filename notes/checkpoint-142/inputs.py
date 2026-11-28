@@ -118,7 +118,17 @@ def act_word(actions, word, value):
     return value
 
 
-def check_routes(checker, source, tables, sym, tiles, generators, marks, leaf_marks, heavy, quadruples):
+def check_point_codes(source, transports):
+    if 'import PairMotion' in source.splitlines():
+        expected = [sum(label << (6 * i) for i, label in enumerate(action)) for action in transports]
+        require(array(source, 'pointCodes') == expected, 'Packed pair point maps differ from their generator paths')
+        return sum(len(action) for action in transports)
+    require('private def routeTest ' in source and 'pointCodes' not in source,
+            'Unrecognized direct pair-routing module')
+    return 0
+
+
+def check_routes(checker, source, tables, sym, tiles, generators, marks, leaf_marks, heavy, quadruples, pair_module):
     maxima = checker.maximum
     labels = {b: i for i, b in enumerate(maxima)}
     actions = [[labels[move(b, g)] for b in maxima] for g in generators]
@@ -133,6 +143,7 @@ def check_routes(checker, source, tables, sym, tiles, generators, marks, leaf_ma
 
     paths = array(tables, 'paths')
     transports = [[act_word(generators, w, x) for x in range(42)] for w in paths]
+    checked_point_labels = check_point_codes(pair_module, transports)
     codes = array(tables, 'routeCodes')
     require(len(codes) == 3, 'Missing pair routing table')
     observed = []
@@ -205,12 +216,16 @@ def check_routes(checker, source, tables, sym, tiles, generators, marks, leaf_ma
             require(sorted(act_word(actions, word, x) for x in source_marks) == sorted([*quadruples[k], extra]),
                     'Exceptional quartet transport changes its five marked labels')
             six_count += 1
-    return dict(packed_symmetry_labels=sum(len(action) for action in actions), pair_heavy_routes=observed, pair_paths=len(paths), normalized_pair_extensions=pair_count,
-                normalized_triple_extensions=triple_count, normalized_quadruple_extensions=quad_count,
-                exceptional_quartet_extensions=six_count)
+    counts = dict(packed_symmetry_labels=sum(len(action) for action in actions),
+                  pair_heavy_routes=observed, pair_paths=len(paths), normalized_pair_extensions=pair_count,
+                  normalized_triple_extensions=triple_count, normalized_quadruple_extensions=quad_count,
+                  exceptional_quartet_extensions=six_count)
+    if checked_point_labels:
+        counts['packed_pair_point_labels'] = checked_point_labels
+    return counts
 
 
-def audit(matrix):
+def audit(matrix, pair_routes=None):
     checker = Checker(matrix)
     source = matrix.read_text()
     tiles, generators = board_tables(source, checker)
@@ -299,7 +314,8 @@ def audit(matrix):
             exceptions.append(index)
     require(exceptions == [159, 229], 'The six-maximum exception list differs')
 
-    route_counts = check_routes(checker, source, tables, sym, tiles, generators, marks, leaf_marks, heavy, ids)
+    route_module = (pair_routes or HERE/'src/PairRoutes.lean').read_text()
+    route_counts = check_routes(checker, source, tables, sym, tiles, generators, marks, leaf_marks, heavy, ids, route_module)
     n = len(pair) + len(ls) + len(ids)
     return dict(upstream_matrix_sha256=PIN, nonempty_maximal_rectangles=len(checker.other) + len(checker.maximum),
                 legal_cells=len(checker.cells), illegal_cells=441 - len(checker.cells),
@@ -313,11 +329,12 @@ def audit(matrix):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('matrix', type=Path)
+    ap.add_argument('--pair-routes', type=Path, help='audit an alternate pair-routing module')
     ap.add_argument('--output', type=Path)
     args = ap.parse_args()
-    result = audit(args.matrix)
+    result = audit(args.matrix, args.pair_routes)
     if args.output:
         args.output.write_text(json.dumps(result, indent=2) + '\n')
-    else:
+    elif args.pair_routes is None:
         require(result == json.loads((HERE/'inputs.json').read_bytes()), 'Input audit receipt differs')
     print(result['compared_cell_weights'], 'cell weights and', sum(result['pair_heavy_routes']), 'pair routes checked')
