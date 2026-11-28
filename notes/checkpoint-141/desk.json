@@ -1,7 +1,7 @@
 {
-  "observed_utc": "2026-11-28T15:25:53.727095+00:00",
-  "ledger_utc": "2026-11-28T15:23:30.373Z",
-  "hub_utc": "2026-11-28T15:23:30.373Z",
+  "observed_utc": "2026-11-28T15:53:52.127935+00:00",
+  "ledger_utc": "2026-11-28T15:52:43.218Z",
+  "hub_utc": "2026-11-28T15:52:43.218Z",
   "groups": {
     "gaps": [
       "L-meta-9341",
@@ -64,8 +64,8 @@
       "pinned_and_live_sha256": "44969209a8127ad236e3afd380c9c6a5ea432999a83c627a65b93f29584e1a61"
     }
   },
-  "checked_sources_at": "f751fc4d3378d29c1f2e5e4a096756802cc26182",
-  "checked_bounds_utc": "2026-11-28T15:25:57.088318+00:00",
+  "checked_sources_at": "5605818119c270eb742f599bdcbbc76df8a14915",
+  "checked_bounds_utc": "2026-11-28T15:53:55.323176+00:00",
   "cards": {
     "L-meta-9341": "Rectangles: the 0-entries of a 21 by 21 0/1 matrix (rows in the sentence) are covered by at most 13 all-0 rectangles",
     "L-meta-9345": "Rectangles: covering the 0-entries of a 21 by 21 0/1 matrix (rows in the sentence) takes more than 13 all-0 rectangles",

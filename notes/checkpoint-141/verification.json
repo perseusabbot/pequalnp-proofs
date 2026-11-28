@@ -1,0 +1,183 @@
+{
+  "previous_commit": "2dfd31e66895d8ea9410e2bf4f80e4991d716cbb",
+  "saved_utc": "2026-11-28T15:54:10.988991+00:00",
+  "proof_replayed_commit": "de5b76303b0710583cfb40a020b2064be59a1b77",
+  "computational_bounds": [
+    14,
+    15
+  ],
+  "desk_checked_bounds": [
+    13,
+    15
+  ],
+  "fixed_maxima_at_14_excluded": 5,
+  "checked_triple_representatives": 20,
+  "checked_distinct_triples": 776216,
+  "compared_integer_weights": 49833,
+  "complete_size_13_exclusion": "computational",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "upstream": "501dda8586110abcaebe0ea32060309d020bb2ee",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "modules": {
+    "RankBound": {
+      "source_sha256": "671dc8e08a5c413596f2328526b31f8d90e79f45e7b992d433afa9e073901456",
+      "audits": {
+        "Checkpoint141.boardGram": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.oneArea": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.twoLargeAreas": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.boardProduct": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.boardDifference": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.boardEnergy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.entryCost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.rankArea": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.listRankArea": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.thirteenArea": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.fourteenArea": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "TripleWeights": {
+      "source_sha256": "58d0fe6b008d424cc78596efbf5181b320beeaac129102d17d41230c421bf501",
+      "audits": {
+        "Checkpoint141.Triples.tOrdinaryBound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Triples.supportFacts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Triples.massFacts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "OvalCount": {
+      "source_sha256": "dd7da3b046ef56f77c4479e53e80cac69b1f7f718db6708f64e2415a7e7e2fc9",
+      "audits": {
+        "Checkpoint141.Geometry.sixFullCompanions": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Geometry.twoOvalDeficit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Geometry.exceptionalArea": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Geometry.twoLarge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Geometry.anotherOval": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "TripleRouting": {
+      "source_sha256": "0c196cbab6fc9dce7bbd9f9848e3b72e1a7692058a6792aac9614ec9966488ca",
+      "audits": {
+        "Checkpoint141.Triples.eligiblePivot": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "TripleSymmetry": {
+      "source_sha256": "c2ed741a10b188a68623d0f1c4dd4d80b370032bfae767086d5bb1f7cb1326fa",
+      "audits": {
+        "Checkpoint141.TripleSymmetry.normalize": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "TripleCover": {
+      "source_sha256": "a20be0a0f4cbbf8f0cc263beb48bd91f2ea1f3ea04f1145616d9806d7f6b8954",
+      "audits": {
+        "Checkpoint141.Triples.leafImpossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Triples.branchImpossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint141.Triples.tripleRepresentatives": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "AllTriples": {
+      "source_sha256": "f8ebd5c88db0f427c9875f677d1a6c07873b58b4b65081309e0abdc942834abe",
+      "audits": {
+        "Checkpoint141.Triples.noThreeMaximum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  }
+}
