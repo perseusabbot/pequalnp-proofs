@@ -1,0 +1,28 @@
+{
+  "upstream_matrix_sha256": "d036a648649d11adbb25b8ed6d9e7ac34d1edd24e56b14e8891e6408502a093a",
+  "nonempty_maximal_rectangles": 25235,
+  "legal_cells": 336,
+  "illegal_cells": 105,
+  "pair_root_columns": 4,
+  "pair_leaf_columns": 146,
+  "quad_columns": 235,
+  "quad_packet_sha256": "22353705637db75340af2e9957f2036185c3bc441942cd28db65457ce03fc904",
+  "quad_row_summary_digits": 4935,
+  "six_ordinary_cap_exceptions": [
+    159,
+    229
+  ],
+  "compared_cell_weights": 169785,
+  "checked_illegal_cell_weights": 40425,
+  "disjoint_shift_digits": 9261,
+  "pair_heavy_routes": [
+    1260,
+    740,
+    1240
+  ],
+  "pair_paths": 84,
+  "normalized_pair_extensions": 167,
+  "normalized_triple_extensions": 664,
+  "normalized_quadruple_extensions": 3300,
+  "exceptional_quartet_extensions": 328
+}

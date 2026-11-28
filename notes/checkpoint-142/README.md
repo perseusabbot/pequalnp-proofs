@@ -14,6 +14,8 @@ Suppose a normalized cover contains exactly $m$ maximum rectangles, where $4\le 
 
 The search orders additional maxima by their gains on the still-uncovered cells and assigns each candidate subset to its first member in that order. When the largest remaining gains sum to less than the required weight, every extension fails. This bound may overcount overlaps. Keeping the exact union when a rectangle is selected sharpens the next bound. At a surviving leaf the search tries the weights from every quartet in the selected family and its stabilizer. This leaves 54 marked configurations, comprising fourteen symmetry classes. Seven have enough pairwise incompatible residual cells to exceed the exceptional-rectangle budget. The other seven have integer weight certificates with strict margins against every exceptional rectangle. All ten possible values of $m$ were checked in 356,203 search nodes. [Search](weight_search.cpp) · [Terminal certificates](weight-terminals.json)
 
+Lean separately proves the residual-weight inequality on any proposed completion and checks the fourteen terminal families. All seven incompatible-cell lists also serve as unit-weight certificates. An independent comparison matches all 6,174 cell entries, including zero weights on forbidden entries. The enumeration that routes every remaining family to a certificate is implemented in C++. [Union bound](src/UnionBound.lean) · [Terminal theorem](src/TerminalWeights.lean) · [Data comparison](terminals.py)
+
 Independent controls enumerate every subset in small domains of real maximum rectangles and compare the search’s answers and symmetry multiplicities to direct enumeration. All 33 tests agree, including exact-threshold cases. The terminal checker accepts all fourteen genuine witnesses and rejects fourteen altered ones. [Comparison](weight_controls.py) · [Receipt](weight-controls.json)
 
 The earlier overlap and three-maximum results complete the computational argument for the other counts. [Checkpoint 141](../checkpoint-141/README.md)
@@ -34,6 +36,8 @@ Use Python 3, NumPy, SciPy and a C++20 compiler. The matrix file is in the pinne
 upstream=/path/to/pequalnp-proofs
 matrix="$upstream/lean/PEqualNP/Outside/L_meta_9338.lean"
 python3 -B pairs.py "$matrix"
+python3 -B inputs.py "$matrix"
+python3 -B terminals.py "$matrix"
 python3 -B weight_search.py "$matrix"
 python3 -B weight_controls.py "$matrix"
 python3 -B frontier-four.py
