@@ -2,6 +2,8 @@
 
 A cover of the 336 zero cells by 14 legal rectangles would need at least eleven rectangles that cannot fit inside any legal 6 by 6. The complete search now excludes all 235 ways, up to board symmetry, to fix four maximum rectangles. These represent 32,018,910 physical choices. The desk still lists the size-13 and size-14 questions as open. The computational bounds are 14 through 15 and the desk-checked bounds are 13 through 15. [Four-rectangle search](frontier.md) · [Desk check](desk.json)
 
+The search also excludes the first complete orbit with exactly three maximum rectangles. Its 7,560 physical triples reduce to a representative with maximum IDs 13, 14 and 27. Fifty-nine strict weight inequalities and one uncovered cell eliminate all sixty possibilities for its heaviest ordinary companion, up to symmetry. Across the twenty triple orbits, 228 of 6,863 marked cases are now excluded. [Three-maximum search](frontier.md) · [Independent certificate replay](frontier-crosscheck.json)
+
 ## A shorter size-13 computation
 
 The 168 legal 6 by 6 rectangles are the maximum rectangles. The board also has 25,067 other nonempty inclusion-maximal rectangles. Enlarge every rectangle that fits inside a maximum one to such a maximum, and enlarge the remaining rectangles to other maximal rectangles. Merge duplicates. If the resulting family has exactly two maxima, four representative pairs account for all 14,028 possibilities. Three representatives require a split on a heaviest ordinary rectangle. All 146 marked cases leave a strict integer inequality against the ten remaining exceptional rectangles. The fourth representative has a direct bound of 312 against 308. [Pair certificates](pairs.json.gz) · [Checker](pairs.py)
@@ -22,7 +24,7 @@ A 14-rectangle cover would have to cover some cell at least three times. Each of
 
 Independently of the search, Lean proves that any cover of size at most 14 with no triply covered cell needs total area at least 420. Write $D_{pq}$ for coverage at a zero cell beyond its first hit, and zero at the other entries. Set $A$ equal to total area and $k$ equal to the number of rectangles. A row-by-row bound gives
 $$A-336+24(21-k) \le 6\sum_p\sqrt{\sum_qD_{pq}^2}.$$
-The proof uses the signed incidence matrix of the posted board and the orthogonal complement of the span of the rectangle row indicators. Applying the scalar inequality $2ax\le x^2+a^2$ and summing gives rational bounds on $\sum_{pq}\binom{D_{pq}}2$. With total area at most 392, 400, 408 or 416 and at most fourteen rectangles, this sum is at least 6, 4, 3 or 1 respectively. The list statement counts positions, so repeated rectangles are included. [Lean proof](src/ShapeConcentration.lean)
+The proof uses the signed incidence matrix of the posted board and the orthogonal complement of the span of the rectangle row indicators. Applying the scalar inequality $2ax\le x^2+a^2$ and summing gives rational bounds on $\sum_{pq}\binom{D_{pq}}2$. With total area at most 392, 400, 408 or 416 and at most fourteen rectangles, this sum is at least 6, 4, 3 or 1 respectively. A second list theorem takes the count of positions above area 28 directly and derives the triple-covered cell for three or fewer such positions. Both statements count repeated entries. [Concentration proof](src/ShapeConcentration.lean) · [List area bound](src/ShapeProfile.lean)
 
 ## Reproduction
 
@@ -36,8 +38,9 @@ python3 -B weight_search.py "$matrix"
 python3 -B weight_controls.py "$matrix"
 python3 -B frontier-four.py
 python3 -B frontier.py audit
+python3 -B frontier_crosscheck.py
 python3 -B frontier.py controls
-python3 -B frontier.py replay
+python3 -B frontier.py replay --limit 3
 ```
 
 The size-14 search records each completed marked case. The saved journals and restart commands are in the [frontier notes](frontier.md).

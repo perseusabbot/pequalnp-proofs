@@ -1,0 +1,8 @@
+{
+  "dual_certificates": 64,
+  "filter_obstructions": 155,
+  "complete_triple_orbits": [
+    18
+  ],
+  "transcript_sha256": "0b97a20822a87fe69fd5b8f90ca998ec02f01a7c27c0280ea2d5702b57e8309f"
+}
