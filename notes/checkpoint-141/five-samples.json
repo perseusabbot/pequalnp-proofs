@@ -1,0 +1,89 @@
+[
+  {
+    "block": 0,
+    "color": {
+      "fixed": 5,
+      "budget": 14,
+      "solver": "search",
+      "start": 0,
+      "stop": 16,
+      "stride": 1,
+      "tested": 16,
+      "physical_fixed_subsets": 3024000,
+      "search_states": 26559627,
+      "all_decisions_sha256": "cb6f3b4fe75c31c938e6f931f15645ea347298b277b8ceac04072ac909f5d080",
+      "covers": []
+    },
+    "hulls": {
+      "fixed": 5,
+      "budget": 14,
+      "solver": "hulls",
+      "start": 0,
+      "stop": 16,
+      "stride": 1,
+      "tested": 16,
+      "physical_fixed_subsets": 3024000,
+      "search_states": 17678383,
+      "all_decisions_sha256": "8e3440bce5397f544930b900945c6aff857650e27e9208ab85f1bbf43a2f74d3",
+      "covers": []
+    }
+  },
+  {
+    "block": 153,
+    "color": {
+      "fixed": 5,
+      "budget": 14,
+      "solver": "search",
+      "start": 2448,
+      "stop": 2464,
+      "stride": 1,
+      "tested": 16,
+      "physical_fixed_subsets": 3870720,
+      "search_states": 36670182,
+      "all_decisions_sha256": "ee423ba50ab9f4dd3a7bbe20f10df1dd8b87d533ae71a14e86cf68f81746074c",
+      "covers": []
+    },
+    "hulls": {
+      "fixed": 5,
+      "budget": 14,
+      "solver": "hulls",
+      "start": 2448,
+      "stop": 2464,
+      "stride": 1,
+      "tested": 16,
+      "physical_fixed_subsets": 3870720,
+      "search_states": 28442702,
+      "all_decisions_sha256": "05a7b31f43526a0f8a295be270dda751e7abb9b4fa0d661bebc6eb5a390c8f31",
+      "covers": []
+    }
+  },
+  {
+    "block": 306,
+    "color": {
+      "fixed": 5,
+      "budget": 14,
+      "solver": "search",
+      "start": 4896,
+      "stop": 4911,
+      "stride": 1,
+      "tested": 15,
+      "physical_fixed_subsets": 2211552,
+      "search_states": 36701792,
+      "all_decisions_sha256": "e2901f46d12eabdf1e270ab09b10dd614e9608fceac27841426397a443ca7d59",
+      "covers": []
+    },
+    "hulls": {
+      "fixed": 5,
+      "budget": 14,
+      "solver": "hulls",
+      "start": 4896,
+      "stop": 4911,
+      "stride": 1,
+      "tested": 15,
+      "physical_fixed_subsets": 2211552,
+      "search_states": 25541112,
+      "all_decisions_sha256": "721ffdfbfeba5e93eb5879660bcdf67921e37e09495e8aa130775acec8d0dc00",
+      "covers": []
+    }
+  }
+]

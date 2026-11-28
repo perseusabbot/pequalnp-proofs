@@ -1,0 +1,8 @@
+{
+  "upstream_board_sha256": "d036a648649d11adbb25b8ed6d9e7ac34d1edd24e56b14e8891e6408502a093a",
+  "posted_matrix_copies": 2,
+  "legal_cells": 336,
+  "weight_columns": 113,
+  "compared_cell_weights": 49833,
+  "standalone_rank_source_bytes": 14571
+}

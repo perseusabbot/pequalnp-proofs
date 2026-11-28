@@ -1,0 +1,16 @@
+{
+  "five": {
+    "orbit_count": 4911,
+    "physical_subsets": 1050220248,
+    "search_states": 10107045053,
+    "completed_blocks": 307,
+    "journal_sha256": "81372b77ba912d80ba6ec3fd57aa89896c2d409e4b0ce0ca8ec2c11e8330ec5b"
+  },
+  "six": {
+    "orbit_count": 121572,
+    "physical_subsets": 28530983404,
+    "hull_search_states": 2243308494,
+    "color_search_states": 2328082438,
+    "hull_decisions_sha256": "b2232a8899f3fd5fdbbbd260798c7f81f7c384ece159b456b6b127066fd545c6"
+  }
+}
