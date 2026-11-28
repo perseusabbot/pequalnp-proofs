@@ -190,7 +190,7 @@ def check_routes(checker, source, tables, sym, tiles, generators, marks, leaf_ma
             require(len(word) <= 7, 'Quadruple route exceeds the Lean decoder bound')
             decoded.append((target, word))
         quad_count += check_stage(decoded, p, quadruples)
-    alternatives = array((HERE/'src/QuadSix.lean').read_text(), 'alternates')
+    alternatives = array((HERE/'src/QuadSixEscape.lean').read_text(), 'alternates')
     six_count = 0
     for i, alternative in zip([159, 229], alternatives, strict=True):
         require(len(alternative) == 168, 'Missing alternative fifth labels')
