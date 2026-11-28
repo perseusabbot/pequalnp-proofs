@@ -7,7 +7,7 @@ open Finset PEqualNP.Outside.L_meta_9338
 private theorem lengthSix {A : List H} : A.length = 6 → ∃ a b c d h j, A = [a,b,c,d,h,j] :=
   fun _ => let [a,b,c,d,h,j] := A; ⟨a,b,c,d,h,j,rfl⟩
 
-/-- A hypothetical thirteen-cover must admit seven or more distinct maximum rectangles. -/
+/-- Every cover of size at most thirteen normalizes to a family with seven or more distinct maxima. -/
 theorem deskSevenNormalized : (∃ L : List Box, L.length ≤ 13 ∧ DeskCover L) ↔ Normalized 7 := by
   apply deskSixNormalized.trans
   apply raiseMinimum

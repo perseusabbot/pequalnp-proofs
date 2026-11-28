@@ -20,6 +20,16 @@ Independent controls enumerate every subset in small domains of real maximum rec
 
 The earlier overlap and three-maximum results complete the computational argument for the other counts. [Checkpoint 141](../checkpoint-141/README.md)
 
+## What remains of the formal size-13 bound
+
+Lean starts from the desk's list of rectangles. Each position that fits inside a legal 6 by 6 can be enlarged to such a rectangle. Repeated labels are then merged. The published exclusion of covers of size at most twelve forces an alleged thirteen-cover to retain exactly thirteen members after this operation. The total-area bound from Checkpoint 141 forces at least two distinct maxima, and its three-maximum theorem excludes exactly three. [Normalization](src/ReductionCore.lean) · [Earlier three-maximum proof](../checkpoint-141/src/AllTriples.lean)
+
+The new pair theorem excludes exactly two. It verifies the 146 terminal weights, all 3,240 possible heaviest tiles and their symmetry transports. The last pair uses the direct disjoint-pair proof from Checkpoint 140. Each terminal inequality bounds every exceptional rectangle, including nonmaximal ones. [Pair theorem](src/PairFinish.lean) · [Public weight packet](pairs.json.gz)
+
+For a fixed quartet write $W$ for its residual weight, $C$ for the largest exceptional-rectangle weight and $M$ for the largest maximum-rectangle weight. Every one of the 235 representatives satisfies $W>9C$ and $W>8C+M$. These rule out four and five maxima respectively. A set of 3,300 fourth-label routes transports arbitrary quartets to the listed representatives. The six-maximum inequality $W>7C+2M$ holds on 233 of the 235 roots. For each of the other two roots, adjoining any distinct fifth maximum yields a quartet among those 233. Lean checks all 328 of those choices. The formal proof also handles repeated additional labels. [Quartet certificates](quad.md) · [Six-maximum theorem](src/QuadSix.lean) · [Independent finite checks](inputs.json)
+
+Consequently the desk's thirteen-cover witness is equivalent to a cover containing seven distinct designated maxima and at most six additional legal rectangles. Equivalently, after enlargement, its thirteen members must include at least seven distinct maxima and every companion outside that maximum family must be exceptional. The computational search above excludes these remaining families. Its exhaustive enumeration still needs a Lean proof for the desk submission. [Formal reduction](src/ReductionSeven.lean) · [Desk statement](target.json)
+
 ## A necessary overlap at size 14
 
 A 14-rectangle cover would have to cover some cell at least three times. Each of its eleven or more exceptional rectangles has area at most 28 and each of the other rectangles has area at most 36. The sum of the fourteen areas is therefore at most 416. If two original rectangles enlarged to the same maximum, merging them would give a cover by at most thirteen rectangles, already excluded computationally. The same area ceiling therefore applies to the original fourteen positions.
