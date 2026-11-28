@@ -22,6 +22,62 @@ private def labelAt (g : Sym) (h : H) : H :=
   if g.val < 9 then act (Fin.ofNat 9 g.val) h else flipped[h.val]!
 private def travel (w : List Sym) (h : H) := w.foldl (fun x g => labelAt g x) h
 
+private def generatorWords : Array Nat := #[204704311976400685033688834656336308459292559579143847432400032664185918654416497566752548840518549517106759196155902631500888135104466981669992017596131928586858651181820549048597803974204070520676409917951239405181335823492246210315390378464385600909656511716869758830704947531311685900909547212279351783932405560127912306801674709780448620279376256682720501891869928924001041980127145475944791837536793,61788222206422417707835222849614297254043893927642825549934017352752792682679497347600553459891743710520592958092634659183050749149513244655874245671205369542015983172362207440717642133772428171671027236258348464349870955342534875619520770867276093625668427149115428627091219474667657808574167822364334086233371669609153179695863926304129202268386612401499929113956352059133711005709175540910048676615318,33556108063106746102333542840679459776107395572516992188601624883215436105362577907144986666728508559379385417165017945436106977718281444390010921908891030356730055819456895787844526358975089005172337363918287249207322881907255728853960667969161413451556839441175141378081495033243689332433136029403626095875638876641493106425797881162655308783310899959694668369137128446231556082489570714706270396770328,249643162156293736759392572083884029372809091527275659353039516602909114271776582015468848553205596851963142230850209633170098737725304333507706341585262020742927492457629434130905331242411691234054984069666063599779292252815875672857300713597584810338035852698255053128269876024881747253181435198256504229928507064116349069002387973241535556478697838265149292460603174286711565886331148085279811911233588,136544820221910284290541700436736306869335650949857859275303044413612795537589539969469871111109198099835715741525000976394822028102344078398842013036889807737454222872202137529125718236591587298146651419295080377285341014120016844150724056926410576781409064182834692965068726131330373017548489824911775175424889873290286496092428113105313443450580472325151537451412818903673153010171256640512321249776943,200198115044720683179264303647002542466510862854371871555010760327693805694819902958386452540438270211207031183158160117702628482797833108550168451681768841794646293302730255121092877474403364816381352626707325334308189793203680965065852941948853097384148262636602657677472104303460630997738323347026397759795030015908304716124039182501605723312727322979526535032962934787555587947468457775866039427142203,221273827653440715331315579616115932892835529415441467352692892238738777581806563845527707891329046687830255781723651327756912064494898495674227033114039410762045217992930652382668797447053968499273206412006871294418692810120096190067592973176060182288643715136763545294974089590826757456191387736868886924404856381330278778032324805313466831487330273109294084998498168677540881807745327827368527500830253,132489698790715972250601048882854562406160700417194299249754750446771713924377871963726570801269821377645638067137675829752761934020186850039487398933882721212609317715899504518418059776199342720598678967299484583027452172808654458890493886314077760047206540690621267703264232742082099158222023886584149638665325108550669184779235415829727349087121775540344681732798930023472533894358945812227991510096173,167058217221429039584139148891673874998181365642500917366095426888802730798503207554756026208484165210571512914641638767474928229653682427942098500196023406023852635778333375901156557347975374833619979141093465774423299474806619160313257695645954091445530540131455591467291845015140699927718419836674888016117540391768686029868996185214282990045501402582732338851144795895993544579115421076013679072677663,20234542522585299555753468972160977011335689323571674891621470632143445074357886683909235019686889264124945122572543675650691513852085137735512990276809961049218166478336493269860097319464158306177736148584556539382739148174972173460376247495322555457516796151745694947644403221505142988655635786195569809435880891014968509854732190871345878164946954303606986752372856612011625037436361252402989871551608]
+private def fastAt (g : Sym) (h : H) : H := Fin.ofNat 168 (((generatorWords[g.val]!) >>> (8*h.val))%256)
+private def fastTravel (w : List Sym) (h : H) := w.foldl (fun x g => fastAt g x) h
+
+private def byteTest (g : Sym) (j : Nat) := fastAt g (Fin.ofNat 168 j) == labelAt g (Fin.ofNat 168 j)
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 0 in
+private theorem bytes0 : ValidOn (byteTest 0) 0 168 := scanned _ 0 168 (by decide +kernel)
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 0 in
+private theorem bytes1 : ValidOn (byteTest 1) 0 168 := scanned _ 0 168 (by decide +kernel)
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 0 in
+private theorem bytes2 : ValidOn (byteTest 2) 0 168 := scanned _ 0 168 (by decide +kernel)
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 0 in
+private theorem bytes3 : ValidOn (byteTest 3) 0 168 := scanned _ 0 168 (by decide +kernel)
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 0 in
+private theorem bytes4 : ValidOn (byteTest 4) 0 168 := scanned _ 0 168 (by decide +kernel)
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 0 in
+private theorem bytes5 : ValidOn (byteTest 5) 0 168 := scanned _ 0 168 (by decide +kernel)
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 0 in
+private theorem bytes6 : ValidOn (byteTest 6) 0 168 := scanned _ 0 168 (by decide +kernel)
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 0 in
+private theorem bytes7 : ValidOn (byteTest 7) 0 168 := scanned _ 0 168 (by decide +kernel)
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 0 in
+private theorem bytes8 : ValidOn (byteTest 8) 0 168 := scanned _ 0 168 (by decide +kernel)
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 0 in
+private theorem bytes9 : ValidOn (byteTest 9) 0 168 := scanned _ 0 168 (by decide +kernel)
+private theorem fastAtEq (g : Sym) (h : H) : fastAt g h = labelAt g h := by
+  have b : ValidOn (byteTest g) 0 168 := by
+    fin_cases g
+    · exact bytes0
+    · exact bytes1
+    · exact bytes2
+    · exact bytes3
+    · exact bytes4
+    · exact bytes5
+    · exact bytes6
+    · exact bytes7
+    · exact bytes8
+    · exact bytes9
+  simpa only [byteTest,Fin.ofNat_val_eq_self,beq_iff_eq] using b h.val (by omega) h.isLt
+
+private theorem fastTravelEq (w : List Sym) : fastTravel w = travel w := by
+  funext h
+  induction w generalizing h with
+  | nil => rfl
+  | cons g w ih => simpa only [fastTravel,travel,List.foldl_cons,fastAtEq] using ih (labelAt g h)
+
 private def inverseTest (v : Fin 10) (j : Nat) : Bool :=
   let h : H := Fin.ofNat 168 j
   (labelAt v ((inverses[v.val]!)[h.val]!) == h) && ((inverses[v.val]!)[(labelAt v h).val]! == h)
@@ -289,141 +345,238 @@ private def thirdRouteTest (v : Fin 4) (j : Nat) : Bool :=
   (h == (ends v).1) || (h == (ends v).2) ||
     (([(ends v).1,(ends v).2,h].map (travel (third v h).2)).toFinset ==
       (tripleMarks (third v h).1).toFinset)
+private def fastThird (v : Fin 4) (j : Nat) : Bool :=
+  let h : H := Fin.ofNat 168 j
+  (h == (ends v).1) || (h == (ends v).2) ||
+    (([(ends v).1,(ends v).2,h].map (fastTravel (third v h).2)).toFinset ==
+      (tripleMarks (third v h).1).toFinset)
+private theorem fastThirdEq (i : Fin 4) : fastThird i = thirdRouteTest i := by
+  funext j
+  simp only [fastThird,thirdRouteTest,fastTravelEq]
+
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice0At0 : ValidOn (thirdRouteTest 0) 0 16 := scanned _ 0 16 (by decide +kernel)
+private theorem thirdRouteSlice0At0 : ValidOn (thirdRouteTest 0) 0 16 := by
+  rw [←fastThirdEq]
+  exact scanned _ 0 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice0At16 : ValidOn (thirdRouteTest 0) 16 32 := scanned _ 16 16 (by decide +kernel)
+private theorem thirdRouteSlice0At16 : ValidOn (thirdRouteTest 0) 16 32 := by
+  rw [←fastThirdEq]
+  exact scanned _ 16 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice0At32 : ValidOn (thirdRouteTest 0) 32 48 := scanned _ 32 16 (by decide +kernel)
+private theorem thirdRouteSlice0At32 : ValidOn (thirdRouteTest 0) 32 48 := by
+  rw [←fastThirdEq]
+  exact scanned _ 32 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice0At48 : ValidOn (thirdRouteTest 0) 48 64 := scanned _ 48 16 (by decide +kernel)
+private theorem thirdRouteSlice0At48 : ValidOn (thirdRouteTest 0) 48 64 := by
+  rw [←fastThirdEq]
+  exact scanned _ 48 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice0At64 : ValidOn (thirdRouteTest 0) 64 80 := scanned _ 64 16 (by decide +kernel)
+private theorem thirdRouteSlice0At64 : ValidOn (thirdRouteTest 0) 64 80 := by
+  rw [←fastThirdEq]
+  exact scanned _ 64 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice0At80 : ValidOn (thirdRouteTest 0) 80 96 := scanned _ 80 16 (by decide +kernel)
+private theorem thirdRouteSlice0At80 : ValidOn (thirdRouteTest 0) 80 96 := by
+  rw [←fastThirdEq]
+  exact scanned _ 80 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice0At96 : ValidOn (thirdRouteTest 0) 96 112 := scanned _ 96 16 (by decide +kernel)
+private theorem thirdRouteSlice0At96 : ValidOn (thirdRouteTest 0) 96 112 := by
+  rw [←fastThirdEq]
+  exact scanned _ 96 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice0At112 : ValidOn (thirdRouteTest 0) 112 128 := scanned _ 112 16 (by decide +kernel)
+private theorem thirdRouteSlice0At112 : ValidOn (thirdRouteTest 0) 112 128 := by
+  rw [←fastThirdEq]
+  exact scanned _ 112 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice0At128 : ValidOn (thirdRouteTest 0) 128 144 := scanned _ 128 16 (by decide +kernel)
+private theorem thirdRouteSlice0At128 : ValidOn (thirdRouteTest 0) 128 144 := by
+  rw [←fastThirdEq]
+  exact scanned _ 128 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice0At144 : ValidOn (thirdRouteTest 0) 144 160 := scanned _ 144 16 (by decide +kernel)
+private theorem thirdRouteSlice0At144 : ValidOn (thirdRouteTest 0) 144 160 := by
+  rw [←fastThirdEq]
+  exact scanned _ 144 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice0At160 : ValidOn (thirdRouteTest 0) 160 168 := scanned _ 160 8 (by decide +kernel)
+private theorem thirdRouteSlice0At160 : ValidOn (thirdRouteTest 0) 160 168 := by
+  rw [←fastThirdEq]
+  exact scanned _ 160 8 (by decide +kernel)
 private theorem thirdRouteAll0 : ValidOn (thirdRouteTest 0) 0 168 := (combine (combine (combine thirdRouteSlice0At0 thirdRouteSlice0At16) (combine thirdRouteSlice0At32 (combine thirdRouteSlice0At48 thirdRouteSlice0At64))) (combine (combine thirdRouteSlice0At80 (combine thirdRouteSlice0At96 thirdRouteSlice0At112)) (combine thirdRouteSlice0At128 (combine thirdRouteSlice0At144 thirdRouteSlice0At160))))
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice1At0 : ValidOn (thirdRouteTest 1) 0 16 := scanned _ 0 16 (by decide +kernel)
+private theorem thirdRouteSlice1At0 : ValidOn (thirdRouteTest 1) 0 16 := by
+  rw [←fastThirdEq]
+  exact scanned _ 0 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice1At16 : ValidOn (thirdRouteTest 1) 16 32 := scanned _ 16 16 (by decide +kernel)
+private theorem thirdRouteSlice1At16 : ValidOn (thirdRouteTest 1) 16 32 := by
+  rw [←fastThirdEq]
+  exact scanned _ 16 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice1At32 : ValidOn (thirdRouteTest 1) 32 48 := scanned _ 32 16 (by decide +kernel)
+private theorem thirdRouteSlice1At32 : ValidOn (thirdRouteTest 1) 32 48 := by
+  rw [←fastThirdEq]
+  exact scanned _ 32 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice1At48 : ValidOn (thirdRouteTest 1) 48 64 := scanned _ 48 16 (by decide +kernel)
+private theorem thirdRouteSlice1At48 : ValidOn (thirdRouteTest 1) 48 64 := by
+  rw [←fastThirdEq]
+  exact scanned _ 48 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice1At64 : ValidOn (thirdRouteTest 1) 64 80 := scanned _ 64 16 (by decide +kernel)
+private theorem thirdRouteSlice1At64 : ValidOn (thirdRouteTest 1) 64 80 := by
+  rw [←fastThirdEq]
+  exact scanned _ 64 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice1At80 : ValidOn (thirdRouteTest 1) 80 96 := scanned _ 80 16 (by decide +kernel)
+private theorem thirdRouteSlice1At80 : ValidOn (thirdRouteTest 1) 80 96 := by
+  rw [←fastThirdEq]
+  exact scanned _ 80 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice1At96 : ValidOn (thirdRouteTest 1) 96 112 := scanned _ 96 16 (by decide +kernel)
+private theorem thirdRouteSlice1At96 : ValidOn (thirdRouteTest 1) 96 112 := by
+  rw [←fastThirdEq]
+  exact scanned _ 96 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice1At112 : ValidOn (thirdRouteTest 1) 112 128 := scanned _ 112 16 (by decide +kernel)
+private theorem thirdRouteSlice1At112 : ValidOn (thirdRouteTest 1) 112 128 := by
+  rw [←fastThirdEq]
+  exact scanned _ 112 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice1At128 : ValidOn (thirdRouteTest 1) 128 144 := scanned _ 128 16 (by decide +kernel)
+private theorem thirdRouteSlice1At128 : ValidOn (thirdRouteTest 1) 128 144 := by
+  rw [←fastThirdEq]
+  exact scanned _ 128 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice1At144 : ValidOn (thirdRouteTest 1) 144 160 := scanned _ 144 16 (by decide +kernel)
+private theorem thirdRouteSlice1At144 : ValidOn (thirdRouteTest 1) 144 160 := by
+  rw [←fastThirdEq]
+  exact scanned _ 144 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice1At160 : ValidOn (thirdRouteTest 1) 160 168 := scanned _ 160 8 (by decide +kernel)
+private theorem thirdRouteSlice1At160 : ValidOn (thirdRouteTest 1) 160 168 := by
+  rw [←fastThirdEq]
+  exact scanned _ 160 8 (by decide +kernel)
 private theorem thirdRouteAll1 : ValidOn (thirdRouteTest 1) 0 168 := (combine (combine (combine thirdRouteSlice1At0 thirdRouteSlice1At16) (combine thirdRouteSlice1At32 (combine thirdRouteSlice1At48 thirdRouteSlice1At64))) (combine (combine thirdRouteSlice1At80 (combine thirdRouteSlice1At96 thirdRouteSlice1At112)) (combine thirdRouteSlice1At128 (combine thirdRouteSlice1At144 thirdRouteSlice1At160))))
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice2At0 : ValidOn (thirdRouteTest 2) 0 16 := scanned _ 0 16 (by decide +kernel)
+private theorem thirdRouteSlice2At0 : ValidOn (thirdRouteTest 2) 0 16 := by
+  rw [←fastThirdEq]
+  exact scanned _ 0 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice2At16 : ValidOn (thirdRouteTest 2) 16 32 := scanned _ 16 16 (by decide +kernel)
+private theorem thirdRouteSlice2At16 : ValidOn (thirdRouteTest 2) 16 32 := by
+  rw [←fastThirdEq]
+  exact scanned _ 16 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice2At32 : ValidOn (thirdRouteTest 2) 32 48 := scanned _ 32 16 (by decide +kernel)
+private theorem thirdRouteSlice2At32 : ValidOn (thirdRouteTest 2) 32 48 := by
+  rw [←fastThirdEq]
+  exact scanned _ 32 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice2At48 : ValidOn (thirdRouteTest 2) 48 64 := scanned _ 48 16 (by decide +kernel)
+private theorem thirdRouteSlice2At48 : ValidOn (thirdRouteTest 2) 48 64 := by
+  rw [←fastThirdEq]
+  exact scanned _ 48 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice2At64 : ValidOn (thirdRouteTest 2) 64 80 := scanned _ 64 16 (by decide +kernel)
+private theorem thirdRouteSlice2At64 : ValidOn (thirdRouteTest 2) 64 80 := by
+  rw [←fastThirdEq]
+  exact scanned _ 64 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice2At80 : ValidOn (thirdRouteTest 2) 80 96 := scanned _ 80 16 (by decide +kernel)
+private theorem thirdRouteSlice2At80 : ValidOn (thirdRouteTest 2) 80 96 := by
+  rw [←fastThirdEq]
+  exact scanned _ 80 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice2At96 : ValidOn (thirdRouteTest 2) 96 112 := scanned _ 96 16 (by decide +kernel)
+private theorem thirdRouteSlice2At96 : ValidOn (thirdRouteTest 2) 96 112 := by
+  rw [←fastThirdEq]
+  exact scanned _ 96 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice2At112 : ValidOn (thirdRouteTest 2) 112 128 := scanned _ 112 16 (by decide +kernel)
+private theorem thirdRouteSlice2At112 : ValidOn (thirdRouteTest 2) 112 128 := by
+  rw [←fastThirdEq]
+  exact scanned _ 112 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice2At128 : ValidOn (thirdRouteTest 2) 128 144 := scanned _ 128 16 (by decide +kernel)
+private theorem thirdRouteSlice2At128 : ValidOn (thirdRouteTest 2) 128 144 := by
+  rw [←fastThirdEq]
+  exact scanned _ 128 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice2At144 : ValidOn (thirdRouteTest 2) 144 160 := scanned _ 144 16 (by decide +kernel)
+private theorem thirdRouteSlice2At144 : ValidOn (thirdRouteTest 2) 144 160 := by
+  rw [←fastThirdEq]
+  exact scanned _ 144 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice2At160 : ValidOn (thirdRouteTest 2) 160 168 := scanned _ 160 8 (by decide +kernel)
+private theorem thirdRouteSlice2At160 : ValidOn (thirdRouteTest 2) 160 168 := by
+  rw [←fastThirdEq]
+  exact scanned _ 160 8 (by decide +kernel)
 private theorem thirdRouteAll2 : ValidOn (thirdRouteTest 2) 0 168 := (combine (combine (combine thirdRouteSlice2At0 thirdRouteSlice2At16) (combine thirdRouteSlice2At32 (combine thirdRouteSlice2At48 thirdRouteSlice2At64))) (combine (combine thirdRouteSlice2At80 (combine thirdRouteSlice2At96 thirdRouteSlice2At112)) (combine thirdRouteSlice2At128 (combine thirdRouteSlice2At144 thirdRouteSlice2At160))))
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice3At0 : ValidOn (thirdRouteTest 3) 0 16 := scanned _ 0 16 (by decide +kernel)
+private theorem thirdRouteSlice3At0 : ValidOn (thirdRouteTest 3) 0 16 := by
+  rw [←fastThirdEq]
+  exact scanned _ 0 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice3At16 : ValidOn (thirdRouteTest 3) 16 32 := scanned _ 16 16 (by decide +kernel)
+private theorem thirdRouteSlice3At16 : ValidOn (thirdRouteTest 3) 16 32 := by
+  rw [←fastThirdEq]
+  exact scanned _ 16 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice3At32 : ValidOn (thirdRouteTest 3) 32 48 := scanned _ 32 16 (by decide +kernel)
+private theorem thirdRouteSlice3At32 : ValidOn (thirdRouteTest 3) 32 48 := by
+  rw [←fastThirdEq]
+  exact scanned _ 32 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice3At48 : ValidOn (thirdRouteTest 3) 48 64 := scanned _ 48 16 (by decide +kernel)
+private theorem thirdRouteSlice3At48 : ValidOn (thirdRouteTest 3) 48 64 := by
+  rw [←fastThirdEq]
+  exact scanned _ 48 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice3At64 : ValidOn (thirdRouteTest 3) 64 80 := scanned _ 64 16 (by decide +kernel)
+private theorem thirdRouteSlice3At64 : ValidOn (thirdRouteTest 3) 64 80 := by
+  rw [←fastThirdEq]
+  exact scanned _ 64 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice3At80 : ValidOn (thirdRouteTest 3) 80 96 := scanned _ 80 16 (by decide +kernel)
+private theorem thirdRouteSlice3At80 : ValidOn (thirdRouteTest 3) 80 96 := by
+  rw [←fastThirdEq]
+  exact scanned _ 80 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice3At96 : ValidOn (thirdRouteTest 3) 96 112 := scanned _ 96 16 (by decide +kernel)
+private theorem thirdRouteSlice3At96 : ValidOn (thirdRouteTest 3) 96 112 := by
+  rw [←fastThirdEq]
+  exact scanned _ 96 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice3At112 : ValidOn (thirdRouteTest 3) 112 128 := scanned _ 112 16 (by decide +kernel)
+private theorem thirdRouteSlice3At112 : ValidOn (thirdRouteTest 3) 112 128 := by
+  rw [←fastThirdEq]
+  exact scanned _ 112 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice3At128 : ValidOn (thirdRouteTest 3) 128 144 := scanned _ 128 16 (by decide +kernel)
+private theorem thirdRouteSlice3At128 : ValidOn (thirdRouteTest 3) 128 144 := by
+  rw [←fastThirdEq]
+  exact scanned _ 128 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice3At144 : ValidOn (thirdRouteTest 3) 144 160 := scanned _ 144 16 (by decide +kernel)
+private theorem thirdRouteSlice3At144 : ValidOn (thirdRouteTest 3) 144 160 := by
+  rw [←fastThirdEq]
+  exact scanned _ 144 16 (by decide +kernel)
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 0 in
-private theorem thirdRouteSlice3At160 : ValidOn (thirdRouteTest 3) 160 168 := scanned _ 160 8 (by decide +kernel)
+private theorem thirdRouteSlice3At160 : ValidOn (thirdRouteTest 3) 160 168 := by
+  rw [←fastThirdEq]
+  exact scanned _ 160 8 (by decide +kernel)
 private theorem thirdRouteAll3 : ValidOn (thirdRouteTest 3) 0 168 := (combine (combine (combine thirdRouteSlice3At0 thirdRouteSlice3At16) (combine thirdRouteSlice3At32 (combine thirdRouteSlice3At48 thirdRouteSlice3At64))) (combine (combine thirdRouteSlice3At80 (combine thirdRouteSlice3At96 thirdRouteSlice3At112)) (combine thirdRouteSlice3At128 (combine thirdRouteSlice3At144 thirdRouteSlice3At160))))
 private theorem thirdRouteChecked (v : Fin 4) (h : H) : thirdRouteTest v h.val = true := by
   have a : ValidOn (thirdRouteTest v) 0 168 := by
@@ -506,464 +659,753 @@ private def fourthTest (i : Fin 20) (j : Nat) : Bool :=
   let q := fourth i h
   decide (h ∈ tripleMarks i) ||
     (((h :: tripleMarks i).map (travel q.2)).toFinset == (quadMarks q.1).toFinset)
+private def fastFourth (i : Fin 20) (j : Nat) : Bool :=
+  let h := Fin.ofNat 168 j
+  let q := fourth i h
+  decide (h ∈ tripleMarks i) ||
+    (((h :: tripleMarks i).map (fastTravel q.2)).toFinset == (quadMarks q.1).toFinset)
+private theorem fastFourthEq (i : Fin 20) : fastFourth i = fourthTest i := by
+  funext j
+  simp only [fastFourth,fourthTest,fastTravelEq]
+
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route0At0 : ValidOn (fourthTest 0) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route0At0 : ValidOn (fourthTest 0) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route0At24 : ValidOn (fourthTest 0) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route0At24 : ValidOn (fourthTest 0) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route0At48 : ValidOn (fourthTest 0) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route0At48 : ValidOn (fourthTest 0) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route0At72 : ValidOn (fourthTest 0) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route0At72 : ValidOn (fourthTest 0) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route0At96 : ValidOn (fourthTest 0) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route0At96 : ValidOn (fourthTest 0) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route0At120 : ValidOn (fourthTest 0) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route0At120 : ValidOn (fourthTest 0) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route0At144 : ValidOn (fourthTest 0) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route0At144 : ValidOn (fourthTest 0) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll0 : ValidOn (fourthTest 0) 0 168 := (combine (combine route0At0 (combine route0At24 route0At48)) (combine (combine route0At72 route0At96) (combine route0At120 route0At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route1At0 : ValidOn (fourthTest 1) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route1At0 : ValidOn (fourthTest 1) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route1At24 : ValidOn (fourthTest 1) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route1At24 : ValidOn (fourthTest 1) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route1At48 : ValidOn (fourthTest 1) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route1At48 : ValidOn (fourthTest 1) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route1At72 : ValidOn (fourthTest 1) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route1At72 : ValidOn (fourthTest 1) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route1At96 : ValidOn (fourthTest 1) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route1At96 : ValidOn (fourthTest 1) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route1At120 : ValidOn (fourthTest 1) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route1At120 : ValidOn (fourthTest 1) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route1At144 : ValidOn (fourthTest 1) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route1At144 : ValidOn (fourthTest 1) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll1 : ValidOn (fourthTest 1) 0 168 := (combine (combine route1At0 (combine route1At24 route1At48)) (combine (combine route1At72 route1At96) (combine route1At120 route1At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route2At0 : ValidOn (fourthTest 2) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route2At0 : ValidOn (fourthTest 2) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route2At24 : ValidOn (fourthTest 2) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route2At24 : ValidOn (fourthTest 2) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route2At48 : ValidOn (fourthTest 2) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route2At48 : ValidOn (fourthTest 2) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route2At72 : ValidOn (fourthTest 2) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route2At72 : ValidOn (fourthTest 2) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route2At96 : ValidOn (fourthTest 2) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route2At96 : ValidOn (fourthTest 2) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route2At120 : ValidOn (fourthTest 2) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route2At120 : ValidOn (fourthTest 2) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route2At144 : ValidOn (fourthTest 2) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route2At144 : ValidOn (fourthTest 2) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll2 : ValidOn (fourthTest 2) 0 168 := (combine (combine route2At0 (combine route2At24 route2At48)) (combine (combine route2At72 route2At96) (combine route2At120 route2At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route3At0 : ValidOn (fourthTest 3) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route3At0 : ValidOn (fourthTest 3) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route3At24 : ValidOn (fourthTest 3) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route3At24 : ValidOn (fourthTest 3) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route3At48 : ValidOn (fourthTest 3) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route3At48 : ValidOn (fourthTest 3) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route3At72 : ValidOn (fourthTest 3) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route3At72 : ValidOn (fourthTest 3) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route3At96 : ValidOn (fourthTest 3) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route3At96 : ValidOn (fourthTest 3) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route3At120 : ValidOn (fourthTest 3) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route3At120 : ValidOn (fourthTest 3) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route3At144 : ValidOn (fourthTest 3) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route3At144 : ValidOn (fourthTest 3) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll3 : ValidOn (fourthTest 3) 0 168 := (combine (combine route3At0 (combine route3At24 route3At48)) (combine (combine route3At72 route3At96) (combine route3At120 route3At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route4At0 : ValidOn (fourthTest 4) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route4At0 : ValidOn (fourthTest 4) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route4At24 : ValidOn (fourthTest 4) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route4At24 : ValidOn (fourthTest 4) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route4At48 : ValidOn (fourthTest 4) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route4At48 : ValidOn (fourthTest 4) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route4At72 : ValidOn (fourthTest 4) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route4At72 : ValidOn (fourthTest 4) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route4At96 : ValidOn (fourthTest 4) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route4At96 : ValidOn (fourthTest 4) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route4At120 : ValidOn (fourthTest 4) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route4At120 : ValidOn (fourthTest 4) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route4At144 : ValidOn (fourthTest 4) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route4At144 : ValidOn (fourthTest 4) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll4 : ValidOn (fourthTest 4) 0 168 := (combine (combine route4At0 (combine route4At24 route4At48)) (combine (combine route4At72 route4At96) (combine route4At120 route4At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route5At0 : ValidOn (fourthTest 5) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route5At0 : ValidOn (fourthTest 5) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route5At24 : ValidOn (fourthTest 5) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route5At24 : ValidOn (fourthTest 5) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route5At48 : ValidOn (fourthTest 5) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route5At48 : ValidOn (fourthTest 5) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route5At72 : ValidOn (fourthTest 5) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route5At72 : ValidOn (fourthTest 5) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route5At96 : ValidOn (fourthTest 5) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route5At96 : ValidOn (fourthTest 5) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route5At120 : ValidOn (fourthTest 5) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route5At120 : ValidOn (fourthTest 5) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route5At144 : ValidOn (fourthTest 5) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route5At144 : ValidOn (fourthTest 5) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll5 : ValidOn (fourthTest 5) 0 168 := (combine (combine route5At0 (combine route5At24 route5At48)) (combine (combine route5At72 route5At96) (combine route5At120 route5At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route6At0 : ValidOn (fourthTest 6) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route6At0 : ValidOn (fourthTest 6) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route6At24 : ValidOn (fourthTest 6) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route6At24 : ValidOn (fourthTest 6) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route6At48 : ValidOn (fourthTest 6) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route6At48 : ValidOn (fourthTest 6) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route6At72 : ValidOn (fourthTest 6) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route6At72 : ValidOn (fourthTest 6) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route6At96 : ValidOn (fourthTest 6) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route6At96 : ValidOn (fourthTest 6) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route6At120 : ValidOn (fourthTest 6) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route6At120 : ValidOn (fourthTest 6) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route6At144 : ValidOn (fourthTest 6) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route6At144 : ValidOn (fourthTest 6) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll6 : ValidOn (fourthTest 6) 0 168 := (combine (combine route6At0 (combine route6At24 route6At48)) (combine (combine route6At72 route6At96) (combine route6At120 route6At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route7At0 : ValidOn (fourthTest 7) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route7At0 : ValidOn (fourthTest 7) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route7At24 : ValidOn (fourthTest 7) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route7At24 : ValidOn (fourthTest 7) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route7At48 : ValidOn (fourthTest 7) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route7At48 : ValidOn (fourthTest 7) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route7At72 : ValidOn (fourthTest 7) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route7At72 : ValidOn (fourthTest 7) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route7At96 : ValidOn (fourthTest 7) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route7At96 : ValidOn (fourthTest 7) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route7At120 : ValidOn (fourthTest 7) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route7At120 : ValidOn (fourthTest 7) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route7At144 : ValidOn (fourthTest 7) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route7At144 : ValidOn (fourthTest 7) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll7 : ValidOn (fourthTest 7) 0 168 := (combine (combine route7At0 (combine route7At24 route7At48)) (combine (combine route7At72 route7At96) (combine route7At120 route7At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route8At0 : ValidOn (fourthTest 8) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route8At0 : ValidOn (fourthTest 8) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route8At24 : ValidOn (fourthTest 8) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route8At24 : ValidOn (fourthTest 8) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route8At48 : ValidOn (fourthTest 8) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route8At48 : ValidOn (fourthTest 8) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route8At72 : ValidOn (fourthTest 8) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route8At72 : ValidOn (fourthTest 8) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route8At96 : ValidOn (fourthTest 8) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route8At96 : ValidOn (fourthTest 8) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route8At120 : ValidOn (fourthTest 8) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route8At120 : ValidOn (fourthTest 8) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route8At144 : ValidOn (fourthTest 8) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route8At144 : ValidOn (fourthTest 8) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll8 : ValidOn (fourthTest 8) 0 168 := (combine (combine route8At0 (combine route8At24 route8At48)) (combine (combine route8At72 route8At96) (combine route8At120 route8At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route9At0 : ValidOn (fourthTest 9) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route9At0 : ValidOn (fourthTest 9) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route9At24 : ValidOn (fourthTest 9) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route9At24 : ValidOn (fourthTest 9) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route9At48 : ValidOn (fourthTest 9) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route9At48 : ValidOn (fourthTest 9) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route9At72 : ValidOn (fourthTest 9) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route9At72 : ValidOn (fourthTest 9) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route9At96 : ValidOn (fourthTest 9) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route9At96 : ValidOn (fourthTest 9) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route9At120 : ValidOn (fourthTest 9) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route9At120 : ValidOn (fourthTest 9) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route9At144 : ValidOn (fourthTest 9) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route9At144 : ValidOn (fourthTest 9) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll9 : ValidOn (fourthTest 9) 0 168 := (combine (combine route9At0 (combine route9At24 route9At48)) (combine (combine route9At72 route9At96) (combine route9At120 route9At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route10At0 : ValidOn (fourthTest 10) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route10At0 : ValidOn (fourthTest 10) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route10At24 : ValidOn (fourthTest 10) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route10At24 : ValidOn (fourthTest 10) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route10At48 : ValidOn (fourthTest 10) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route10At48 : ValidOn (fourthTest 10) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route10At72 : ValidOn (fourthTest 10) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route10At72 : ValidOn (fourthTest 10) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route10At96 : ValidOn (fourthTest 10) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route10At96 : ValidOn (fourthTest 10) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route10At120 : ValidOn (fourthTest 10) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route10At120 : ValidOn (fourthTest 10) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route10At144 : ValidOn (fourthTest 10) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route10At144 : ValidOn (fourthTest 10) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll10 : ValidOn (fourthTest 10) 0 168 := (combine (combine route10At0 (combine route10At24 route10At48)) (combine (combine route10At72 route10At96) (combine route10At120 route10At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route11At0 : ValidOn (fourthTest 11) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route11At0 : ValidOn (fourthTest 11) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route11At24 : ValidOn (fourthTest 11) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route11At24 : ValidOn (fourthTest 11) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route11At48 : ValidOn (fourthTest 11) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route11At48 : ValidOn (fourthTest 11) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route11At72 : ValidOn (fourthTest 11) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route11At72 : ValidOn (fourthTest 11) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route11At96 : ValidOn (fourthTest 11) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route11At96 : ValidOn (fourthTest 11) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route11At120 : ValidOn (fourthTest 11) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route11At120 : ValidOn (fourthTest 11) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route11At144 : ValidOn (fourthTest 11) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route11At144 : ValidOn (fourthTest 11) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll11 : ValidOn (fourthTest 11) 0 168 := (combine (combine route11At0 (combine route11At24 route11At48)) (combine (combine route11At72 route11At96) (combine route11At120 route11At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route12At0 : ValidOn (fourthTest 12) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route12At0 : ValidOn (fourthTest 12) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route12At24 : ValidOn (fourthTest 12) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route12At24 : ValidOn (fourthTest 12) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route12At48 : ValidOn (fourthTest 12) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route12At48 : ValidOn (fourthTest 12) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route12At72 : ValidOn (fourthTest 12) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route12At72 : ValidOn (fourthTest 12) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route12At96 : ValidOn (fourthTest 12) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route12At96 : ValidOn (fourthTest 12) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route12At120 : ValidOn (fourthTest 12) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route12At120 : ValidOn (fourthTest 12) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route12At144 : ValidOn (fourthTest 12) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route12At144 : ValidOn (fourthTest 12) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll12 : ValidOn (fourthTest 12) 0 168 := (combine (combine route12At0 (combine route12At24 route12At48)) (combine (combine route12At72 route12At96) (combine route12At120 route12At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route13At0 : ValidOn (fourthTest 13) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route13At0 : ValidOn (fourthTest 13) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route13At24 : ValidOn (fourthTest 13) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route13At24 : ValidOn (fourthTest 13) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route13At48 : ValidOn (fourthTest 13) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route13At48 : ValidOn (fourthTest 13) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route13At72 : ValidOn (fourthTest 13) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route13At72 : ValidOn (fourthTest 13) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route13At96 : ValidOn (fourthTest 13) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route13At96 : ValidOn (fourthTest 13) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route13At120 : ValidOn (fourthTest 13) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route13At120 : ValidOn (fourthTest 13) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route13At144 : ValidOn (fourthTest 13) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route13At144 : ValidOn (fourthTest 13) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll13 : ValidOn (fourthTest 13) 0 168 := (combine (combine route13At0 (combine route13At24 route13At48)) (combine (combine route13At72 route13At96) (combine route13At120 route13At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route14At0 : ValidOn (fourthTest 14) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route14At0 : ValidOn (fourthTest 14) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route14At24 : ValidOn (fourthTest 14) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route14At24 : ValidOn (fourthTest 14) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route14At48 : ValidOn (fourthTest 14) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route14At48 : ValidOn (fourthTest 14) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route14At72 : ValidOn (fourthTest 14) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route14At72 : ValidOn (fourthTest 14) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route14At96 : ValidOn (fourthTest 14) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route14At96 : ValidOn (fourthTest 14) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route14At120 : ValidOn (fourthTest 14) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route14At120 : ValidOn (fourthTest 14) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route14At144 : ValidOn (fourthTest 14) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route14At144 : ValidOn (fourthTest 14) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll14 : ValidOn (fourthTest 14) 0 168 := (combine (combine route14At0 (combine route14At24 route14At48)) (combine (combine route14At72 route14At96) (combine route14At120 route14At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route15At0 : ValidOn (fourthTest 15) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route15At0 : ValidOn (fourthTest 15) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route15At24 : ValidOn (fourthTest 15) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route15At24 : ValidOn (fourthTest 15) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route15At48 : ValidOn (fourthTest 15) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route15At48 : ValidOn (fourthTest 15) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route15At72 : ValidOn (fourthTest 15) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route15At72 : ValidOn (fourthTest 15) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route15At96 : ValidOn (fourthTest 15) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route15At96 : ValidOn (fourthTest 15) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route15At120 : ValidOn (fourthTest 15) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route15At120 : ValidOn (fourthTest 15) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route15At144 : ValidOn (fourthTest 15) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route15At144 : ValidOn (fourthTest 15) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll15 : ValidOn (fourthTest 15) 0 168 := (combine (combine route15At0 (combine route15At24 route15At48)) (combine (combine route15At72 route15At96) (combine route15At120 route15At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route16At0 : ValidOn (fourthTest 16) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route16At0 : ValidOn (fourthTest 16) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route16At24 : ValidOn (fourthTest 16) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route16At24 : ValidOn (fourthTest 16) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route16At48 : ValidOn (fourthTest 16) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route16At48 : ValidOn (fourthTest 16) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route16At72 : ValidOn (fourthTest 16) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route16At72 : ValidOn (fourthTest 16) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route16At96 : ValidOn (fourthTest 16) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route16At96 : ValidOn (fourthTest 16) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route16At120 : ValidOn (fourthTest 16) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route16At120 : ValidOn (fourthTest 16) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route16At144 : ValidOn (fourthTest 16) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route16At144 : ValidOn (fourthTest 16) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll16 : ValidOn (fourthTest 16) 0 168 := (combine (combine route16At0 (combine route16At24 route16At48)) (combine (combine route16At72 route16At96) (combine route16At120 route16At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route17At0 : ValidOn (fourthTest 17) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route17At0 : ValidOn (fourthTest 17) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route17At24 : ValidOn (fourthTest 17) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route17At24 : ValidOn (fourthTest 17) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route17At48 : ValidOn (fourthTest 17) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route17At48 : ValidOn (fourthTest 17) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route17At72 : ValidOn (fourthTest 17) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route17At72 : ValidOn (fourthTest 17) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route17At96 : ValidOn (fourthTest 17) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route17At96 : ValidOn (fourthTest 17) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route17At120 : ValidOn (fourthTest 17) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route17At120 : ValidOn (fourthTest 17) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route17At144 : ValidOn (fourthTest 17) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route17At144 : ValidOn (fourthTest 17) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll17 : ValidOn (fourthTest 17) 0 168 := (combine (combine route17At0 (combine route17At24 route17At48)) (combine (combine route17At72 route17At96) (combine route17At120 route17At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route18At0 : ValidOn (fourthTest 18) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route18At0 : ValidOn (fourthTest 18) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route18At24 : ValidOn (fourthTest 18) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route18At24 : ValidOn (fourthTest 18) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route18At48 : ValidOn (fourthTest 18) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route18At48 : ValidOn (fourthTest 18) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route18At72 : ValidOn (fourthTest 18) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route18At72 : ValidOn (fourthTest 18) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route18At96 : ValidOn (fourthTest 18) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route18At96 : ValidOn (fourthTest 18) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route18At120 : ValidOn (fourthTest 18) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route18At120 : ValidOn (fourthTest 18) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route18At144 : ValidOn (fourthTest 18) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route18At144 : ValidOn (fourthTest 18) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll18 : ValidOn (fourthTest 18) 0 168 := (combine (combine route18At0 (combine route18At24 route18At48)) (combine (combine route18At72 route18At96) (combine route18At120 route18At144)))
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route19At0 : ValidOn (fourthTest 19) 0 24 := scanned _ 0 24 (by decide +kernel)
+private theorem route19At0 : ValidOn (fourthTest 19) 0 24 := by
+  rw [←fastFourthEq]
+  exact scanned _ 0 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route19At24 : ValidOn (fourthTest 19) 24 48 := scanned _ 24 24 (by decide +kernel)
+private theorem route19At24 : ValidOn (fourthTest 19) 24 48 := by
+  rw [←fastFourthEq]
+  exact scanned _ 24 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route19At48 : ValidOn (fourthTest 19) 48 72 := scanned _ 48 24 (by decide +kernel)
+private theorem route19At48 : ValidOn (fourthTest 19) 48 72 := by
+  rw [←fastFourthEq]
+  exact scanned _ 48 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route19At72 : ValidOn (fourthTest 19) 72 96 := scanned _ 72 24 (by decide +kernel)
+private theorem route19At72 : ValidOn (fourthTest 19) 72 96 := by
+  rw [←fastFourthEq]
+  exact scanned _ 72 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route19At96 : ValidOn (fourthTest 19) 96 120 := scanned _ 96 24 (by decide +kernel)
+private theorem route19At96 : ValidOn (fourthTest 19) 96 120 := by
+  rw [←fastFourthEq]
+  exact scanned _ 96 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route19At120 : ValidOn (fourthTest 19) 120 144 := scanned _ 120 24 (by decide +kernel)
+private theorem route19At120 : ValidOn (fourthTest 19) 120 144 := by
+  rw [←fastFourthEq]
+  exact scanned _ 120 24 (by decide +kernel)
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-private theorem route19At144 : ValidOn (fourthTest 19) 144 168 := scanned _ 144 24 (by decide +kernel)
+private theorem route19At144 : ValidOn (fourthTest 19) 144 168 := by
+  rw [←fastFourthEq]
+  exact scanned _ 144 24 (by decide +kernel)
 private theorem routeAll19 : ValidOn (fourthTest 19) 0 168 := (combine (combine route19At0 (combine route19At24 route19At48)) (combine (combine route19At72 route19At96) (combine route19At120 route19At144)))
 
 

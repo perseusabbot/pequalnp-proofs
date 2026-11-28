@@ -122,6 +122,8 @@ def check_routes(checker, source, tables, sym, tiles, generators, marks, leaf_ma
     maxima = checker.maximum
     labels = {b: i for i, b in enumerate(maxima)}
     actions = [[labels[move(b, g)] for b in maxima] for g in generators]
+    expected_words = [sum(label << (8 * i) for i, label in enumerate(action)) for action in actions]
+    require(array(sym, 'generatorWords') == expected_words, 'Packed maximum-label actions differ')
     require(actions[:9] == array(source, 'genLabels'), 'Upstream actions differ from the coordinate maps')
     reduction = (HERE/'src/ReductionAction.lean').read_text() + (HERE/'src/ReductionSymmetry.lean').read_text()
     for text in [sym, reduction]:
@@ -203,7 +205,7 @@ def check_routes(checker, source, tables, sym, tiles, generators, marks, leaf_ma
             require(sorted(act_word(actions, word, x) for x in source_marks) == sorted([*quadruples[k], extra]),
                     'Exceptional quartet transport changes its five marked labels')
             six_count += 1
-    return dict(pair_heavy_routes=observed, pair_paths=len(paths), normalized_pair_extensions=pair_count,
+    return dict(packed_symmetry_labels=sum(len(action) for action in actions), pair_heavy_routes=observed, pair_paths=len(paths), normalized_pair_extensions=pair_count,
                 normalized_triple_extensions=triple_count, normalized_quadruple_extensions=quad_count,
                 exceptional_quartet_extensions=six_count)
 

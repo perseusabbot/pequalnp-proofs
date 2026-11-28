@@ -15,6 +15,7 @@
   "compared_cell_weights": 169785,
   "checked_illegal_cell_weights": 40425,
   "disjoint_shift_digits": 9261,
+  "packed_symmetry_labels": 1680,
   "pair_heavy_routes": [
     1260,
     740,
