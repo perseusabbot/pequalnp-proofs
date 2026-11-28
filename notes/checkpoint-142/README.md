@@ -28,6 +28,10 @@ Independently of the search, Lean proves that any cover of size at most 14 with 
 $$A-336+24(21-k) \le 6\sum_p\sqrt{\sum_qD_{pq}^2}.$$
 The proof uses the signed incidence matrix of the posted board and the orthogonal complement of the span of the rectangle row indicators. Applying the scalar inequality $2ax\le x^2+a^2$ and summing gives rational bounds on $\sum_{pq}\binom{D_{pq}}2$. With total area at most 392, 400, 408 or 416 and at most fourteen rectangles, this sum is at least 6, 4, 3 or 1 respectively. A second list theorem takes the count of positions above area 28 directly and derives the triple-covered cell for three or fewer such positions. Both statements count repeated entries. [Concentration proof](src/ShapeConcentration.lean) · [List area bound](src/ShapeProfile.lean)
 
+## Improving the 334-cell example
+
+A known family of fourteen rectangles covers 334 of the 336 zeros. If five of these rectangles are retained, the best coverage attainable by fourteen rectangles is exactly 334. The search closed all 962 symmetry representatives in 211,012,447,801 states. They account for all 2,002 choices of five members and 225,106,560 distinct sets obtained under board symmetries. A family reaching 335 must replace at least ten rectangles of the example and of every symmetry image of it. Two sampled cases reproduced 81,688,406 search states exactly. [Complete result and recovery](near-nine.md)
+
 ## Reproduction
 
 Use Python 3, NumPy, SciPy and a C++20 compiler. The matrix file is in the pinned upstream checkout at revision `501dda8586110abcaebe0ea32060309d020bb2ee`. Run from this directory.
@@ -40,6 +44,7 @@ python3 -B inputs.py "$matrix"
 python3 -B terminals.py "$matrix"
 python3 -B weight_search.py "$matrix"
 python3 -B weight_controls.py "$matrix"
+python3 -B near_nine.py --replay
 python3 -B frontier-four.py
 python3 -B frontier.py audit
 python3 -B frontier_crosscheck.py
