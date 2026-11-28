@@ -1,0 +1,33 @@
+{
+  "excluded_orbits": 235,
+  "represented_four_subsets": 32018910,
+  "search_states": 15856432,
+  "decision_sha256": "7c09871a80588d277a2eb61a740845fe4949e6368d5b6d22bf50d3998d35ead9",
+  "independently_rebuilt_candidate_pools": 235,
+  "new_orbits": [
+    61,
+    69,
+    70,
+    137,
+    138,
+    152,
+    159,
+    160,
+    163,
+    201,
+    204,
+    226,
+    229
+  ],
+  "same_mode_and_counters": 220,
+  "prior_orbits_with_second_mode": [
+    48,
+    126
+  ],
+  "unrestricted": {
+    "orbits": 10,
+    "represented_four_subsets": 1572480,
+    "search_states": 5831380585,
+    "decision_sha256": "78b2bdebbb407e4aaf86fa47880e1feaa72552b4293f8cf8ee57f150897d5378"
+  }
+}

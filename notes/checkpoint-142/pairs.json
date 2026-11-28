@@ -1,0 +1,53 @@
+{
+  "pair_orbits": 4,
+  "physical_pairs": 14028,
+  "eligible_rectangles": 3240,
+  "unconditional_children": 146,
+  "packet_sha256": "2d7253a3a76fba4cfaa36994620f0e7b82439e2d3f773628bce4fc6ed6d6cddc",
+  "decisions": [
+    {
+      "maximum": [
+        0,
+        1
+      ],
+      "eligible_rectangles": 1260,
+      "child_orbits": 68,
+      "minimum_child_margin": 1,
+      "root_weight": 3345,
+      "root_cap": 312
+    },
+    {
+      "maximum": [
+        0,
+        2
+      ],
+      "eligible_rectangles": 740,
+      "child_orbits": 29,
+      "minimum_child_margin": 1,
+      "root_weight": 3201,
+      "root_cap": 299
+    },
+    {
+      "maximum": [
+        1,
+        2
+      ],
+      "eligible_rectangles": 1240,
+      "child_orbits": 49,
+      "minimum_child_margin": 2,
+      "root_weight": 3052,
+      "root_cap": 292
+    },
+    {
+      "maximum": [
+        13,
+        14
+      ],
+      "eligible_rectangles": 0,
+      "child_orbits": 0,
+      "minimum_child_margin": null,
+      "root_weight": 312,
+      "root_cap": 28
+    }
+  ]
+}

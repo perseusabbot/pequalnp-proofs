@@ -1,0 +1,101 @@
+{
+  "pinned_board_sha256": "d036a648649d11adbb25b8ed6d9e7ac34d1edd24e56b14e8891e6408502a093a",
+  "inherited_four_packet_sha256": "892b8b4ea03dc43a3ff9814f9e1b47ee6213ab1d7eabb68df67f96944871f7c2",
+  "terminal_kind_counts": {
+    "clique": 7,
+    "weight": 7
+  },
+  "strata": [
+    {
+      "maxima": 4,
+      "extra_exceptional_budget": 9,
+      "roots": 235,
+      "search_nodes": 0,
+      "weighted_union_leaves": 0,
+      "pending_before_terminals": 0,
+      "distinct_terminal_families": 0
+    },
+    {
+      "maxima": 5,
+      "extra_exceptional_budget": 8,
+      "roots": 235,
+      "search_nodes": 235,
+      "weighted_union_leaves": 0,
+      "pending_before_terminals": 0,
+      "distinct_terminal_families": 0
+    },
+    {
+      "maxima": 6,
+      "extra_exceptional_budget": 7,
+      "roots": 235,
+      "search_nodes": 238,
+      "weighted_union_leaves": 4,
+      "pending_before_terminals": 0,
+      "distinct_terminal_families": 0
+    },
+    {
+      "maxima": 7,
+      "extra_exceptional_budget": 6,
+      "roots": 235,
+      "search_nodes": 951,
+      "weighted_union_leaves": 598,
+      "pending_before_terminals": 0,
+      "distinct_terminal_families": 0
+    },
+    {
+      "maxima": 8,
+      "extra_exceptional_budget": 5,
+      "roots": 235,
+      "search_nodes": 9789,
+      "weighted_union_leaves": 4167,
+      "pending_before_terminals": 23,
+      "distinct_terminal_families": 7
+    },
+    {
+      "maxima": 9,
+      "extra_exceptional_budget": 4,
+      "roots": 235,
+      "search_nodes": 31211,
+      "weighted_union_leaves": 3667,
+      "pending_before_terminals": 27,
+      "distinct_terminal_families": 5
+    },
+    {
+      "maxima": 10,
+      "extra_exceptional_budget": 3,
+      "roots": 235,
+      "search_nodes": 53252,
+      "weighted_union_leaves": 601,
+      "pending_before_terminals": 4,
+      "distinct_terminal_families": 2
+    },
+    {
+      "maxima": 11,
+      "extra_exceptional_budget": 2,
+      "roots": 235,
+      "search_nodes": 71988,
+      "weighted_union_leaves": 10,
+      "pending_before_terminals": 0,
+      "distinct_terminal_families": 0
+    },
+    {
+      "maxima": 12,
+      "extra_exceptional_budget": 1,
+      "roots": 235,
+      "search_nodes": 87757,
+      "weighted_union_leaves": 0,
+      "pending_before_terminals": 0,
+      "distinct_terminal_families": 0
+    },
+    {
+      "maxima": 13,
+      "extra_exceptional_budget": 0,
+      "roots": 235,
+      "search_nodes": 100782,
+      "weighted_union_leaves": 0,
+      "pending_before_terminals": 0,
+      "distinct_terminal_families": 0
+    }
+  ],
+  "exact_output_sha256": "e193e65576a9387171057a1bf1104ada39fbfd60f9b66605479ce8c02e0da109"
+}
