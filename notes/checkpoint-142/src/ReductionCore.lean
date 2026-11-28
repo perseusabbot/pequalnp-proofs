@@ -157,6 +157,29 @@ theorem keepSeeds (k : Nat) (S : Finset H) (T : Finset Box) (ct : S.card + T.car
       · exact Or.inr ⟨_,mem_union_right _ (List.mem_toFinset.mpr (List.mem_map_of_mem hb)),hi⟩
     · exact Or.inr ⟨_,mem_union_left _ hb,v⟩
 
+/-- Designate `k` distinct ovals and let all companions be arbitrary legal boxes. -/
+theorem deskSeeds {k : Nat} (hk : k ≤ 13)
+    (normalize : (∃ L : List Box, L.length ≤ 13 ∧ DeskCover L) ↔ Normalized k) :
+    (∃ L : List Box, L.length ≤ 13 ∧ DeskCover L) ↔
+      ∃ A : List H, A.Nodup ∧ A.length = k ∧
+        ∃ T : Finset Box, T.card ≤ 13-k ∧ family T ∧ covered A T := by
+  constructor
+  · intro ds
+    obtain ⟨S,T,lo,total,ok,_,cv⟩ := normalize.mp ds
+    exact keepSeeds k S T total.le ok cv lo
+  · rintro ⟨A,_,len,T,ct,ok,cv⟩
+    refine ⟨_,?_,toDeskCover ok cv⟩
+    simp only [List.length_append,List.length_map,length_toList,len]
+    omega
+
+/-- The first four labels of a duplicate-free list give a distinct quartet. -/
+theorem firstFourDistinct {a b c d : H} {L : List H} (dist : (a::b::c::d::L).Nodup) :
+    a ≠ b ∧ a ≠ c ∧ b ≠ c ∧ d ∉ [a,b,c] := by
+  have cut : ([a,b,c,d] ++ L).Nodup := dist
+  have small := (List.nodup_append.mp cut).1
+  simp only [List.nodup_cons,List.mem_cons,List.not_mem_nil,or_false,not_or] at small ⊢
+  exact ⟨small.1.1,small.1.2.1,small.2.1.1,Ne.symm small.1.2.2,Ne.symm small.2.1.2,Ne.symm small.2.2.1⟩
+
 #print axioms deskNormalized
 #print axioms extractOvals
 #print axioms atLeastTwo

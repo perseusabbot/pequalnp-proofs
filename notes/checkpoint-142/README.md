@@ -12,11 +12,13 @@ Suppose a normalized cover contains exactly $m$ maximum rectangles, where $4\le 
 
 The search orders additional maxima by their gains on the still-uncovered cells and assigns each candidate subset to its first member in that order. When the largest remaining gains sum to less than the required weight, every extension fails. This bound may overcount overlaps. Keeping the exact union when a rectangle is selected sharpens the next bound. At a surviving leaf the search tries the weights from every quartet in the selected family and its stabilizer. This leaves 54 marked configurations, comprising fourteen symmetry classes. Seven have enough pairwise incompatible residual cells to exceed the exceptional-rectangle budget. The other seven have integer weight certificates with strict margins against every exceptional rectangle. All ten possible values of $m$ were checked in 356,203 search nodes. [Search](weight_search.cpp) · [Terminal certificates](weight-terminals.json)
 
+Independent controls enumerate every subset in small domains of real maximum rectangles and compare the search’s answers and symmetry multiplicities to direct enumeration. All 33 tests agree, including exact-threshold cases. The terminal checker accepts all fourteen genuine witnesses and rejects fourteen altered ones. [Comparison](weight_controls.py) · [Receipt](weight-controls.json)
+
 The earlier overlap and three-maximum results complete the computational argument for the other counts. [Checkpoint 141](../checkpoint-141/README.md)
 
 ## A necessary overlap at size 14
 
-A 14-rectangle cover would have to cover some cell at least three times. Each of its eleven or more exceptional rectangles has area at most 28 and each of the other rectangles has area at most 36. The sum of the fourteen areas is therefore at most 416. The same upper bound applies to the original rectangles before enlargement.
+A 14-rectangle cover would have to cover some cell at least three times. Each of its eleven or more exceptional rectangles has area at most 28 and each of the other rectangles has area at most 36. The sum of the fourteen areas is therefore at most 416. If two original rectangles enlarged to the same maximum, merging them would give a cover by at most thirteen rectangles, already excluded computationally. The same area ceiling therefore applies to the original fourteen positions.
 
 Independently of the search, Lean proves that any cover of size at most 14 with no triply covered cell needs total area at least 420. Write $D_{pq}$ for coverage at a zero cell beyond its first hit, and zero at the other entries. Set $A$ equal to total area and $k$ equal to the number of rectangles. A row-by-row bound gives
 $$A-336+24(21-k) \le 6\sum_p\sqrt{\sum_qD_{pq}^2}.$$
@@ -31,6 +33,7 @@ upstream=/path/to/pequalnp-proofs
 matrix="$upstream/lean/PEqualNP/Outside/L_meta_9338.lean"
 python3 -B pairs.py "$matrix"
 python3 -B weight_search.py "$matrix"
+python3 -B weight_controls.py "$matrix"
 python3 -B frontier-four.py
 python3 -B frontier.py audit
 python3 -B frontier.py controls
