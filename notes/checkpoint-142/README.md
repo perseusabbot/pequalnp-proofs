@@ -14,6 +14,14 @@ The search orders additional maxima by their gains on the still-uncovered cells 
 
 The earlier overlap and three-maximum results complete the computational argument for the other counts. [Checkpoint 141](../checkpoint-141/README.md)
 
+## A necessary overlap at size 14
+
+A 14-rectangle cover would have to cover some cell at least three times. Each of its eleven or more exceptional rectangles has area at most 28 and each of the other rectangles has area at most 36. The sum of the fourteen areas is therefore at most 416. The same upper bound applies to the original rectangles before enlargement.
+
+Independently of the search, Lean proves that any cover of size at most 14 with no triply covered cell needs total area at least 420. Write $D_{pq}$ for coverage at a zero cell beyond its first hit, and zero at the other entries. Set $A$ equal to total area and $k$ equal to the number of rectangles. A row-by-row bound gives
+$$A-336+24(21-k) \le 6\sum_p\sqrt{\sum_qD_{pq}^2}.$$
+The proof uses the signed incidence matrix of the posted board and the orthogonal complement of the span of the rectangle row indicators. Applying the scalar inequality $2ax\le x^2+a^2$ and summing gives rational bounds on $\sum_{pq}\binom{D_{pq}}2$. With total area at most 392, 400, 408 or 416 and at most fourteen rectangles, this sum is at least 6, 4, 3 or 1 respectively. The list statement counts positions, so repeated rectangles are included. [Lean proof](src/ShapeConcentration.lean)
+
 ## Reproduction
 
 Use Python 3, NumPy, SciPy and a C++20 compiler. The matrix file is in the pinned upstream checkout at revision `501dda8586110abcaebe0ea32060309d020bb2ee`. Run from this directory.
