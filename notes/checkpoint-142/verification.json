@@ -1,10 +1,8 @@
 {
   "previous_commit": "7759c725c062d716a90aa2ca25547a9a445248bf",
-  "saved_utc": "2026-11-28T19:32:13.069685+00:00",
-  "proof_replayed_commit": "66bef727767d1b4317a7be938c34a06c8a57b732",
-  "verified_worktree_cache": [
-    "PairRoutes"
-  ],
+  "saved_utc": "2026-11-28T19:42:52.940250+00:00",
+  "proof_replayed_commit": "8c736f1fa02c4b25906d134a824b1c0306426cdf",
+  "verified_worktree_cache": [],
   "computational_bounds": [
     14,
     15
@@ -63,6 +61,16 @@
       "source_sha256": "0c327c94105c8443ab964c00e790af9507de66f99994599021cd17168ecf7e9e",
       "audits": {
         "Checkpoint142.Pairs.heavyCompanion": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "QuadSymmetry": {
+      "source_sha256": "e27a7800396632d85b2836384967287b4472159eefcf987d46ca01ca5551faa2",
+      "audits": {
+        "Checkpoint142.QuadSymmetry.normalizeCover": [
           "Classical.choice",
           "Quot.sound",
           "propext"
@@ -138,16 +146,6 @@
           "propext"
         ],
         "Checkpoint141.fourteenArea": [
-          "Classical.choice",
-          "Quot.sound",
-          "propext"
-        ]
-      }
-    },
-    "QuadSymmetry": {
-      "source_sha256": "e27a7800396632d85b2836384967287b4472159eefcf987d46ca01ca5551faa2",
-      "audits": {
-        "Checkpoint142.QuadSymmetry.normalizeCover": [
           "Classical.choice",
           "Quot.sound",
           "propext"
@@ -583,6 +581,21 @@
         ]
       }
     },
+    "QuadCover": {
+      "source_sha256": "2dfdbb775154055ab908b7cba97370e174295456c26a70a715e7a870d8cb0c39",
+      "audits": {
+        "Checkpoint142.Quad.noFourMaximum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Checkpoint142.Quad.noFiveMaximum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
     "PairFinish": {
       "source_sha256": "597c7a0f8c45d36ac25fdf39f3097620b643eb743585aa6c75309672e5e241b1",
       "audits": {
@@ -612,21 +625,6 @@
           "propext"
         ],
         "Checkpoint142.Reduction.deskFourNormalized": [
-          "Classical.choice",
-          "Quot.sound",
-          "propext"
-        ]
-      }
-    },
-    "QuadCover": {
-      "source_sha256": "2dfdbb775154055ab908b7cba97370e174295456c26a70a715e7a870d8cb0c39",
-      "audits": {
-        "Checkpoint142.Quad.noFourMaximum": [
-          "Classical.choice",
-          "Quot.sound",
-          "propext"
-        ],
-        "Checkpoint142.Quad.noFiveMaximum": [
           "Classical.choice",
           "Quot.sound",
           "propext"

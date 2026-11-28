@@ -30,6 +30,8 @@ For a fixed quartet write $W$ for its residual weight, $C$ for the largest excep
 
 Consequently the desk's thirteen-cover witness is equivalent to a cover containing seven distinct designated maxima and at most six additional legal rectangles. Equivalently, after enlargement, its thirteen members must include at least seven distinct maxima and every companion outside that maximum family must be exceptional. The computational search above excludes these remaining families. Its exhaustive enumeration still needs a Lean proof for the desk submission. [Formal reduction](src/ReductionSeven.lean) · [Desk statement](target.json)
 
+The first open Lean case has exactly seven distinct maxima and six exceptional companions. In the exhaustive search, 235 starting quartets give 951 search nodes for this case. All 598 surviving leaf configurations close using quartet weights already in the project. [Search counts](weight-search.json)
+
 ## A necessary overlap at size 14
 
 A 14-rectangle cover would have to cover some cell at least three times. Each of its eleven or more exceptional rectangles has area at most 28 and each of the other rectangles has area at most 36. The sum of the fourteen areas is therefore at most 416. If two original rectangles enlarged to the same maximum, merging them would give a cover by at most thirteen rectangles, already excluded computationally. The same area ceiling therefore applies to the original fourteen positions.
@@ -66,5 +68,3 @@ python3 -B frontier.py replay --limit 3
 The size-14 search records each completed marked case. The saved journals and restart commands are in the [frontier notes](frontier.md).
 
 The Lean replay uses Lean 4.36.0 and the upstream checkout’s mathlib lockfile. It builds the transitive checkpoint imports and checks every printed axiom report. The verified build contains 37 modules and 86 audited declarations. [Verification record](verification.json)
-
-The public build used the kernel-checked PairRoutes object from the source-identical working checkout. The receipt records its source and object hashes.
