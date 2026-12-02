@@ -103,6 +103,7 @@ def tables_source(sizes):
     lines = [*(f'import EightChild{i}' for i in range(len(sizes))), 'import EightParent', '',
              'namespace Checkpoint144.Eight', 'open PEqualNP.Outside.L_meta_9338',
              'open Checkpoint142.Quad (markedIds)', 'open Checkpoint143.Seven (Measure)', '',
+             'set_option maxRecDepth 20000 in', 'set_option maxHeartbeats 0 in',
              'structure Entry where', '  owner : Fin 235', '  m : Measure (markedIds owner)',
              '  row : Nat', '  encoded : row = Packed.packed m.load',
              '  small : ∀ h, m.load h < Packed.half', '',

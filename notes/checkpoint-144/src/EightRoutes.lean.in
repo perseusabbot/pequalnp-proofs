@@ -1,7 +1,8 @@
 import EightTables
 
 namespace Checkpoint144.Eight
-open PEqualNP.Outside.L_meta_9338 Checkpoint144 Checkpoint142.Quad (markedIds)
+open PEqualNP.Outside.L_meta_9338 Checkpoint144
+open Checkpoint142.Quad (markedIds)
 open Checkpoint143.Seven (Measure)
 
 private def routeWords : Array Nat := __ROUTE_WORDS__
