@@ -1,0 +1,25 @@
+{
+  "quartets": 235,
+  "direct_quartets": 211,
+  "split_quartets": 24,
+  "label_checks": 39480,
+  "heavy_labels": 686,
+  "child_weights": 242,
+  "smallest_direct_margin": 1,
+  "smallest_child_margin": 1,
+  "rejected_controls": [
+    "parent equality",
+    "child equality",
+    "missing mark"
+  ],
+  "pinned_matrix_sha256": "d036a648649d11adbb25b8ed6d9e7ac34d1edd24e56b14e8891e6408502a093a",
+  "exceptional_rectangles": 25067,
+  "maximum_rectangles": 168,
+  "parent_weights": 235,
+  "cell_entries": 210357,
+  "formal_source_sha256": {
+    "SevenParent.lean": "84cd6bdcad651e1bc562cbba94c7cfcb0a11ef0cb8e666f3141e18549590a5ca",
+    "SevenChild.lean": "3802dd7a1a6f4a9cec482417a1f510f2179fe1ead304be19998fe8115b908085",
+    "SevenRoutes.lean": "0c480e14e72b8a2c56e0bfe2f3b58a371bac9e1d7c013271459788ec30c35986"
+  }
+}

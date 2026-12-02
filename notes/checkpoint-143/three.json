@@ -1,0 +1,301 @@
+{
+  "orbits": [
+    {
+      "orbit": 0,
+      "maximum": [
+        0,
+        1,
+        2
+      ],
+      "maximum_triples": 120960,
+      "marks": 999,
+      "physical_marks": 1952,
+      "excluded": 785,
+      "excluded_physical_marks": 1538,
+      "search_states": 0
+    },
+    {
+      "orbit": 1,
+      "maximum": [
+        0,
+        1,
+        3
+      ],
+      "maximum_triples": 30240,
+      "marks": 287,
+      "physical_marks": 2049,
+      "excluded": 222,
+      "excluded_physical_marks": 1607,
+      "search_states": 0
+    },
+    {
+      "orbit": 2,
+      "maximum": [
+        0,
+        2,
+        3
+      ],
+      "maximum_triples": 2240,
+      "marks": 34,
+      "physical_marks": 1837,
+      "excluded": 34,
+      "excluded_physical_marks": 1837,
+      "search_states": 16408
+    },
+    {
+      "orbit": 3,
+      "maximum": [
+        0,
+        1,
+        4
+      ],
+      "maximum_triples": 30240,
+      "marks": 239,
+      "physical_marks": 1872,
+      "excluded": 205,
+      "excluded_physical_marks": 1624,
+      "search_states": 0
+    },
+    {
+      "orbit": 4,
+      "maximum": [
+        0,
+        2,
+        4
+      ],
+      "maximum_triples": 10080,
+      "marks": 96,
+      "physical_marks": 1914,
+      "excluded": 96,
+      "excluded_physical_marks": 1914,
+      "search_states": 71321
+    },
+    {
+      "orbit": 5,
+      "maximum": [
+        1,
+        2,
+        4
+      ],
+      "maximum_triples": 60480,
+      "marks": 493,
+      "physical_marks": 1813,
+      "excluded": 423,
+      "excluded_physical_marks": 1575,
+      "search_states": 0
+    },
+    {
+      "orbit": 6,
+      "maximum": [
+        1,
+        2,
+        5
+      ],
+      "maximum_triples": 20160,
+      "marks": 231,
+      "physical_marks": 2258,
+      "excluded": 211,
+      "excluded_physical_marks": 2090,
+      "search_states": 1650963
+    },
+    {
+      "orbit": 7,
+      "maximum": [
+        2,
+        5,
+        6
+      ],
+      "maximum_triples": 120960,
+      "marks": 1122,
+      "physical_marks": 2178,
+      "excluded": 790,
+      "excluded_physical_marks": 1543,
+      "search_states": 0
+    },
+    {
+      "orbit": 8,
+      "maximum": [
+        2,
+        5,
+        8
+      ],
+      "maximum_triples": 60480,
+      "marks": 535,
+      "physical_marks": 2097,
+      "excluded": 425,
+      "excluded_physical_marks": 1687,
+      "search_states": 0
+    },
+    {
+      "orbit": 9,
+      "maximum": [
+        0,
+        7,
+        8
+      ],
+      "maximum_triples": 20160,
+      "marks": 196,
+      "physical_marks": 2158,
+      "excluded": 134,
+      "excluded_physical_marks": 1542,
+      "search_states": 0
+    },
+    {
+      "orbit": 10,
+      "maximum": [
+        2,
+        6,
+        9
+      ],
+      "maximum_triples": 60480,
+      "marks": 536,
+      "physical_marks": 1954,
+      "excluded": 415,
+      "excluded_physical_marks": 1512,
+      "search_states": 0
+    },
+    {
+      "orbit": 11,
+      "maximum": [
+        2,
+        11,
+        14
+      ],
+      "maximum_triples": 5040,
+      "marks": 71,
+      "physical_marks": 2229,
+      "excluded": 71,
+      "excluded_physical_marks": 2229,
+      "search_states": 880841
+    },
+    {
+      "orbit": 12,
+      "maximum": [
+        7,
+        11,
+        14
+      ],
+      "maximum_triples": 60480,
+      "marks": 593,
+      "physical_marks": 2224,
+      "excluded": 413,
+      "excluded_physical_marks": 1564,
+      "search_states": 0
+    },
+    {
+      "orbit": 13,
+      "maximum": [
+        0,
+        13,
+        14
+      ],
+      "maximum_triples": 60480,
+      "marks": 439,
+      "physical_marks": 1706,
+      "excluded": 400,
+      "excluded_physical_marks": 1552,
+      "search_states": 0
+    },
+    {
+      "orbit": 14,
+      "maximum": [
+        1,
+        13,
+        14
+      ],
+      "maximum_triples": 30240,
+      "marks": 270,
+      "physical_marks": 2048,
+      "excluded": 229,
+      "excluded_physical_marks": 1734,
+      "search_states": 0
+    },
+    {
+      "orbit": 15,
+      "maximum": [
+        6,
+        13,
+        14
+      ],
+      "maximum_triples": 3360,
+      "marks": 33,
+      "physical_marks": 1854,
+      "excluded": 33,
+      "excluded_physical_marks": 1854,
+      "search_states": 30385
+    },
+    {
+      "orbit": 16,
+      "maximum": [
+        4,
+        11,
+        16
+      ],
+      "maximum_triples": 40320,
+      "marks": 364,
+      "physical_marks": 2166,
+      "excluded": 264,
+      "excluded_physical_marks": 1570,
+      "search_states": 0
+    },
+    {
+      "orbit": 17,
+      "maximum": [
+        2,
+        23,
+        24
+      ],
+      "maximum_triples": 30240,
+      "marks": 248,
+      "physical_marks": 1928,
+      "excluded": 205,
+      "excluded_physical_marks": 1598,
+      "search_states": 0
+    },
+    {
+      "orbit": 18,
+      "maximum": [
+        13,
+        14,
+        27
+      ],
+      "maximum_triples": 7560,
+      "marks": 60,
+      "physical_marks": 1460,
+      "excluded": 60,
+      "excluded_physical_marks": 1460,
+      "search_states": 37352
+    },
+    {
+      "orbit": 19,
+      "maximum": [
+        35,
+        39,
+        57
+      ],
+      "maximum_triples": 2016,
+      "marks": 17,
+      "physical_marks": 1860,
+      "excluded": 17,
+      "excluded_physical_marks": 1860,
+      "search_states": 5127563
+    }
+  ],
+  "excluded_marked_representatives": 5432,
+  "total_marked_representatives": 6863,
+  "search_decisions": 522,
+  "direct_obstructions": 155,
+  "dual_certificates": 5185,
+  "dual_sha256": "279f06ad04e118040bf2f69929a9e27ab059399e8b0c913acdac81d0fbc3c05f",
+  "search_states": 7814833,
+  "decision_sha256": "fbc55a5ddc5186e08d9ec0e2baad3b62e899d5b9fc4b85ee9010c6627b1b175b",
+  "filter_sha256": "a1b5a5a50295765a4d544b77e98f813808b39c128fc741593a9160ac15ef301c",
+  "excluded_triple_orbits": [
+    2,
+    4,
+    11,
+    15,
+    18,
+    19
+  ]
+}

@@ -1,0 +1,64 @@
+def charge (k : tK) (h : H) := tSlot k (ovalWords[h.val]!)
+def mass (k : tK) := tSlot k boardWord
+
+set_option maxHeartbeats 0 in
+private theorem sumFacts : (∀ h : H, tally (oval h) tWord = ovalWords[h.val]!) ∧
+    tally (univ,univ) tWord = boardWord := by decide +kernel
+
+set_option maxHeartbeats 0 in
+private theorem forbidden : ∀ p q : V, bit p q = true → tWord p q = 0 := by decide +kernel
+
+set_option maxRecDepth 20000 in
+set_option maxHeartbeats 0 in
+private theorem markedZero : ∀ k : tK, (Checkpoint142.Quad.markedIds (owner k)).all
+    (fun h => charge k h == 0) = true := by decide +kernel
+
+private theorem chargeEq (k : tK) (h : H) : charge k h = tally (oval h) (tWeight k) := by
+  rw [←tReadTally, sumFacts.1]; rfl
+
+private theorem supported (k : tK) : Checkpoint142.Pairs.Outside
+    (Checkpoint142.Quad.markedIds (owner k)) (tWeight k) := by
+  intro p q pos
+  constructor
+  · cases e : bit p q with
+    | false => rfl
+    | true => simp [tWeight,tSlot,forbidden p q e] at pos
+  · intro h mem touch
+    have zero := beq_iff_eq.mp (List.all_eq_true.mp (markedZero k) h mem)
+    rw [chargeEq] at zero
+    have := oneCell (tWeight k) touch
+    omega
+
+private theorem exceptionBound (k : tK) (b : Box) (ok : legal b)
+    (ex : ∀ h : H, ¬fits b (oval h)) : tally b (tWeight k) ≤ tLim k := by
+  obtain ⟨o,s,sub⟩ := containingTile b.1 b.2 ok
+  cases t : ovalType o with
+  | none => exact (tallyMono sub _).trans (tOrdinaryBound o s t k)
+  | some h =>
+    rw [specialTile t s] at sub
+    exact False.elim (ex _ sub)
+
+private def capTest (i : Nat) : Bool :=
+  let k := Fin.ofNat __COUNT__ i
+  (List.finRange 168).all (fun h => decide (charge k h ≤ top k))
+
+__CAP_SLICES__
+
+private theorem topBound (k : tK) (h : H) : charge k h ≤ top k := by
+  have all := capSlices k.val (by omega) k.isLt
+  simp only [capTest, Fin.ofNat_val_eq_self, List.all_eq_true, decide_eq_true_eq] at all
+  exact all h (List.mem_finRange h)
+
+def measure (k : tK) : Checkpoint143.Seven.Measure (Checkpoint142.Quad.markedIds (owner k)) where
+  weight := tWeight k
+  mass := mass k
+  cap := tLim k
+  top := top k
+  load := charge k
+  support := supported k
+  board := by rw [←tReadTally, sumFacts.2]; rfl
+  maximumLoad := chargeEq k
+  maximumCap := topBound k
+  exceptionalCap := exceptionBound k
+
+#print axioms measure

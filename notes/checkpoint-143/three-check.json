@@ -1,0 +1,21 @@
+{
+  "cpp_duals": 5185,
+  "cpp_filters": 155,
+  "tree_decisions": 522,
+  "required_tree_decisions": 92,
+  "tree_states": 7522888,
+  "complete_from_weights_and_filters": [
+    2,
+    18
+  ],
+  "complete_orbits": [
+    2,
+    4,
+    11,
+    15,
+    18,
+    19
+  ],
+  "physical_triples_excluded": 30296,
+  "transcript_sha256": "e97059b4ff7d9d60d62c1c6a3f4693f9ca1b12f00db0131dbe2a068e5f8f0355"
+}

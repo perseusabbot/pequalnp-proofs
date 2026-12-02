@@ -1,0 +1,44 @@
+import SevenParent
+import SevenChild
+
+namespace Checkpoint143.Seven
+open PEqualNP.Outside.L_meta_9338
+open Checkpoint143
+
+private def routeWords : Array Nat := __ROUTE_WORDS__
+private def code (k : Fin 235) (h : H) : Nat :=
+  (routeWords[k.val]! >>> (__BITS__*h.val)) % (2^__BITS__)
+
+private def passes (k : Fin 235) (h : H) : Bool :=
+  let j := code k h
+  if j = 0 then
+    decide (6*Parent.tLim k + 3*Parent.charge k h < Parent.mass k)
+  else
+    let i : Child.tK := Fin.ofNat _ (j-1)
+    decide (Child.owner i = k ∧ 6*Child.tLim i + Child.charge i h + 2*Child.top i < Child.mass i)
+
+private def routeTest (n : Nat) : Bool :=
+  (List.finRange 168).all (passes (Fin.ofNat 235 n))
+
+__ROUTE_SLICES__
+
+private theorem routePasses (k : Fin 235) (h : H) : passes k h = true := by
+  have all := allRoutes k.val (by omega) k.isLt
+  simp only [routeTest, Fin.ofNat_val_eq_self, List.all_eq_true] at all
+  exact all h (List.mem_finRange h)
+
+/-- If the initial weight needs a marked maximum, the selected weight belongs to the
+    same quartet and leaves too much mass for it, two further maxima and six exceptions. -/
+theorem refinement (k : Fin 235) (h : H) :
+    6*Parent.tLim k + 3*Parent.charge k h < Parent.mass k ∨
+    ∃ i : Child.tK, Child.owner i = k ∧
+      6*Child.tLim i + Child.charge i h + 2*Child.top i < Child.mass i := by
+  have t := routePasses k h
+  unfold passes at t
+  by_cases zero : code k h = 0
+  · left; simpa [zero] using t
+  · right
+    exact ⟨Fin.ofNat _ (code k h-1), by simpa [zero] using t⟩
+
+#print axioms refinement
+end Checkpoint143.Seven
