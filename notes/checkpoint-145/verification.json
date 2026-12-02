@@ -1,0 +1,357 @@
+{
+  "proof": {
+    "verified_utc": "2026-12-02T23:10:50.385866+00:00",
+    "base": "9fca689a6593f8d4ac0f52dab44d1b32bdd27cbb",
+    "source_commit": "2e051f721e51b589507501e30d5d9b35b693e925",
+    "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "upstream": "501dda8586110abcaebe0ea32060309d020bb2ee",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "new_modules": {
+      "FivePartners": {
+        "source_sha256": "74a92519bf1080cd30a9abf5216d9ef4626abb975e78d13b329be952a3dd17bd",
+        "audits": {
+          "Checkpoint145.Descent.excludeFive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Checkpoint145.Descent.windowSound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "path": "notes/checkpoint-145/src/FivePartners.lean",
+        "git_blob": "185ce099e660123692d56689efacd60b82337ed7",
+        "object_sha256": "5b799d36e2091622619ca386b7d29f7891abe89349839ef6313862b61db9e549",
+        "log_sha256": "c204001de5893c87513c8f9454192415110ec5a7f69e2ee563112397193197f1",
+        "compiled_from_public_commit": "17c64c989f19be9238333183d2df138649e5722a"
+      },
+      "MoveBase": {
+        "source_sha256": "68f2391cfec587a556e88d369db8134c54d5184bb562ed8163018e024c656a93",
+        "audits": {
+          "Checkpoint145.Moves.fromScan": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "generated": "MoveBase.lean",
+        "object_sha256": "ce2c43b9e617f5d0b3ed06efe3f1eb0b46aa03f97076ada2a508f0390af17bae",
+        "log_sha256": "19b2cfe66e4797349335d43bd6f329b56d91c2496c6f9062218ff5bb227180ea",
+        "compiled_from_public_commit": "17c64c989f19be9238333183d2df138649e5722a"
+      },
+      "NineChild": {
+        "source_sha256": "e329bfc82aad7813981cc2cec091262ed3b934a28d7512f87e993e7b9b036ba6",
+        "audits": {
+          "Checkpoint145.Child.measure": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Checkpoint145.Child.rowCorrect": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "generated": "NineChild.lean",
+        "object_sha256": "5e67dac3c9997695d8cc94a63ded11ad479b194e08b68ae950b7c03e4c395e63",
+        "log_sha256": "567f82c69dd29c04eaa8d888255b8a4e9a00ec3bf73913749c3d1e3f6b25eb4f",
+        "compiled_from_public_commit": "17c64c989f19be9238333183d2df138649e5722a"
+      },
+      "NineMoves0": {
+        "source_sha256": "43d405ea3bab489c9c666fc0259d102c58ca1530a36c6eeb6b56e3f8ebd4f133",
+        "audits": {},
+        "generated": "NineMoves0.lean",
+        "object_sha256": "4d0b810baac3dabbb0367309a41d70f494b86d6a59d8cab0abffeb185690d7c0",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "compiled_from_public_commit": "17c64c989f19be9238333183d2df138649e5722a"
+      },
+      "NineMoves120": {
+        "source_sha256": "0a1671f7e3085747bc2d5daa79e0f9ae5d85cdee1567d6bf19397af94d0527d9",
+        "audits": {},
+        "generated": "NineMoves120.lean",
+        "object_sha256": "e38960cf0c5fe7dd49d0cb250f523adbfe8613a8191b5a00a21e72ddb350acc9",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "compiled_from_public_commit": "17c64c989f19be9238333183d2df138649e5722a"
+      },
+      "NineMoves160": {
+        "source_sha256": "028846f2a3d9d76662eb82170fe86c5fea9466a98c58f97c96b4bebdc1e02210",
+        "audits": {},
+        "generated": "NineMoves160.lean",
+        "object_sha256": "0efe700085e561ed061c9e8442d7add8ea0955aa5b1b2edc64e81d6d7af72f3d",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "compiled_from_public_commit": "17c64c989f19be9238333183d2df138649e5722a"
+      },
+      "NineMoves200": {
+        "source_sha256": "98902da97ec5464096ddef2131aefed6933b697bb3db8fb407a4db997aeb4fb4",
+        "audits": {},
+        "generated": "NineMoves200.lean",
+        "object_sha256": "28dd8f8fe09b81cae31e44daab1b4eebf5240253f54418469fea7e685c1e52f0",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "compiled_from_public_commit": "17c64c989f19be9238333183d2df138649e5722a"
+      },
+      "NineMoves40": {
+        "source_sha256": "daec3a0afad0505c8038f33025baf2465347b2e653983231a081fa0f90ffe8f4",
+        "audits": {},
+        "generated": "NineMoves40.lean",
+        "object_sha256": "216e2ec25d69d353a18bf10d9509025ef2bc8fa828b3159ebc4d00aec4dff3e9",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "compiled_from_public_commit": "17c64c989f19be9238333183d2df138649e5722a"
+      },
+      "NineMoves80": {
+        "source_sha256": "55e751d858fb64a23bb876c9b697e1ba98a5ffc6fb30d2e789193ab4b40a9ca2",
+        "audits": {},
+        "generated": "NineMoves80.lean",
+        "object_sha256": "bb7e50143b08a7e7d28ac813e98a29a97a5be7f50862b0ad8e1189bbd819ab3f",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "compiled_from_public_commit": "17c64c989f19be9238333183d2df138649e5722a"
+      },
+      "NineParent": {
+        "source_sha256": "716eee00dff2ab6c933590e957d975122ded8e1a550c812f57ba05d4cccab8e4",
+        "audits": {
+          "Checkpoint145.Parent.measure": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Checkpoint145.Parent.rowCorrect": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "generated": "NineParent.lean",
+        "object_sha256": "0a258bf33890c5081017e461b62d58a6af51f4c81463d5ae1bd7b2c8341c0949",
+        "log_sha256": "cedcac9d2aec1ddc052fcadd0e4943414d3eace39d18b786fa4e9bb6eb8c6b7e",
+        "compiled_from_public_commit": "17c64c989f19be9238333183d2df138649e5722a"
+      },
+      "NineWeights": {
+        "source_sha256": "d3708eed8e751f5bc8524bcd1d470ccf820751ec6c68d63853270fa6ed506536",
+        "audits": {
+          "Checkpoint145.Weights.positive": [
+            "propext"
+          ],
+          "Checkpoint145.Weights.refinement": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "generated": "NineWeights.lean",
+        "object_sha256": "714ba672ca15578020df30a4c249a1809c2e8c358466238cb4d8bf052118471f",
+        "log_sha256": "43affc62646fbaceedea24084629faa9a25d6129e9103f0fdad948a8afc57df0",
+        "compiled_from_public_commit": "17c64c989f19be9238333183d2df138649e5722a"
+      },
+      "QuartetDescent": {
+        "source_sha256": "29c604576dfe99a0c810d5dc49bc86f938678ca4a6cb5fa3f5670eb109ead3cc",
+        "audits": {
+          "Checkpoint145.Descent.initial": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Checkpoint145.Descent.Candidate.redirect": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Checkpoint145.Descent.extraCounts": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Checkpoint145.Descent.supply": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Checkpoint145.Descent.leastCandidate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "path": "notes/checkpoint-145/src/QuartetDescent.lean",
+        "git_blob": "9bc138b46f2d4c813672d4e5c7b667b20b707a73",
+        "object_sha256": "483f879dedd8cbf351d00afe8c638d7da442326a3930bdf4d72999185f36c48e",
+        "log_sha256": "3b7a7aa562b2cd1a60b19314e1d1f2ec391e7c557f635d85514ede43fe9cea31",
+        "compiled_from_public_commit": "17c64c989f19be9238333183d2df138649e5722a"
+      },
+      "ReductionTen": {
+        "source_sha256": "4562ba7fe88b39386454e4c649d92d14dd8bb9bf6c8315c334269d6a0f8cd3d2",
+        "audits": {
+          "Checkpoint145.Result.noNineCandidate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Checkpoint145.Result.deskTenNormalized": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Checkpoint145.Result.deskTen": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "path": "notes/checkpoint-145/src/ReductionTen.lean",
+        "git_blob": "36430a2ea41adfa7e94c395fa384c36b5ab15c90",
+        "object_sha256": "2c18b3ee3e63323e88aba1eaf0bdb776aa8a6066627623ec61820d6176c806eb",
+        "log_sha256": "c53fb0c6f14d96c7f1f999efd820da2deb6df9014dad5cbb443632d6b85490f3",
+        "compiled_from_public_commit": "2e051f721e51b589507501e30d5d9b35b693e925"
+      },
+      "DistinctLoads": {
+        "source_sha256": "97b7e195be619b24a381e436671f945b753aaba08b60c61d85e661e335e5530b",
+        "audits": {
+          "Checkpoint145.Descent.refuteLoad": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "path": "notes/checkpoint-145/src/DistinctLoads.lean",
+        "git_blob": "ce93a85d5276abe180b3edd0868ea92adc67b877",
+        "object_sha256": "8da481b33c64f746d2f639df5500439eae556a2d8bcb6a24924a682482ce69a5",
+        "log_sha256": "bf7e598bd50c80d83e6498c666c8187c4608beb5f2ff66e707be1b417d9383f3",
+        "compiled_from_public_commit": "2e051f721e51b589507501e30d5d9b35b693e925"
+      },
+      "HigherQuartets": {
+        "source_sha256": "2b0fa4df26440feef65eb462f938b8c8201f2ffa6c64416db2f3ad4d4f675b0b",
+        "audits": {
+          "Checkpoint145.Higher.remainingLeast": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Checkpoint145.Higher.deskRemaining": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Checkpoint145.Higher.remainingCounts": [
+            "propext"
+          ]
+        },
+        "generated": "HigherQuartets.lean",
+        "object_sha256": "228dadd7c3ef809524d77e387ce22f17b4a9b0134420e5ae9f49e25ad006e87b",
+        "log_sha256": "c4d1f25a6f079152457886321a4388ef40c6d4425b04142aa3155bb9c0dc5614",
+        "compiled_from_public_commit": "2e051f721e51b589507501e30d5d9b35b693e925"
+      }
+    },
+    "inherited_modules": 56,
+    "inherited_axiom_declarations": 119,
+    "inherited_source_verified_object_sha256": {
+      "PairCover": "df70472714466a68eacb95a7fd35f503c6eb9dc3545ce7e2c26aebb02252ad9c",
+      "QuadSymmetry": "bc0961040bba83c65f9cf559d4caa9214ed0e9c66a09c47564906e61c3202706",
+      "QuadWeights": "aa22a3e23d46486275212655874b870287f08f0526ebde947815f6b4240a6294",
+      "RankBound": "c1ba88318b5b86190720afa0ec7800daee85878f384fd17d58d5e94edb668f60",
+      "TripleWeights": "c47f0318c0a12a9890736e46327e650780798685791b271bd2ef4ba500c4ae7f",
+      "Fooling": "0e72a0c0ab8fe72acb7baa8e2ef3fcfb5b97c6ce5405c42dd114bfb1e4f2d79a",
+      "OvalCount": "3b0ca75b1305048872ff091b9aa63be4b106c1d288a096229e58e59cbb93b0c4",
+      "ColorCover": "6f9603dfe13a8c05d606285f56215891b79900f514742bfc97629e536f5f7fc9",
+      "PairTables": "a1c66c9dbe707d2709b46a3e4c8500a23e103fa81b5162a0fb5d697757b62c6a",
+      "PairRoots": "4da66babe5b138efcde5bf6b316dd16badba19d1993e412335824f66b64d6cf4",
+      "PairWeights": "52f59d4615f9f412b138f0b7f5058a70a403e5b43fc572626d203b3ea85bbec4",
+      "QuadSixWeights": "158e0b42428faff1e9a8f856f84e9d239d6bc5f8a4a5833df5014d540e949080",
+      "ReductionAction": "9df20f43017760eba07052557bd3a56cb9212d97533102fd4da02ae27bfea577",
+      "PairRoutes": "35626380cfc6420bb0dd4f4d5670ebc229a885c4a6b0f95c86e29afd25e7d265",
+      "ReductionSymmetry": "a857979a6b170e127b69eebdacf809e57ca3d31ee13dd648309cd70db3eeed5a",
+      "PairMarked": "b4e37e4994f6bbbb25c12e2e1eeef8a44814a999eb342ff629f5577868fe4249",
+      "QuadMotion": "f8c1914e750fbab6c1d19c45306359c0e868a889e44133a62988c2ea3704a477",
+      "QuadSixEscape": "7daa00f4d590150fde89c694883012b9ea34c84a4087107117455831ab7e3cd7",
+      "QuadSix": "507c050f60d7ce7ecc5a5b4d6e9463c1d96435f5c5298e1f4e321c727660eedb",
+      "ReductionPair": "623b336a4c4d61718074cf4aa5aaca59923b6371ee594d1bb12d696829ec6eda",
+      "ShapeConcentration": "7c68559b83cdc4c2b3db49c598ba8d6de7cee8959d71862a34ba384376dee95b",
+      "ShapeProfile": "3159d2790d37808f1dc68a2eca179d4d9130f3713da7b302da930d4258b63fa2",
+      "TerminalWeights": "0ef7974e99263dfd955501b7e813efea341e7bd1a56310255515dfdcab54dcc6",
+      "TripleRouting": "9a50ecc030f53f108946b25cfbc97313cf1f58db5ab1a0dc6b6418e332262589",
+      "TripleCover": "98ffa2e6679d943172b0fb91d0026054b842618ca516467d16dbf8e5be310715",
+      "TripleSymmetry": "1fd57a5aa90da483eb1aaa0c5202d5076ba6f739a933a8683dd0c3c457d4ec42",
+      "AllTriples": "475e1a243d3d219439c3b71b59364999a25862b2fa725a9c1e251126809448a5",
+      "ReductionCore": "14f0f59bd9bd58fcfc2b996a53a0676422751f0306d4abb49bffbc0f57ca1c58",
+      "Reduction": "f807c574f6f53d16206d2494c0968f122327f158a0408ae42a2286237650dfc3",
+      "UnionBound": "11be2e24f8de1192c55313a90456afe1904f9c4fe7b18682abe285563ebd7cbb",
+      "Weights": "e7c2f2f889349af211b42858596ac7418cd4716f10a0704caef982d372b48e1d",
+      "Disjoint": "6624d39e0ed9899a6819ca7e4d92e67d05fc0a7797cd8b0f93f27a67cdc3470b",
+      "QuadCover": "4a242b05e1a9f701bc669d1fa1c9571ae8ef6be42ec5b06f6409c43d2d30d0c9",
+      "PairFinish": "fa1ec5204181ccfeef2dd7ed74663becd922dc2687e0bf6c2ececdadca3ac85d",
+      "ReductionPairFinish": "2c93ec20fcf4eb70c4481135e6fc9a7aebf922a29cfd07d5b1607648cc3e9d33",
+      "ReductionFinish": "424ad009035ccbeb6ca2f24f94f301aa84d82f08b97917b714d3551f5e6fb500",
+      "ReductionSeven": "fa231220388ae4e6c42e403ec7010c60ea31ae523f09d33310a472865d8be156",
+      "SevenRule": "69a1d388d4bb04ae893658dd4aed679a8dbf2791d82826ba22cbb59120e9fab6",
+      "SevenParent": "9134f33b9d618118c6990d2b2fa33716562e9de86db464a5e7215fc429ad79f3",
+      "SevenChild": "96fc8fb89fc093ab1db248cfa0fa0b85c589402274affc2381142771a765f6e6",
+      "SevenRoutes": "283340f42b2292e52af74704604aba7703644028afddaf107d208b6f12dcd17e",
+      "SevenFinish": "b1aef33c543d231c3e4a3b9700c6744d8ead6aa70535a480cfc26005d6913157",
+      "ReductionEight": "1c82cf7658d1235f46c3c20f1b6414d4d0377d7187f8f6931dbbd5d1bdb320f4",
+      "EightRule": "5d5a429d2941ee55aa7b9b5674b587e229079baf86a54c0bd1bca1235b57687d",
+      "PackedBounds": "6e45d2ef37b0e4ab5d4d7ed7a9f6ebffe1aa8440c27eb7aa56f8e0a53c361cb5",
+      "EightChild0": "04f56cbbdd2e35e27b2a8e8050729b50c8541897e321f2f14ed6b36a474068ca",
+      "EightParent": "356b53533ae5743fe846040d74bb1f068b6f1122c11bc0241378d37f49f4cdb3",
+      "EightChild1": "c064b32405787b5900ff9e6cd38ac960ef2529474fbeb63dcc9b7d18fe807403",
+      "EightChild2": "8d7a86f3b7d0a41f9796297a505352526023ed5ce379ec49eecd49707b3ea23f",
+      "EightChild3": "868b65e914a2a0726f12a2b897497d9b366a985082d303ca6cf52b5810fbae80",
+      "EightChild4": "74b967b27a559b4cf0bbe783cce328114ac7df65bab6f4647ab3e0ff5608e2ec",
+      "EightChild5": "684813322df69c3e057b89a47c0df9769a0612ca45c0c9fb4707844bf2998e3c",
+      "EightTables": "ba5b67e490e0a79001bcf84b34efcf8fecc8e5618dd364fe64a51f82c122d3a3",
+      "EightRoutes": "ed94d81f3f30bf9ce835ce22d4261364132341b14dcafa44244645066522bc72",
+      "EightFinish": "7f1bd810037d940446e5d24e20e467658922d78d2a6172ae9a4ec67a17271873",
+      "ReductionNine": "a3b47aac4c9cbac65f046d694017f0d61bbcc6fabd3fba4a0248a187d00f91ef"
+    },
+    "new_axiom_declarations": 21,
+    "formal_minimum_maxima": 10,
+    "remaining_least_quartets": [
+      81,
+      90,
+      92,
+      94
+    ]
+  },
+  "weight_and_tree_public_replay_commit": "c936ac8d5dc6b7efd05eba7246e81d9998361ad2",
+  "higher_public_replay_commit": "2e051f721e51b589507501e30d5d9b35b693e925",
+  "public_replay_sha256": {
+    "public-nine.log": "9b51e4a86b0b4cd4bfe85383348f00f6b0762f3d69455305c4f1dd84845499fa",
+    "public-higher.log": "bd03d70ab9d2e95b374381463e8a21f7ef567de8c0314d71f832e6edac110996",
+    "public-fourteen.log": "cd837d371e35919037365d5e0067b6422d940cab17557081af392ecfd2fe9184",
+    "final-lean.log": "fe782eaba0f8f598c5f6a2994405133fddefad7794adcb5208595c80ec4b3159"
+  },
+  "desk_checked_minimum_range": [
+    13,
+    15
+  ],
+  "computational_minimum_range": [
+    14,
+    15
+  ],
+  "formal_minimum_maxima": 10,
+  "prior_formal_minimum_maxima": 9,
+  "exceptional_capacity_checks": 9826264,
+  "quartet_label_pairs": 39480,
+  "descending_moves": 21210,
+  "second_weight_cases": 552,
+  "surviving_least_quartets_by_maximum_count": {
+    "10": 81,
+    "11": 90,
+    "12": 92,
+    "13": 94
+  },
+  "size_fourteen_triple_excluded_marks": 5617,
+  "size_fourteen_triple_total_marks": 6863,
+  "size_fourteen_new_trees": 24,
+  "size_fourteen_new_replayed_nodes": 817210,
+  "size_fourteen_complete_triple_orbits": [
+    1,
+    2,
+    4,
+    11,
+    14,
+    15,
+    17,
+    18,
+    19
+  ]
+}

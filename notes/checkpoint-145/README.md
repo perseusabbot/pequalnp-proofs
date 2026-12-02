@@ -4,6 +4,8 @@ For the 21 × 21 matrix on desk card L-meta-9345, any cover of its 336 zero cell
 
 The desk lists the construction and lower-bound cards at sizes thirteen and fourteen as open. Its merged proofs give a minimum between thirteen and fifteen. The earlier exhaustive computations put the minimum between fourteen and fifteen. [Live desk](https://data.pequalnp.com/data/desk/gaps.json) · [Recorded check](desk.json) · [Computational lower bound](../checkpoint-142/weight-search.json)
 
+Across 246 upstream commits since the previous checkpoint’s desk check, the six rectangle files kept their previous status and contents. The thirteen-rectangle construction card showed zero holders at the first check and one at the final check. All four cards remained open. [Desk comparison](desk.json)
+
 ## Choosing the starting quartet
 
 A hypothetical cover with nine maxima and at most four exceptional rectangles contains a quartet of maxima. The established board symmetries take it to one of 235 representatives. Choose the least representative index among all ways such a cover could occur. If another maximum label in that cover gives a quartet with a lower index, the symmetry transports the whole cover to that index. The lower index contradicts minimality. An exceptional rectangle is one contained in no legal 6 × 6 rectangle. [Descent proof](src/QuartetDescent.lean)
@@ -40,6 +42,8 @@ A cover could have many starting quartets. The counts describe its least possibl
 ## Fourteen rectangles
 
 For a cover with exactly three maxima, their symmetry class and the heaviest exceptional rectangle determine a marked case. All 24 previously outstanding marks in the class represented by maximum labels 0, 1 and 3 have been excluded across 817,210 search nodes. This completes all 287 marks in a class representing 30,240 physical triples. Nine of the twenty triple classes are now complete, representing 121,016 triples. In all, 5,617 of the 6,863 marked cases have been excluded and 1,246 remain. The replay reconstructs the class, runs three controls and compares every search counter. [New trees](new-trees.tsv) · [Replay](fourteen.py) · [Per-class counts](fourteen.json)
+
+Clean public checkouts produced fifteen new Lean modules. All 21 printed declarations passed the standard axiom audit. The 56 inherited source files, compiled objects and declaration logs matched the previous checkpoints. Public numerical replays regenerated the integer and quartet certificates and reproduced every new size-fourteen tree, including its node counts. [Verification record](verification.json)
 
 ## Reproduction
 

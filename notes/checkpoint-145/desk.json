@@ -1,7 +1,7 @@
 {
-  "observed_utc": "2026-12-02T22:40:51.935334+00:00",
-  "ledger_utc": "2026-12-02T22:38:49.441Z",
-  "hub_utc": "2026-12-02T22:38:49.441Z",
+  "observed_utc": "2026-12-02T23:10:35.957762+00:00",
+  "ledger_utc": "2026-12-02T23:09:42.541Z",
+  "hub_utc": "2026-12-02T23:08:18.757Z",
   "groups": {
     "gaps": [
       "L-meta-9341",
@@ -14,7 +14,7 @@
   "construction_card_status": {
     "L-meta-9341": {
       "parallel": 1,
-      "held": 0,
+      "held": 1,
       "level": "open"
     },
     "L-meta-9348": {
@@ -64,12 +64,50 @@
       "pinned_and_live_sha256": "44969209a8127ad236e3afd380c9c6a5ea432999a83c627a65b93f29584e1a61"
     }
   },
-  "checked_sources_at": "bacc4c7b6d4c4625700544eb218312f16c87ecaa",
-  "checked_bounds_utc": "2026-12-02T22:42:05.994826+00:00",
+  "checked_sources_at": "88ab768496a810a2fb80ee75ee8d3ddb410b0c5b",
+  "checked_bounds_utc": "2026-12-02T23:10:38.927688+00:00",
   "cards": {
     "L-meta-9341": "Rectangles: the 0-entries of a 21 by 21 0/1 matrix (rows in the sentence) are covered by at most 13 all-0 rectangles",
     "L-meta-9345": "Rectangles: covering the 0-entries of a 21 by 21 0/1 matrix (rows in the sentence) takes more than 13 all-0 rectangles",
     "L-meta-9348": "Rectangles: the 0-entries of a 21 by 21 0/1 matrix (rows in the sentence) are covered by at most 14 all-0 rectangles",
     "L-meta-9350": "Rectangles: covering the 0-entries of a 21 by 21 0/1 matrix (rows in the sentence) takes more than 14 all-0 rectangles"
+  },
+  "rectangle_file_comparison": {
+    "base": "8fb74a96833bbea575346ee83bd791462e8e9572",
+    "head": "88ab768496a810a2fb80ee75ee8d3ddb410b0c5b",
+    "upstream_new_commits": 246,
+    "files": {
+      "L-meta-9338": {
+        "filename": "L_meta_9338.lean",
+        "previous_blob": "249fffe8a1e438c4697f3c793df74ccdc0b989d7",
+        "current_blob": "249fffe8a1e438c4697f3c793df74ccdc0b989d7"
+      },
+      "L-meta-9351": {
+        "filename": "L_meta_9351.lean",
+        "previous_blob": "cf3008ca36f6ec82c20ade17319e0916a50d56d5",
+        "current_blob": "cf3008ca36f6ec82c20ade17319e0916a50d56d5"
+      },
+      "L-meta-9341": {
+        "filename": "L_meta_9341.lean",
+        "previous_blob": null,
+        "current_blob": null
+      },
+      "L-meta-9345": {
+        "filename": "L_meta_9345.lean",
+        "previous_blob": null,
+        "current_blob": null
+      },
+      "L-meta-9348": {
+        "filename": "L_meta_9348.lean",
+        "previous_blob": null,
+        "current_blob": null
+      },
+      "L-meta-9350": {
+        "filename": "L_meta_9350.lean",
+        "previous_blob": null,
+        "current_blob": null
+      }
+    },
+    "changed_rectangle_files": []
   }
 }
