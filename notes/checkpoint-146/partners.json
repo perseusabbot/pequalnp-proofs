@@ -1,0 +1,98 @@
+{
+  "matrix_sha256": "d036a648649d11adbb25b8ed6d9e7ac34d1edd24e56b14e8891e6408502a093a",
+  "budgets": [
+    {
+      "maxima": 10,
+      "exceptional_budget": 3,
+      "starting_quartets": 81,
+      "inherited_exclusions": 154,
+      "parent_weights": 81,
+      "child_weights": 218,
+      "root_label_pairs": 13608,
+      "descending_symmetries": 3420,
+      "direct_pivots": 9545,
+      "child_pivots": 643,
+      "quartets_requiring_children": 29,
+      "minimum_direct_margin": 1,
+      "minimum_child_margin": 1,
+      "exceptional_capacity_checks": 7495033,
+      "rejected_controls": [
+        "missing child",
+        "child equality"
+      ]
+    },
+    {
+      "maxima": 11,
+      "exceptional_budget": 2,
+      "starting_quartets": 90,
+      "inherited_exclusions": 145,
+      "parent_weights": 90,
+      "child_weights": 205,
+      "root_label_pairs": 15120,
+      "descending_symmetries": 3852,
+      "direct_pivots": 10676,
+      "child_pivots": 592,
+      "quartets_requiring_children": 24,
+      "minimum_direct_margin": 1,
+      "minimum_child_margin": 1,
+      "exceptional_capacity_checks": 7394765,
+      "rejected_controls": [
+        "missing child",
+        "child equality"
+      ]
+    },
+    {
+      "maxima": 12,
+      "exceptional_budget": 1,
+      "starting_quartets": 92,
+      "inherited_exclusions": 143,
+      "parent_weights": 92,
+      "child_weights": 140,
+      "root_label_pairs": 15456,
+      "descending_symmetries": 3946,
+      "direct_pivots": 11080,
+      "child_pivots": 430,
+      "quartets_requiring_children": 22,
+      "minimum_direct_margin": 1,
+      "minimum_child_margin": 1,
+      "exceptional_capacity_checks": 5815544,
+      "rejected_controls": [
+        "missing child",
+        "child equality"
+      ]
+    },
+    {
+      "maxima": 13,
+      "exceptional_budget": 0,
+      "starting_quartets": 94,
+      "inherited_exclusions": 141,
+      "parent_weights": 94,
+      "child_weights": 56,
+      "root_label_pairs": 15792,
+      "descending_symmetries": 3966,
+      "direct_pivots": 11641,
+      "child_pivots": 185,
+      "quartets_requiring_children": 17,
+      "minimum_direct_margin": 1,
+      "minimum_child_margin": 1,
+      "exceptional_capacity_checks": 3760050,
+      "rejected_controls": [
+        "missing child",
+        "child equality"
+      ]
+    }
+  ],
+  "generated_source_sha256": {
+    "Weights10A.lean": "68930067438bc357c2c71f64b1e0ec6682452c6e984129593f0ebe9850379b11",
+    "Weights10B.lean": "46fcdf5b77a8580d8d872d38e492f851b5b96f453282671daca18b56b1bd553c",
+    "Count10.lean": "0785be4968c242f05afc64820c3378e336d9f85c9ec7b814f3962cc8d57a2005",
+    "Weights11A.lean": "b07189a0b985822ee6c45d5882597d564cd8a22010745c31c3ca5f4505cb2d9e",
+    "Weights11B.lean": "3c32325543690ca5ca75ec216d2067234faa7583da72d8978fd1879f74c3964d",
+    "Count11.lean": "fbb3169d2eb096e6108b27eba1de9614d84464e246d7579a25056a4d7fa107c7",
+    "Weights12A.lean": "101e6db183719887f3e35d28c300496098af4fdad910370df2254aa7c62f7e4f",
+    "Weights12B.lean": "f43b4238b52e5dea8d9a0901d71cf2da630679c93439b1b62f6a22e66fd83c6d",
+    "Count12.lean": "39942515427840b7fa51a55b8b2ae4c0bcf5e3f982b0d1e75f2e62901cf1f6db",
+    "Weights13A.lean": "24f024959a24fbbdf620d05c963973998986c941fe42cae2bba4ebd3807f2662",
+    "Count13.lean": "291a2efddead9a7d8651d63e3b6f5a83f3a73673ebe145d1cd9cf41d659637ff"
+  }
+}
