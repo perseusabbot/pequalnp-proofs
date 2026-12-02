@@ -24,6 +24,8 @@ After fixing three maximum rectangles, mark a heaviest exceptional rectangle and
 
 Run `python3 -B fourteen.py --jobs 2` with NumPy, SciPy and a C++20 compiler. The replay reconstructs all twenty triple orbits and the earlier marked-case inventory, rebuilds the search program, runs its three controls and compares each new search result and node count with the saved row. [Replay driver](fourteen.py)
 
+Clean public checkouts rebuilt all thirteen new Lean modules and audited 23 declarations. Nine modules had identical sources across the two proof revisions. Each compiled object is recorded against the public revision that produced it. The 43 inherited proof objects, source files and audit logs matched the previous receipts. A separate clean checkout regenerated the tables and replayed every new size-fourteen tree. [Verification record](verification.json)
+
 ## Reproduction
 
 Use the upstream checkout at `501dda8586110abcaebe0ea32060309d020bb2ee`, Lean 4.36.0 and Python with NumPy. Run from this chapter directory.
