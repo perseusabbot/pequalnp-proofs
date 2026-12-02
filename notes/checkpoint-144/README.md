@@ -18,6 +18,12 @@ The integer checker reconstructs the 168 maximum rectangles and 25,067 maximal e
 
 For the Lean calculation, each maximum load occupies the low 31 bits of a 32-bit digit. The spare bit allows one comparison per digit without carry. The interval lemma proves that the finite check bounds each eligible partner, including both endpoints. The proof also checks the packed rows against the loads calculated on the board. [Interval proof](src/PackedBounds.lean) · [Row checks](src/LoadRow.lean.in) · [Case checks](src/EightRoutes.lean.in)
 
+## Fourteen rectangles
+
+After fixing three maximum rectangles, mark a heaviest exceptional rectangle and test the remaining ten slots. This checkpoint adds 161 exhaustively searched marks and 1,405,871 search nodes. Each new mark was unresolved in Checkpoint 143. The new decisions complete triple orbits 14, 17. Across all twenty orbits, 5,593 of 6,863 marked cases are excluded and 1,270 remain. The 8 completely excluded orbits account for 90,776 physical triples. [New tree decisions](new-trees.tsv) · [Per-orbit counts](fourteen.json) · [Previous search and definitions](../checkpoint-142/frontier.md)
+
+Run `python3 -B fourteen.py --jobs 2` with NumPy, SciPy and a C++20 compiler. The replay reconstructs all twenty triple orbits and the earlier marked-case inventory, rebuilds the search program, runs its three controls and compares each new search result and node count with the saved row. [Replay driver](fourteen.py)
+
 ## Reproduction
 
 Use the upstream checkout at `501dda8586110abcaebe0ea32060309d020bb2ee`, Lean 4.36.0 and Python with NumPy. Run from this chapter directory.
