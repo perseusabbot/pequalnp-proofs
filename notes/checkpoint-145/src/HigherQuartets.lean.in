@@ -5,18 +5,20 @@ namespace Checkpoint145.Higher
 open Finset PEqualNP.Outside.L_meta_9338 Checkpoint145
 open Checkpoint142.Reduction
 open Checkpoint143.Seven (Measure)
-open Checkpoint145.Descent (K marks Candidate extra initial leastCandidate eligibleExcess)
+open Checkpoint145.Descent (marks Candidate extra initial leastCandidate eligibleExcess)
 
 private def entries : Array Nat := __ENTRIES__
-private def code (s : Fin 4) (k : K) := entries[235*s.val+k.val]!
-def ruled (s : Fin 4) (k : K) : Bool := code s k != 0
+private def code (s : Fin 4) (k : Descent.K) := (entries[s.val]! >>> (__WIDTH__*k.val)) % 2^__WIDTH__
+def ruled (s : Fin 4) (k : Descent.K) : Bool := ((__MASKS__ : Array Nat)[s.val]!).testBit k.val
 
 set_option maxRecDepth 16000 in
 set_option maxHeartbeats 0 in
 private structure Choice where
-  owner : K
+  owner : Descent.K
   measure : Measure (marks owner)
 
+set_option maxRecDepth 16000 in
+set_option maxHeartbeats 0 in
 private def choice (n : Nat) : Choice :=
   if n < 235 then
     let i := Fin.ofNat 235 n
@@ -25,14 +27,14 @@ private def choice (n : Nat) : Choice :=
     let i := Fin.ofNat 157 (n-235)
     ⟨Child.owner i, Child.measure i⟩
 
-private def certified (s : Fin 4) (k : K) (e : Choice) (d : Nat) : Prop :=
+private def certified (s : Fin 4) (k : Descent.K) (e : Choice) (d : Nat) : Prop :=
   e.owner = k ∧ (3-s.val)*e.measure.cap + (6+s.val)*d + eligibleExcess k e.measure.load d < e.measure.mass
 
-private instance (s : Fin 4) (k : K) (e : Choice) (d : Nat) : Decidable (certified s k e d) := by
+private instance (s : Fin 4) (k : Descent.K) (e : Choice) (d : Nat) : Decidable (certified s k e d) := by
   unfold certified
   infer_instance
 
-private def good (s : Fin 4) (k : K) : Bool :=
+private def good (s : Fin 4) (k : Descent.K) : Bool :=
   let n := code s k
   !ruled s k || decide (certified s k (choice (n%1024-1)) (n/1024))
 
@@ -40,7 +42,7 @@ private def check (n : Nat) := (List.finRange 4).all (fun s => good s (Fin.ofNat
 
 __CHECK_SLICES__
 
-private theorem retest {s : Fin 4} {k : K} (c : Candidate (6+s.val) (3-s.val) k)
+private theorem retest {s : Fin 4} {k : Descent.K} (c : Candidate (6+s.val) (3-s.val) k)
     (allowed : ∀ h ∈ extra c, Moves.permitted k h = true) (e : Choice) (d : Nat)
     (ok : certified s k e d) : False := by
   obtain ⟨eq,strict⟩ := ok
@@ -53,7 +55,7 @@ private theorem allMoves : ValidOn Moves.moveTest 0 235 :=
 
 theorem remainingLeast (s : Fin 4) (any : ∃ k, Nonempty (Candidate (6+s.val) (3-s.val) k)) :
     ∃ k, Nonempty (Candidate (6+s.val) (3-s.val) k) ∧ ruled s k = false ∧
-      ∀ j : K, j.val < k.val → ¬Nonempty (Candidate (6+s.val) (3-s.val) j) := by
+      ∀ j : Descent.K, j.val < k.val → ¬Nonempty (Candidate (6+s.val) (3-s.val) j) := by
   obtain ⟨k,c,minimal⟩ := leastCandidate Fin.val any
   refine ⟨k, ⟨c⟩, ?_, minimal⟩
   cases excluded : ruled s k with
@@ -82,11 +84,11 @@ private theorem start (s : Fin 4) (A : List H) (T : Finset Box)
     obtain ⟨ab,ac,bc,fresh⟩ := firstFourDistinct dist
     simp only [List.length_cons] at len total
     exact initial ab ac bc fresh Q T (by omega) bound (by omega) leg ex cv
-  | [] | [_] | [_,_] | [_,_,_] => simp only [List.length_cons,List.length_nil] at len <;> omega
+  | [] | [_] | [_,_] | [_,_,_] => simp only [List.length_cons,List.length_nil] at len; omega
 
 /-- Any desk cover has a surviving representative at one of the four remaining counts. -/
 theorem deskRemaining : (∃ L : List Box, L.length ≤ 13 ∧ DeskCover L) ↔
-    ∃ (s : Fin 4) (k : K), Nonempty (Candidate (6+s.val) (3-s.val) k) ∧ ruled s k = false := by
+    ∃ (s : Fin 4) (k : Descent.K), Nonempty (Candidate (6+s.val) (3-s.val) k) ∧ ruled s k = false := by
   constructor
   · intro cover
     obtain ⟨S,T,lo,total,leg,ex,cv⟩ := Result.deskTenNormalized.mp cover

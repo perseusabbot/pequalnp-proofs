@@ -35,7 +35,13 @@ def computed(matrix):
                            remaining_least_quartets=len(survivors), surviving_indices=survivors))
         entries.extend(excluded.get(k, 0) for k in range(len(quartets)))
     name = 'HigherQuartets.lean'
-    source = (HERE / 'src' / (name+'.in')).read_text().replace('__ENTRIES__', nine.seven.array(entries)).replace(
+    width = max(entries).bit_length()
+    blocks = [entries[j:j+235] for j in range(0, len(entries), 235)]
+    masks = [sum(1 << k for k, value in enumerate(row) if value) for row in blocks]
+    source = (HERE / 'src' / (name+'.in')).read_text()
+    source = source.replace('__WIDTH__', str(width)).replace('__ENTRIES__', nine.seven.array(
+        hex(nine.seven.pack(row, width)) for row in blocks))
+    source = source.replace('__MASKS__', nine.seven.array(map(hex, masks))).replace(
         '__CHECK_SLICES__', nine.seven.slices('allHigher','check',235,3))
     return {name: source}, dict(cases=limits, generated_source_sha256={name: sha256(source.encode()).hexdigest()})
 
