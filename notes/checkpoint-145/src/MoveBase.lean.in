@@ -1,0 +1,87 @@
+import QuartetDescent
+
+namespace Checkpoint145.Moves
+open PEqualNP.Outside.L_meta_9338 Checkpoint145.Descent
+open Checkpoint142.QuadSymmetry (moveBy)
+
+private def generators : Array Nat := __GENERATORS__
+private def actFast (g : Fin 10) (h : H) : H :=
+  Fin.ofNat 168 ((generators[g.val]! >>> (8*h.val)) % 256)
+
+private def genTest (n : Nat) : Bool :=
+  let g := Fin.ofNat 10 n
+  (List.finRange 168).all (fun h => actFast g h == Checkpoint142.Reduction.labelAt g h)
+
+__GEN_SLICES__
+
+private theorem actCorrect (g : Fin 10) (h : H) : actFast g h = Checkpoint142.Reduction.labelAt g h := by
+  have ok := genSlices g.val (by omega) g.isLt
+  simp only [genTest,Fin.ofNat_val_eq_self,List.all_eq_true] at ok
+  exact beq_iff_eq.mp (ok h (List.mem_finRange h))
+
+private def decode : Nat → Nat → List (Fin 10)
+  | 0, _ => []
+  | n+1, s => if s = 0 then [] else Fin.ofNat 10 ((s%16)-1) :: decode n (s/16)
+
+private def travelFast (w : List (Fin 10)) (h : H) := w.foldl (fun x g => actFast g x) h
+
+private theorem travelCorrect (w : List (Fin 10)) (h : H) : travelFast w h = moveBy w h := by
+  induction w generalizing h with
+  | nil => rfl
+  | cons g w ih =>
+    change travelFast w (actFast g h) = moveBy w (Checkpoint142.Reduction.labelAt g h)
+    rw [actCorrect,ih]
+
+private def mask : List H → Nat
+  | [] => 0
+  | x :: xs => (1 <<< x.val) ||| mask xs
+
+private theorem belongs (A : List H) (x : H) : (mask A).testBit x.val = true ↔ x ∈ A := by
+  induction A with
+  | nil => simp [mask]
+  | cons h t ih =>
+    simp only [mask,Nat.testBit_or,Bool.or_eq_true,List.mem_cons,ih,Nat.one_shiftLeft,Nat.testBit_two_pow]
+    simp [Fin.ext_iff,eq_comm]
+
+private def seedWords : Array Nat := __SEEDS__
+private theorem seedCorrect : ∀ k : Descent.K, seedWords[k.val]! = mask (marks k) := by
+  set_option maxRecDepth 12000 in decide +kernel
+
+private def routeWords : Array Nat := __MOVES__
+def permittedWord (k : Descent.K) : Nat := (__PERMIT__ : Array Nat)[k.val]!
+def permitted (k : Descent.K) (h : H) : Bool := (permittedWord k).testBit (32*h.val+31)
+
+private def route (k : Descent.K) (h : H) : Nat := (routeWords[k.val]! >>> (__WIDTH__*h.val)) % 2^__WIDTH__
+private def dest (a : Nat) := Fin.ofNat 235 ((a%256)-1)
+private def word (a : Nat) := decode __FUEL__ (a/256)
+
+private def passes (k : Descent.K) (h : H) : Bool :=
+  if permitted k h then true else
+    let a := route k h
+    let j := dest a
+    let source := mask ((h :: marks k).map (travelFast (word a)))
+    let target := seedWords[j.val]!
+    decide (j.val < k.val) && ((source &&& target) == target)
+
+def moveTest (n : Nat) := (List.finRange 168).all (passes (Fin.ofNat 235 n))
+
+theorem fromScan (k : Descent.K) (h : H) (all : moveTest k.val = true) (blocked : permitted k h = false) :
+    ∃ (j : Descent.K) (w : List (Fin 10)), j.val < k.val ∧ seeds j ⊆ ((h :: marks k).map (moveBy w)).toFinset := by
+  simp only [moveTest,Fin.ofNat_val_eq_self,List.all_eq_true] at all
+  have t := all h (List.mem_finRange h)
+  simp only [passes,blocked,Bool.false_eq_true,ite_false,Bool.and_eq_true,decide_eq_true_eq,beq_iff_eq] at t
+  let a := route k h
+  refine ⟨dest a,word a,t.1,?_⟩
+  intro x mem
+  have tg : (seedWords[(dest a).val]!).testBit x.val = true := by
+    rw [seedCorrect]; exact (belongs _ _).2 (List.mem_toFinset.mp mem)
+  have both := congrArg (fun n : Nat => n.testBit x.val) t.2
+  change (_ &&& seedWords[(dest a).val]!).testBit x.val = (seedWords[(dest a).val]!).testBit x.val at both
+  rw [Nat.testBit_and,tg,Bool.and_true] at both
+  have hit := (belongs _ _).1 both
+  change x ∈ (h :: marks k).map (travelFast (word a)) at hit
+  rw [show travelFast (word a) = moveBy (word a) from funext (travelCorrect _)] at hit
+  exact List.mem_toFinset.mpr hit
+
+#print axioms fromScan
+end Checkpoint145.Moves

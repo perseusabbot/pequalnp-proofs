@@ -1,0 +1,34 @@
+{
+  "starting_quartets": 235,
+  "maximum_labels": 168,
+  "quartet_label_pairs": 39480,
+  "symmetry_moves": 21210,
+  "direct_labels": 17718,
+  "surviving_pivots": 552,
+  "direct_quartets": 207,
+  "second_weights": 157,
+  "smallest_direct_margin": 1,
+  "smallest_child_margin": 1,
+  "routes_needing_distinct_partners": 0,
+  "rejected_controls": [
+    "nondecreasing move",
+    "invalid symmetry word",
+    "parent boundary equality",
+    "child boundary equality"
+  ],
+  "matrix_sha256": "d036a648649d11adbb25b8ed6d9e7ac34d1edd24e56b14e8891e6408502a093a",
+  "maximal_exceptional_rectangles": 25067,
+  "exceptional_capacity_checks": 9826264,
+  "generated_source_sha256": {
+    "NineParent.lean": "716eee00dff2ab6c933590e957d975122ded8e1a550c812f57ba05d4cccab8e4",
+    "NineChild.lean": "e329bfc82aad7813981cc2cec091262ed3b934a28d7512f87e993e7b9b036ba6",
+    "MoveBase.lean": "68f2391cfec587a556e88d369db8134c54d5184bb562ed8163018e024c656a93",
+    "NineMoves0.lean": "43d405ea3bab489c9c666fc0259d102c58ca1530a36c6eeb6b56e3f8ebd4f133",
+    "NineMoves40.lean": "daec3a0afad0505c8038f33025baf2465347b2e653983231a081fa0f90ffe8f4",
+    "NineMoves80.lean": "55e751d858fb64a23bb876c9b697e1ba98a5ffc6fb30d2e789193ab4b40a9ca2",
+    "NineMoves120.lean": "0a1671f7e3085747bc2d5daa79e0f9ae5d85cdee1567d6bf19397af94d0527d9",
+    "NineMoves160.lean": "028846f2a3d9d76662eb82170fe86c5fea9466a98c58f97c96b4bebdc1e02210",
+    "NineMoves200.lean": "98902da97ec5464096ddef2131aefed6933b697bb3db8fb407a4db997aeb4fb4",
+    "NineWeights.lean": "d3708eed8e751f5bc8524bcd1d470ccf820751ec6c68d63853270fa6ed506536"
+  }
+}

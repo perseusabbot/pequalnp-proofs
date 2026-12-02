@@ -1,0 +1,70 @@
+import NineParent
+import NineChild
+import MoveBase
+import FivePartners
+
+namespace Checkpoint145.Weights
+open PEqualNP.Outside.L_meta_9338 Checkpoint145
+open Checkpoint143.Seven (Measure)
+open Checkpoint144.Packed (half)
+open Checkpoint145.Descent (marks window windowSound)
+
+private def rows : Array Nat := __ROWS__
+private def code (k : Fin 235) (h : H) := (rows[k.val]! >>> (__BITS__*h.val)) % 2^__BITS__
+private def lower (k : Fin 235) (h : H) := Parent.mass k-4*Parent.tLim k-4*Parent.charge k h
+private def upper (i : Child.tK) (h : H) := (Child.mass i-1-4*Child.tLim i-Child.charge i h)/4
+
+private def childTest (k : Fin 235) (h : H) (i : Child.tK) : Prop :=
+  Child.owner i = k ∧ lower k h ≤ half ∧ upper i h < half ∧
+    4*Child.tLim i + Child.charge i h + 4*upper i h < Child.mass i ∧
+    window (Moves.permittedWord k) (Parent.row k) (Child.row i) (lower k h)
+      (Parent.charge k h) (upper i h) h = true
+
+private instance (k : Fin 235) (h : H) (i : Child.tK) : Decidable (childTest k h i) := by
+  unfold childTest
+  infer_instance
+
+private def passes (k : Fin 235) (h : H) : Bool :=
+  if Moves.permitted k h then
+    let j := code k h
+    if j = 0 then decide (4*Parent.tLim k+5*Parent.charge k h < Parent.mass k)
+    else decide (childTest k h (Fin.ofNat _ (j-1)))
+  else true
+
+private def check (n : Nat) := (List.finRange 168).all (passes (Fin.ofNat 235 n))
+
+__CHECK_SLICES__
+
+set_option maxRecDepth 15000 in
+set_option maxHeartbeats 0 in
+theorem positive : ∀ k : Fin 235, 4*Parent.tLim k < Parent.mass k := by decide +kernel
+
+private theorem childBound (k : Fin 235) (h : H) (i : Child.tK) (test : childTest k h i) :
+    ∃ (m : Measure (marks k)) (u : Nat), 4*m.cap + m.load h + 4*u < m.mass ∧
+      ∀ x, Moves.permitted k x = true → x ≠ h → lower k h ≤ Parent.charge k x →
+        Parent.charge k x ≤ Parent.charge k h → m.load x ≤ u := by
+  obtain ⟨e,bl,bu,heavy,ok⟩ := test
+  subst k
+  refine ⟨Child.measure i,upper i h,heavy,?_⟩
+  intro x mem ne low high
+  exact windowSound (Parent.rowCorrect _) (Child.rowCorrect i) (Parent.loadSmall _) (Child.loadSmall i)
+    bl (Parent.loadSmall _ h) bu ok mem ne low high
+
+theorem refinement (k : Fin 235) (h : H) (mem : Moves.permitted k h = true) :
+    4*Parent.tLim k+5*Parent.charge k h < Parent.mass k ∨
+    ∃ (m : Measure (marks k)) (u : Nat), 4*m.cap + m.load h + 4*u < m.mass ∧
+      ∀ x, Moves.permitted k x = true → x ≠ h → Parent.mass k-4*Parent.tLim k-4*Parent.charge k h ≤ Parent.charge k x →
+        Parent.charge k x ≤ Parent.charge k h → m.load x ≤ u := by
+  have ok := allWeights k.val (by omega) k.isLt
+  simp only [check,Fin.ofNat_val_eq_self,List.all_eq_true] at ok
+  have t := ok h (List.mem_finRange h)
+  by_cases zero : code k h = 0
+  · left
+    simpa [passes,mem,zero] using t
+  · right
+    apply childBound k h (Fin.ofNat _ (code k h-1))
+    simpa [passes,mem,zero] using t
+
+#print axioms positive
+#print axioms refinement
+end Checkpoint145.Weights
