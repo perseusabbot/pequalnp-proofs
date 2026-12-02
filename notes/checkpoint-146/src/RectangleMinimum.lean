@@ -16,8 +16,8 @@ theorem optimalCoverSize :
     exact ⟨R,cv,Or.inl len,fun S ok => len ▸ minimumFourteen S ok⟩
   · have large (R : List Box) (ok : DeskCover R) : 15 ≤ R.length := by
       have lower := minimumFourteen R ok
-      have neq (eq : R.length = 14) : False := ex ⟨R,eq,ok⟩
-      omega
+      have neq : 14 ≠ R.length := fun eq => ex ⟨R,eq.symm,ok⟩
+      exact Nat.lt_of_le_of_ne lower neq
     have len := Nat.le_antisymm short (large U cover)
     exact ⟨U,cover,Or.inr len,fun R ok => len ▸ large R ok⟩
 
