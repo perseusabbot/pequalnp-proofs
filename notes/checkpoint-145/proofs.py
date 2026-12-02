@@ -7,7 +7,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from nine import generate
+import higher
+import nine
 from importlib.util import module_from_spec, spec_from_file_location
 
 
@@ -21,9 +22,11 @@ def load(name, path):
 def sources(upstream, generated):
     ancestor = load('checkpoint144_proofs', HERE.parent/'checkpoint-144/proofs.py')
     inherited = ancestor.sources(upstream, generated/'previous')
-    stats = generate(upstream/'lean/PEqualNP/Outside/L_meta_9338.lean',generated)
+    matrix = upstream/'lean/PEqualNP/Outside/L_meta_9338.lean'
+    base = nine.generate(matrix, generated)
+    extra = higher.generate(matrix, generated)
     current = {f.stem:f for f in (HERE/'src').glob('*.lean')}
-    for filename in stats['generated_source_sha256']:
+    for filename in base['generated_source_sha256'] | extra['generated_source_sha256']:
         path = generated/filename
         if path.stem in current:
             raise ValueError('Generated source shadows a handwritten module')

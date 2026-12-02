@@ -20,15 +20,38 @@ Of the 39,480 quartet and label choices, the symmetry words remove 21,210. The f
 
 The checker reconstructs the 168 maximum rectangles and 25,067 maximal exceptional rectangles from the pinned matrix. It computes each weight and capacity directly. It also rejects an invalid symmetry word, a move that fails to decrease the index, and equality at each weight threshold. [Weight packet](nine-weights.json.gz) · [Integer checker](nine.py) · [Counts and source hashes](nine.json)
 
+## The four remaining maximum counts
+
+The same 392 weights also bound the sum of the loads on distinct eligible maxima. For a threshold $d$ and at most $q$ additional labels, their total load is at most
+
+$$qd+\sum_{h\text{ eligible}}\max(0,L(h)-d).$$
+
+Taking $d$ to be the $q$-th largest eligible load gives the sum of the largest $q$ loads. A quartet index is ruled out as the least index whenever this sum plus the exceptional capacity budget falls short of the total weight. With 235 starting indices at each count, the surviving indices are as follows. [Distinct-load bound](src/DistinctLoads.lean) · [Kernel checks](src/HigherQuartets.lean.in) · [Lists of surviving indices](higher.json)
+
+| Maximum rectangles | Exceptional budget | Least quartet indices remaining |
+| ---: | ---: | ---: |
+| 10 | 3 | 81 |
+| 11 | 2 | 90 |
+| 12 | 1 | 92 |
+| 13 | 0 | 94 |
+
+A cover could have many starting quartets. The counts describe its least possible representative under the verified symmetries. An index that survives still needs a proof of exclusion or a cover.
+
+## Fourteen rectangles
+
+For a cover with exactly three maxima, their symmetry class and the heaviest exceptional rectangle determine a marked case. All 24 previously outstanding marks in the class represented by maximum labels 0, 1 and 3 have been excluded across 817,210 search nodes. This completes all 287 marks in a class representing 30,240 physical triples. Nine of the twenty triple classes are now complete, representing 121,016 triples. In all, 5,617 of the 6,863 marked cases have been excluded and 1,246 remain. The replay reconstructs the class, runs three controls and compares every search counter. [New trees](new-trees.tsv) · [Replay](fourteen.py) · [Per-class counts](fourteen.json)
+
 ## Reproduction
 
-Use upstream commit `501dda8586110abcaebe0ea32060309d020bb2ee`, Lean 4.36.0 and Python with NumPy. From this directory, run
+Use upstream commit `501dda8586110abcaebe0ea32060309d020bb2ee`, Lean 4.36.0 a C++20 compiler and Python with NumPy. From this directory, run
 
 ```sh
 upstream=/path/to/pequalnp-proofs
 matrix="$upstream/lean/PEqualNP/Outside/L_meta_9338.lean"
 python3 -B nine.py "$matrix" --generate /tmp/checkpoint145-tables
+python3 -B higher.py "$matrix" --generate /tmp/checkpoint145-tables
+python3 -B fourteen.py --jobs 2
 python3 -B proofs.py "$upstream" --build /tmp/checkpoint145-lean --jobs 2
 ```
 
-The full build checks the 56 inherited modules and thirteen new modules. [Build driver](proofs.py)
+The full build checks the 56 inherited modules and fifteen new modules. [Build driver](proofs.py)

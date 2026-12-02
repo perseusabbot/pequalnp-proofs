@@ -38,7 +38,8 @@ theorem deskTenNormalized : (∃ L : List Box, L.length ≤ 13 ∧ DeskCover L) 
   intro A dist len T ct ok ex cv
   obtain ⟨a,b,c,d,x,y,z,t,v,rfl⟩ := lengthNine len
   obtain ⟨ab,ac,bc,fresh⟩ := firstFourDistinct dist
-  exact noNineCandidate (initial ab ac bc fresh [x,y,z,t,v] T (by decide) ct (by simp only [List.length_cons,List.length_nil]; omega) ok ex cv)
+  exact noNineCandidate (initial ab ac bc fresh [x,y,z,t,v] T (by simp) ct
+    (by simp only [List.length_cons,List.length_nil]; omega) ok ex cv)
 
 theorem deskTen : (∃ L : List Box, L.length ≤ 13 ∧ DeskCover L) ↔
     ∃ A : List H, A.Nodup ∧ A.length = 10 ∧

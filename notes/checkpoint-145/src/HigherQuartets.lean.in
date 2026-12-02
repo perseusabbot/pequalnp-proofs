@@ -1,0 +1,112 @@
+import ReductionTen
+import DistinctLoads
+
+namespace Checkpoint145.Higher
+open Finset PEqualNP.Outside.L_meta_9338 Checkpoint145
+open Checkpoint142.Reduction
+open Checkpoint143.Seven (Measure)
+open Checkpoint145.Descent (K marks Candidate extra initial leastCandidate eligibleExcess)
+
+private def entries : Array Nat := __ENTRIES__
+private def code (s : Fin 4) (k : K) := entries[235*s.val+k.val]!
+def ruled (s : Fin 4) (k : K) : Bool := code s k != 0
+
+set_option maxRecDepth 16000 in
+set_option maxHeartbeats 0 in
+private structure Choice where
+  owner : K
+  measure : Measure (marks owner)
+
+private def choice (n : Nat) : Choice :=
+  if n < 235 then
+    let i := Fin.ofNat 235 n
+    ⟨i, Parent.measure i⟩
+  else
+    let i := Fin.ofNat 157 (n-235)
+    ⟨Child.owner i, Child.measure i⟩
+
+private def certified (s : Fin 4) (k : K) (e : Choice) (d : Nat) : Prop :=
+  e.owner = k ∧ (3-s.val)*e.measure.cap + (6+s.val)*d + eligibleExcess k e.measure.load d < e.measure.mass
+
+private instance (s : Fin 4) (k : K) (e : Choice) (d : Nat) : Decidable (certified s k e d) := by
+  unfold certified
+  infer_instance
+
+private def good (s : Fin 4) (k : K) : Bool :=
+  let n := code s k
+  !ruled s k || decide (certified s k (choice (n%1024-1)) (n/1024))
+
+private def check (n : Nat) := (List.finRange 4).all (fun s => good s (Fin.ofNat 235 n))
+
+__CHECK_SLICES__
+
+private theorem retest {s : Fin 4} {k : K} (c : Candidate (6+s.val) (3-s.val) k)
+    (allowed : ∀ h ∈ extra c, Moves.permitted k h = true) (e : Choice) (d : Nat)
+    (ok : certified s k e d) : False := by
+  obtain ⟨eq,strict⟩ := ok
+  subst k
+  exact Descent.refuteLoad c allowed e.measure d strict
+
+private theorem allMoves : ValidOn Moves.moveTest 0 235 :=
+  combine (combine (combine Moves.moves0 Moves.moves40) Moves.moves80)
+    (combine (combine Moves.moves120 Moves.moves160) Moves.moves200)
+
+theorem remainingLeast (s : Fin 4) (any : ∃ k, Nonempty (Candidate (6+s.val) (3-s.val) k)) :
+    ∃ k, Nonempty (Candidate (6+s.val) (3-s.val) k) ∧ ruled s k = false ∧
+      ∀ j : K, j.val < k.val → ¬Nonempty (Candidate (6+s.val) (3-s.val) j) := by
+  obtain ⟨k,c,minimal⟩ := leastCandidate Fin.val any
+  refine ⟨k, ⟨c⟩, ?_, minimal⟩
+  cases excluded : ruled s k with
+  | false => rfl
+  | true =>
+    have ok := allHigher k.val (by omega) k.isLt
+    simp only [check,Fin.ofNat_val_eq_self,List.all_eq_true] at ok
+    have flag := ok s (List.mem_finRange s)
+    have cert : certified s k (choice (code s k%1024-1)) (code s k/1024) := by
+      simpa [good,excluded] using flag
+    exfalso
+    apply retest c _ _ _ cert
+    intro h mem
+    cases p : Moves.permitted k h with
+    | true => rfl
+    | false =>
+      obtain ⟨j,w,lt,sub⟩ := Moves.fromScan k h (allMoves k.val (by omega) k.isLt) p
+      exact False.elim (minimal j lt (c.redirect (mem_sdiff.mp mem).1 w sub))
+
+private theorem start (s : Fin 4) (A : List H) (T : Finset Box)
+    (dist : A.Nodup) (len : A.length = 10+s.val) (bound : T.card ≤ 3-s.val)
+    (total : A.length+T.card ≤ 13) (leg : family T) (ex : ∀ r ∈ T, ∀ h : H, ¬fits r (oval h))
+    (cv : covered A T) : ∃ k, Nonempty (Candidate (6+s.val) (3-s.val) k) := by
+  match A with
+  | a :: b :: c :: d :: Q =>
+    obtain ⟨ab,ac,bc,fresh⟩ := firstFourDistinct dist
+    simp only [List.length_cons] at len total
+    exact initial ab ac bc fresh Q T (by omega) bound (by omega) leg ex cv
+  | [] | [_] | [_,_] | [_,_,_] => simp only [List.length_cons,List.length_nil] at len <;> omega
+
+/-- Any desk cover has a surviving representative at one of the four remaining counts. -/
+theorem deskRemaining : (∃ L : List Box, L.length ≤ 13 ∧ DeskCover L) ↔
+    ∃ (s : Fin 4) (k : K), Nonempty (Candidate (6+s.val) (3-s.val) k) ∧ ruled s k = false := by
+  constructor
+  · intro cover
+    obtain ⟨S,T,lo,total,leg,ex,cv⟩ := Result.deskTenNormalized.mp cover
+    let s : Fin 4 := ⟨S.card-10, by omega⟩
+    have len : S.toList.length = 10+s.val := by rw [length_toList]; dsimp [s]; omega
+    have bound : T.card ≤ 3-s.val := by dsimp [s]; omega
+    obtain ⟨k,c,yes,_⟩ := remainingLeast s (start s S.toList T S.nodup_toList len bound
+      (by simpa only [length_toList] using total.le) leg ex cv)
+    exact ⟨s,k,c,yes⟩
+  · rintro ⟨_,_,⟨c⟩,_⟩
+    refine ⟨_,?_,toDeskCover c.legalOther c.covers⟩
+    simpa only [List.length_append,List.length_map,length_toList] using c.total
+
+set_option maxRecDepth 18000 in
+set_option maxHeartbeats 0 in
+theorem remainingCounts : ∀ s : Fin 4,
+    (List.finRange 235).countP (fun k => !ruled s k) = (#[81,90,92,94] : Array Nat)[s.val]! := by
+  decide +kernel
+
+#print axioms remainingLeast
+#print axioms deskRemaining
+#print axioms remainingCounts
+end Checkpoint145.Higher
