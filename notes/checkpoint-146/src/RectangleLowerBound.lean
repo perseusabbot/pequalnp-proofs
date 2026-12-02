@@ -30,4 +30,5 @@ theorem PEqualNP.Outside.L_meta_9345 : (¬ (∃ L : List (Finset (Fin 21) × Fin
   rintro ⟨L,size,legal,covers⟩
   exact Checkpoint146.noDeskCover ⟨L,size,legal,covers⟩
 
-#print axioms PEqualNP.Outside.L_meta_9345
+open PEqualNP.Outside
+#print axioms L_meta_9345
