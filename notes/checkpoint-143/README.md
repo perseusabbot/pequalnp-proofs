@@ -20,6 +20,8 @@ The recovered search journals exclude 5,432 of the 6,863 marked cases, up from 2
 
 Two implementations check all 5,185 integer weight certificates and 155 cell or area obstructions. Those certificates settle orbits 2 and 18 in full. There are 522 saved tree decisions, of which 92 contribute cases outside that certificate set. The fresh tree replay checks 8 of these decisions across 22,024 nodes. It covers all the necessary trees in orbits 4 and 15 and one additional case in each of orbits 6, 11 and 19. [C++ cross-check](three-check.json) · [Tree replay](tree-replay.json) · [Resumable decisions](three.tsv)
 
+A fresh public checkout rebuilt all six new Lean modules and audited ten declarations. The build matched the 37 inherited proof objects to Checkpoint 142’s public-source receipts and the pinned compiler. The complete replay command rebuilds all 43 modules. [Verification record](verification.json)
+
 ## Reproduction
 
 Run from this directory with Python, NumPy, SciPy, a C++20 compiler and the upstream Lean 4.36.0 checkout at `501dda8586110abcaebe0ea32060309d020bb2ee`.
