@@ -2,6 +2,7 @@
 import argparse
 from pathlib import Path
 from shutil import copyfile
+import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
@@ -44,6 +45,7 @@ if __name__ == '__main__':
     parser.add_argument('--build', type=Path, required=True)
     parser.add_argument('--jobs', type=int, default=1)
     args = parser.parse_args()
+    subprocess.run(['lake','build','+PEqualNP.Outside.L_meta_9351'], cwd=args.upstream.resolve()/'lean', check=True)
     audit = load('lean_audit', HERE.parent / 'checkpoint-135/replay.py')
     with TemporaryDirectory() as name:
         audit.HERE = Path(name)

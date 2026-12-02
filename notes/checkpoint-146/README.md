@@ -1,6 +1,6 @@
 # At least fourteen rectangles are needed
 
-The 336 zero cells of the desk's 21 × 21 matrix require at least fourteen all-zero rectangles. This chapter supplies a modular Lean proof of the exact statement of L-meta-9345. The existing cover of size fifteen leaves fourteen and fifteen as the two possible minima. [Final theorem](src/RectangleLowerBound.lean) · [Posted statement](card.json) · [Fifteen-rectangle cover](https://github.com/open-goat/pequalnp-proofs/pull/13338)
+The 336 zero cells of the desk's 21 × 21 matrix require at least fourteen all-zero rectangles. This chapter supplies a modular Lean proof of the exact statement of L-meta-9345. Lean combines this result with the existing cover of size fifteen and proves that an optimal cover has size fourteen or fifteen. [Final theorem](src/RectangleLowerBound.lean) · [Posted statement](card.json) · [Optimal cover theorem](src/RectangleMinimum.lean) · [Fifteen-rectangle cover](https://github.com/open-goat/pequalnp-proofs/pull/13338)
 
 ## Closing the last four maximum counts
 
@@ -29,6 +29,6 @@ python3 -B partners.py "$upstream/lean/PEqualNP/Outside/L_meta_9338.lean"
 python3 -B proofs.py "$upstream" --build /tmp/checkpoint146-lean --jobs 3
 ```
 
-The arithmetic checker reconstructs all 168 maximum and 25,067 maximal exceptional rectangles. The build driver generates eleven Lean modules from the four compressed weight files, includes the two handwritten modules, and checks the inherited proof chain. It compares the final theorem text with the desk's published statement and audits its axioms. [Build driver](proofs.py)
+The arithmetic checker reconstructs all 168 maximum and 25,067 maximal exceptional rectangles. The build driver generates eleven Lean modules from the four compressed weight files, includes the three handwritten modules, and checks the inherited proof chain. It compares the final theorem text with the desk's published statement and audits its axioms. [Build driver](proofs.py)
 
 The fork contains a research proof in multiple modules. Upstream submission uses a single file of at most 512 KiB and the imports permitted for this card. The remaining submission work is to fit the proof into that format. [Upstream contribution rules](https://github.com/open-goat/pequalnp-proofs/blob/c8db9da7a4df5ccf8f1787db143e198b90027e0d/CONTRIBUTING.md)
