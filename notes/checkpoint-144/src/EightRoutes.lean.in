@@ -1,0 +1,67 @@
+import EightTables
+
+namespace Checkpoint144.Eight
+open PEqualNP.Outside.L_meta_9338 Checkpoint144 Checkpoint142.Quad (markedIds)
+open Checkpoint143.Seven (Measure)
+
+private def routeWords : Array Nat := __ROUTE_WORDS__
+private def code (k : Fin 235) (h : H) : Nat :=
+  (routeWords[k.val]! >>> (__BITS__*h.val)) % (2^__BITS__)
+
+private def lower (k : Fin 235) (h : H) : Nat :=
+  Parent.mass k - 5*Parent.tLim k - 3*Parent.charge k h
+
+private def upper (e : Entry) (h : H) : Nat :=
+  (e.m.mass - 1 - 5*e.m.cap - e.m.load h) / 3
+
+private def checked (k : Fin 235) (h : H) (e : Entry) : Prop :=
+  e.owner = k ∧ lower k h ≤ Packed.half ∧ upper e h < Packed.half ∧
+    5*e.m.cap + e.m.load h + 3*upper e h < e.m.mass ∧
+    Packed.intervalCheck (Parent.row k) e.row (lower k h) (Parent.charge k h) (upper e h) = true
+
+private instance (k : Fin 235) (h : H) (e : Entry) : Decidable (checked k h e) := by
+  unfold checked
+  infer_instance
+
+private def passes (k : Fin 235) (h : H) : Bool :=
+  let j := code k h
+  if j = 0 then decide (5*Parent.tLim k + 4*Parent.charge k h < Parent.mass k)
+  else decide (checked k h (childEntry (Fin.ofNat _ (j-1))))
+
+private def routeTest (n : Nat) : Bool :=
+  (List.finRange 168).all (passes (Fin.ofNat 235 n))
+
+__ROUTE_SLICES__
+
+private theorem routePasses (k : Fin 235) (h : H) : passes k h = true := by
+  have all := allRoutes k.val (by omega) k.isLt
+  simp only [routeTest, Fin.ofNat_val_eq_self, List.all_eq_true] at all
+  exact all h (List.mem_finRange h)
+
+private theorem fromEntry (k : Fin 235) (h : H) (e : Entry) (ok : checked k h e) :
+    ∃ (m : Measure (markedIds k)) (u : Nat), 5*m.cap + m.load h + 3*u < m.mass ∧
+      ∀ x, lower k h ≤ Parent.charge k x → Parent.charge k x ≤ Parent.charge k h → m.load x ≤ u := by
+  obtain ⟨eq,bl,bu,heavy,test⟩ := ok
+  subst k
+  refine ⟨e.m,upper e h,heavy,?_⟩
+  exact Packed.intervalSound (Parent.rowCorrect e.owner) e.encoded (Parent.loadSmall e.owner) e.small
+    bl (Parent.loadSmall e.owner h) bu test
+
+/-- The first measure either rules out the heaviest maximum directly or supplies an
+    interval where a second measure bounds all three partners. -/
+theorem refinement (k : Fin 235) (h : H) :
+    5*Parent.tLim k + 4*Parent.charge k h < Parent.mass k ∨
+    ∃ (m : Measure (markedIds k)) (u : Nat), 5*m.cap + m.load h + 3*u < m.mass ∧
+      ∀ x, Parent.mass k - 5*Parent.tLim k - 3*Parent.charge k h ≤ Parent.charge k x →
+        Parent.charge k x ≤ Parent.charge k h → m.load x ≤ u := by
+  have t := routePasses k h
+  unfold passes at t
+  by_cases zero : code k h = 0
+  · left
+    simpa [zero] using t
+  · right
+    apply fromEntry k h (childEntry (Fin.ofNat _ (code k h-1)))
+    simpa [zero] using t
+
+#print axioms refinement
+end Checkpoint144.Eight

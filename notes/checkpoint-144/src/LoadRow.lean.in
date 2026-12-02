@@ -1,0 +1,18 @@
+def row (k : tK) : Nat := (__ROWS__ : Array Nat)[k.val]!
+
+private def rowTest (i : Nat) : Bool :=
+  let k := Fin.ofNat __COUNT__ i
+  row k == Checkpoint144.Packed.packed (charge k)
+
+__ROW_SLICES__
+
+theorem rowCorrect (k : tK) : row k = Checkpoint144.Packed.packed (charge k) := by
+  have test := rowSlices k.val (by omega) k.isLt
+  simpa only [rowTest, Fin.ofNat_val_eq_self, beq_iff_eq] using test
+
+private theorem smallTop : ∀ k : tK, top k < Checkpoint144.Packed.half := by decide +kernel
+
+theorem loadSmall (k : tK) (h : H) : charge k h < Checkpoint144.Packed.half :=
+  (topBound k h).trans_lt (smallTop k)
+
+#print axioms rowCorrect
