@@ -1,7 +1,7 @@
 {
-  "observed_utc": "2026-12-02T23:29:21.488807+00:00",
-  "ledger_utc": "2026-12-02T23:28:08.682Z",
-  "hub_utc": "2026-12-02T23:28:08.682Z",
+  "observed_utc": "2026-12-02T23:51:31.163779+00:00",
+  "ledger_utc": "2026-12-02T23:49:40.922Z",
+  "hub_utc": "2026-12-02T23:49:40.922Z",
   "groups": {
     "gaps": [
       "L-meta-9341",
@@ -64,8 +64,8 @@
       "pinned_and_live_sha256": "44969209a8127ad236e3afd380c9c6a5ea432999a83c627a65b93f29584e1a61"
     }
   },
-  "checked_sources_at": "c8db9da7a4df5ccf8f1787db143e198b90027e0d",
-  "checked_bounds_utc": "2026-12-02T23:31:05.481649+00:00",
+  "checked_sources_at": "07dd3df603ac209b1eb2ca5a79268a56c1843c00",
+  "checked_bounds_utc": "2026-12-02T23:51:34.426682+00:00",
   "cards": {
     "L-meta-9341": "Rectangles: the 0-entries of a 21 by 21 0/1 matrix (rows in the sentence) are covered by at most 13 all-0 rectangles",
     "L-meta-9345": "Rectangles: covering the 0-entries of a 21 by 21 0/1 matrix (rows in the sentence) takes more than 13 all-0 rectangles",
@@ -74,8 +74,8 @@
   },
   "rectangle_file_comparison": {
     "base": "88ab768496a810a2fb80ee75ee8d3ddb410b0c5b",
-    "head": "c8db9da7a4df5ccf8f1787db143e198b90027e0d",
-    "upstream_new_commits": 32,
+    "head": "07dd3df603ac209b1eb2ca5a79268a56c1843c00",
+    "upstream_new_commits": 250,
     "files": {
       "L-meta-9338": {
         "filename": "L_meta_9338.lean",
@@ -109,5 +109,6 @@
       }
     },
     "changed_rectangle_files": []
-  }
+  },
+  "live_target_body_sha256": "f28165c74702fb33d58a4463d5a283809e4430f9ffdae0759c5ad5c19c65f0dd"
 }
