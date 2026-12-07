@@ -442,5 +442,28 @@
     "held_now": 40,
     "reason": "pr_feed_stale",
     "lease_requested": false
+  },
+  "final_check": {
+    "observed_utc": "2026-12-07T00:29:41.418718+00:00",
+    "hub_updated": "2026-12-06T23:09:52.405Z",
+    "ledger_updated": "2026-12-06T23:09:52.405Z",
+    "issuing": "paused",
+    "reason": "pr_feed_stale",
+    "ledger_sha256": "e1b1ab4f9019c8cb2df3ed086850838538e706dd3b6d5a80dbae97c5ec48a327",
+    "hub_sha256": "72dcb1b25451f156f41ab80a7f1f4523e2213df8a645b1e72e68e6eacae1d2be",
+    "tracked_open": [],
+    "tracked_withdrawn": [],
+    "tracked_checked": [],
+    "companion_digests": {
+      "weight1": "57941d072bf73621b6eb81370d7e033b53c6de7ff26ec911d079d97bc4fcbbbe",
+      "sketch": "428a406b301ac0b6ebf866ada01e36d259bf089a36882f1ccf7183255af5956f",
+      "checked_list": "7c01d7499a78fc8b4ebbcf0b85ec6d2d4a666844e6a2e0e2102d31d736a80d25",
+      "checked": "74465b84c58ce998be0fdb847bcdca15753ccc05c209330628278fdb0fe8bbeb"
+    },
+    "heawood_reductions": {
+      "R-L-meta-3541-1": "moot",
+      "R-L-meta-3541-17": "moot",
+      "R-L-meta-3541-317": "moot"
+    }
   }
 }

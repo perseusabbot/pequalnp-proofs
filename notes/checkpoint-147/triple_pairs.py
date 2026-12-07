@@ -22,8 +22,12 @@ def local_triples(boxes, axis):
     result = []
     for i, domain in enumerate((ROWS, COLS)[axis]):
         local = [j for j, b in enumerate(boxes) if b[axis] >> i & 1]
-        triples = {t for t in combinations(local, 3)
-                   if (boxes[t[0]][1-axis] | boxes[t[1]][1-axis] | boxes[t[2]][1-axis]) == domain}
+        triples = set()
+        for a, b, c in combinations(local, 3):
+            union = boxes[a][1-axis] | boxes[b][1-axis] | boxes[c][1-axis]
+            require(union == domain or union.bit_count() <= 14, 'A triple misses just one cell of its row or column')
+            if union == domain:
+                triples.add((a, b, c))
         require(len(local) == 48 and len(triples) == 96, 'Unexpected triples at a label')
         result.append(triples)
     return result
