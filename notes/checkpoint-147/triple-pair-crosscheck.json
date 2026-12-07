@@ -1,0 +1,933 @@
+{
+  "triples": 2016,
+  "unordered_pairs": 2031120,
+  "search_source_sha256": "22a10dfe757a0ccc178f5b4e3753d55268b96eb5c3b3f8d745c788f1158275b3",
+  "results": {
+    "same_row": {
+      "cases": [
+        {
+          "first": [
+            0,
+            13,
+            166
+          ],
+          "second": [
+            0,
+            34,
+            144
+          ],
+          "multiplicity": 720,
+          "forced": [
+            0,
+            13,
+            34,
+            144,
+            166
+          ],
+          "remaining_slots": 9,
+          "search_states": 156568282
+        },
+        {
+          "first": [
+            0,
+            13,
+            166
+          ],
+          "second": [
+            2,
+            29,
+            163
+          ],
+          "multiplicity": 2880,
+          "forced": [
+            0,
+            2,
+            13,
+            29,
+            163,
+            166
+          ],
+          "remaining_slots": 8,
+          "search_states": 171053
+        },
+        {
+          "first": [
+            0,
+            13,
+            166
+          ],
+          "second": [
+            2,
+            68,
+            93
+          ],
+          "multiplicity": 720,
+          "forced": [
+            0,
+            2,
+            13,
+            68,
+            93,
+            166
+          ],
+          "remaining_slots": 8,
+          "search_states": 59732
+        },
+        {
+          "first": [
+            0,
+            13,
+            166
+          ],
+          "second": [
+            10,
+            74,
+            157
+          ],
+          "multiplicity": 240,
+          "forced": [
+            0,
+            10,
+            13,
+            74,
+            157,
+            166
+          ],
+          "remaining_slots": 8,
+          "search_states": 86291
+        }
+      ],
+      "search_states": 156885358
+    },
+    "different_rows": {
+      "cases": [
+        {
+          "first": [
+            0,
+            13,
+            166
+          ],
+          "second": [
+            1,
+            7,
+            155
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            1,
+            7,
+            13,
+            155,
+            166
+          ],
+          "remaining_slots": 8,
+          "search_states": 72012
+        },
+        {
+          "first": [
+            0,
+            13,
+            166
+          ],
+          "second": [
+            1,
+            23,
+            163
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            1,
+            13,
+            23,
+            163,
+            166
+          ],
+          "remaining_slots": 8,
+          "search_states": 212432
+        },
+        {
+          "first": [
+            0,
+            13,
+            166
+          ],
+          "second": [
+            1,
+            64,
+            109
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            1,
+            13,
+            64,
+            109,
+            166
+          ],
+          "remaining_slots": 8,
+          "search_states": 319208
+        },
+        {
+          "first": [
+            0,
+            13,
+            166
+          ],
+          "second": [
+            1,
+            85,
+            153
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            1,
+            13,
+            85,
+            153,
+            166
+          ],
+          "remaining_slots": 8,
+          "search_states": 92220
+        },
+        {
+          "first": [
+            0,
+            13,
+            166
+          ],
+          "second": [
+            4,
+            16,
+            82
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            4,
+            13,
+            16,
+            82,
+            166
+          ],
+          "remaining_slots": 8,
+          "search_states": 235781
+        },
+        {
+          "first": [
+            0,
+            13,
+            166
+          ],
+          "second": [
+            4,
+            99,
+            132
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            4,
+            13,
+            99,
+            132,
+            166
+          ],
+          "remaining_slots": 8,
+          "search_states": 171083
+        },
+        {
+          "first": [
+            0,
+            13,
+            166
+          ],
+          "second": [
+            5,
+            33,
+            77
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            5,
+            13,
+            33,
+            77,
+            166
+          ],
+          "remaining_slots": 8,
+          "search_states": 257799
+        },
+        {
+          "first": [
+            0,
+            13,
+            166
+          ],
+          "second": [
+            5,
+            109,
+            121
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            5,
+            13,
+            109,
+            121,
+            166
+          ],
+          "remaining_slots": 8,
+          "search_states": 80960
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            1,
+            7,
+            155
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            1,
+            7,
+            41,
+            76,
+            155
+          ],
+          "remaining_slots": 8,
+          "search_states": 149264
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            1,
+            53,
+            68
+          ],
+          "multiplicity": 72,
+          "forced": [
+            0,
+            1,
+            41,
+            53,
+            68,
+            76
+          ],
+          "remaining_slots": 8,
+          "search_states": 63862
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            1,
+            64,
+            109
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            1,
+            41,
+            64,
+            76,
+            109
+          ],
+          "remaining_slots": 8,
+          "search_states": 68409
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            1,
+            85,
+            153
+          ],
+          "multiplicity": 144,
+          "forced": [
+            0,
+            1,
+            41,
+            76,
+            85,
+            153
+          ],
+          "remaining_slots": 8,
+          "search_states": 109602
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            4,
+            16,
+            82
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            4,
+            16,
+            41,
+            76,
+            82
+          ],
+          "remaining_slots": 8,
+          "search_states": 169334
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            4,
+            27,
+            163
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            4,
+            27,
+            41,
+            76,
+            163
+          ],
+          "remaining_slots": 8,
+          "search_states": 273566
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            4,
+            46,
+            147
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            4,
+            41,
+            46,
+            76,
+            147
+          ],
+          "remaining_slots": 8,
+          "search_states": 169232
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            4,
+            64,
+            95
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            4,
+            41,
+            64,
+            76,
+            95
+          ],
+          "remaining_slots": 8,
+          "search_states": 149051
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            4,
+            99,
+            132
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            4,
+            41,
+            76,
+            99,
+            132
+          ],
+          "remaining_slots": 8,
+          "search_states": 91996
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            4,
+            106,
+            153
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            4,
+            41,
+            76,
+            106,
+            153
+          ],
+          "remaining_slots": 8,
+          "search_states": 228937
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            5,
+            9,
+            153
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            5,
+            9,
+            41,
+            76,
+            153
+          ],
+          "remaining_slots": 8,
+          "search_states": 172356
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            5,
+            46,
+            159
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            5,
+            41,
+            46,
+            76,
+            159
+          ],
+          "remaining_slots": 8,
+          "search_states": 147052
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            5,
+            60,
+            97
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            5,
+            41,
+            60,
+            76,
+            97
+          ],
+          "remaining_slots": 8,
+          "search_states": 138612
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            5,
+            99,
+            155
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            5,
+            41,
+            76,
+            99,
+            155
+          ],
+          "remaining_slots": 8,
+          "search_states": 154795
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            5,
+            109,
+            121
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            5,
+            41,
+            76,
+            109,
+            121
+          ],
+          "remaining_slots": 8,
+          "search_states": 218879
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            7,
+            69,
+            91
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            7,
+            41,
+            69,
+            76,
+            91
+          ],
+          "remaining_slots": 8,
+          "search_states": 141122
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            7,
+            82,
+            159
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            7,
+            41,
+            76,
+            82,
+            159
+          ],
+          "remaining_slots": 8,
+          "search_states": 226265
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            9,
+            18,
+            161
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            9,
+            18,
+            41,
+            76,
+            161
+          ],
+          "remaining_slots": 8,
+          "search_states": 81113
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            9,
+            82,
+            86
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            9,
+            41,
+            76,
+            82,
+            86
+          ],
+          "remaining_slots": 8,
+          "search_states": 262136
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            12,
+            26,
+            159
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            12,
+            26,
+            41,
+            76,
+            159
+          ],
+          "remaining_slots": 8,
+          "search_states": 221031
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            12,
+            68,
+            86
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            12,
+            41,
+            68,
+            76,
+            86
+          ],
+          "remaining_slots": 8,
+          "search_states": 177054
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            12,
+            77,
+            123
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            12,
+            41,
+            76,
+            77,
+            123
+          ],
+          "remaining_slots": 8,
+          "search_states": 188748
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            18,
+            65,
+            85
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            18,
+            41,
+            65,
+            76,
+            85
+          ],
+          "remaining_slots": 8,
+          "search_states": 117024
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            26,
+            41,
+            69
+          ],
+          "multiplicity": 72,
+          "forced": [
+            0,
+            26,
+            41,
+            69,
+            76
+          ],
+          "remaining_slots": 9,
+          "search_states": 143768888
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            26,
+            85,
+            143
+          ],
+          "multiplicity": 144,
+          "forced": [
+            0,
+            26,
+            41,
+            76,
+            85,
+            143
+          ],
+          "remaining_slots": 8,
+          "search_states": 118519
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            27,
+            41,
+            97
+          ],
+          "multiplicity": 288,
+          "forced": [
+            0,
+            27,
+            41,
+            76,
+            97
+          ],
+          "remaining_slots": 9,
+          "search_states": 33315547
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            41,
+            84,
+            153
+          ],
+          "multiplicity": 72,
+          "forced": [
+            0,
+            41,
+            76,
+            84,
+            153
+          ],
+          "remaining_slots": 9,
+          "search_states": 19387608
+        },
+        {
+          "first": [
+            0,
+            41,
+            76
+          ],
+          "second": [
+            68,
+            99,
+            143
+          ],
+          "multiplicity": 72,
+          "forced": [
+            0,
+            41,
+            68,
+            76,
+            99,
+            143
+          ],
+          "remaining_slots": 8,
+          "search_states": 227274
+        }
+      ],
+      "search_states": 201978771
+    }
+  }
+}

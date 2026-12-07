@@ -1,0 +1,142 @@
+{
+  "radius": 5,
+  "total_windows": 2002,
+  "states": 20288943,
+  "largest_tree": 527900,
+  "distinct_per_window_hull_families": 8719,
+  "extension_counts": {
+    "1 1 1 1 1": 8719
+  },
+  "maximal_families": [
+    {
+      "removed_indices": [
+        3,
+        5,
+        6,
+        9,
+        10
+      ],
+      "added_rectangles": [
+        [
+          10308,
+          180505
+        ],
+        [
+          67273,
+          786450
+        ],
+        [
+          98325,
+          271680
+        ],
+        [
+          1130528,
+          396168
+        ],
+        [
+          1188483,
+          35844
+        ]
+      ],
+      "holes": [
+        [
+          14,
+          4
+        ],
+        [
+          20,
+          1
+        ]
+      ],
+      "maximum_rectangles": 9,
+      "symmetry_equivalent_to_incumbent": true
+    },
+    {
+      "removed_indices": [
+        3,
+        5,
+        6,
+        9,
+        10
+      ],
+      "added_rectangles": [
+        [
+          11840,
+          524315
+        ],
+        [
+          106500,
+          132472
+        ],
+        [
+          156291,
+          34836
+        ],
+        [
+          1065056,
+          426888
+        ],
+        [
+          1118865,
+          271362
+        ]
+      ],
+      "holes": [
+        [
+          2,
+          15
+        ],
+        [
+          16,
+          11
+        ]
+      ],
+      "maximum_rectangles": 9,
+      "symmetry_equivalent_to_incumbent": true
+    },
+    {
+      "removed_indices": [
+        2,
+        11
+      ],
+      "added_rectangles": [
+        [
+          131121,
+          835908
+        ],
+        [
+          1095200,
+          141
+        ]
+      ],
+      "holes": [
+        [
+          6,
+          18
+        ],
+        [
+          13,
+          10
+        ]
+      ],
+      "maximum_rectangles": 7,
+      "symmetry_equivalent_to_incumbent": false
+    },
+    {
+      "removed_indices": [],
+      "added_rectangles": [],
+      "holes": [
+        [
+          6,
+          18
+        ],
+        [
+          13,
+          10
+        ]
+      ],
+      "maximum_rectangles": 9,
+      "symmetry_equivalent_to_incumbent": true
+    }
+  ]
+}

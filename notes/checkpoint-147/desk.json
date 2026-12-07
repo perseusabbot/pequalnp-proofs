@@ -1,0 +1,446 @@
+{
+  "observed_utc": "2026-12-07T00:10:20.083418+00:00",
+  "ledger_utc": "2026-12-06T23:09:52.405Z",
+  "hub_utc": "2026-12-06T23:09:52.405Z",
+  "groups": {
+    "gaps": [],
+    "checked": [],
+    "withdrawn": {}
+  },
+  "construction_card_status": {},
+  "open_title_queries": {
+    "L-meta-9341": {
+      "count": 0,
+      "pr_numbers": []
+    },
+    "L-meta-9345": {
+      "count": 0,
+      "pr_numbers": []
+    },
+    "L-meta-9348": {
+      "count": 0,
+      "pr_numbers": []
+    },
+    "L-meta-9350": {
+      "count": 0,
+      "pr_numbers": []
+    }
+  },
+  "heawood_reductions": {
+    "R-L-meta-3541-1": "moot",
+    "R-L-meta-3541-17": "moot",
+    "R-L-meta-3541-317": "moot"
+  },
+  "hub_source": "https://pequalnp.com/desk/status",
+  "ledger_source": "https://data.pequalnp.com/data/desk/gaps.json",
+  "posted_bounds": {
+    "L-meta-9338": {
+      "author": "JLDC",
+      "pull_request": "https://github.com/open-goat/pequalnp-proofs/pull/21189",
+      "merge_commit": "721765c220700d7eeb53d31477aa2a46cfcb806e",
+      "file": "lean/PEqualNP/Outside/L_meta_9338.lean",
+      "pinned_and_live_sha256": "d036a648649d11adbb25b8ed6d9e7ac34d1edd24e56b14e8891e6408502a093a"
+    },
+    "L-meta-9351": {
+      "author": "DPS0340",
+      "pull_request": "https://github.com/open-goat/pequalnp-proofs/pull/13338",
+      "merge_commit": "f5bb520ba709e142fe3d8a6cfa228079b2e24767",
+      "file": "lean/PEqualNP/Outside/L_meta_9351.lean",
+      "pinned_and_live_sha256": "44969209a8127ad236e3afd380c9c6a5ea432999a83c627a65b93f29584e1a61"
+    }
+  },
+  "checked_sources_at": "4db4bf951404b36631eab8311508cfb712268273",
+  "checked_bounds_utc": "2026-12-07T00:10:20.083541+00:00",
+  "cards": {
+    "L-meta-9341": "Rectangles: the 0-entries of a 21 by 21 0/1 matrix (rows in the sentence) are covered by at most 13 all-0 rectangles",
+    "L-meta-9345": "Rectangles: covering the 0-entries of a 21 by 21 0/1 matrix (rows in the sentence) takes more than 13 all-0 rectangles",
+    "L-meta-9348": "Rectangles: the 0-entries of a 21 by 21 0/1 matrix (rows in the sentence) are covered by at most 14 all-0 rectangles",
+    "L-meta-9350": "Rectangles: covering the 0-entries of a 21 by 21 0/1 matrix (rows in the sentence) takes more than 14 all-0 rectangles"
+  },
+  "desk_sources": {
+    "ledger": {
+      "url": "https://data.pequalnp.com/data/desk/gaps.json",
+      "sha256": "e1b1ab4f9019c8cb2df3ed086850838538e706dd3b6d5a80dbae97c5ec48a327",
+      "contains_matrix_leading_mask": false
+    },
+    "weight1": {
+      "url": "https://data.pequalnp.com/data/desk/gaps-weight1.57941d072bf7.json",
+      "sha256": "57941d072bf73621b6eb81370d7e033b53c6de7ff26ec911d079d97bc4fcbbbe",
+      "contains_matrix_leading_mask": false
+    },
+    "sketch": {
+      "url": "https://data.pequalnp.com/data/desk/gaps-sketch.428a406b301a.json",
+      "sha256": "428a406b301ac0b6ebf866ada01e36d259bf089a36882f1ccf7183255af5956f",
+      "contains_matrix_leading_mask": false
+    },
+    "checked": {
+      "url": "https://data.pequalnp.com/data/desk/gaps-checked.74465b84c58c.json",
+      "sha256": "74465b84c58ce998be0fdb847bcdca15753ccc05c209330628278fdb0fe8bbeb",
+      "contains_matrix_leading_mask": false
+    },
+    "checked_list": {
+      "url": "https://data.pequalnp.com/data/desk/gaps-checked-list.7c01d7499a78.json",
+      "sha256": "7c01d7499a78fc8b4ebbcf0b85ec6d2d4a666844e6a2e0e2102d31d736a80d25",
+      "contains_matrix_leading_mask": false
+    }
+  },
+  "issuing": "paused",
+  "pr_feed": {
+    "at": "2026-12-06T23:09:52.405Z",
+    "age_s": 3480,
+    "source": "units_prs_counted_at",
+    "stale_after_s": 1200,
+    "leasing": false,
+    "prs_counted_at": "2026-12-06T23:00:34.651Z",
+    "prs_age_s": 4038,
+    "reason": "pr_feed_stale"
+  },
+  "related_other_matrix_cards": [
+    {
+      "id": "L-meta-10008",
+      "title": "Rectangles: covering the 0-entries of a 31 by 31 0/1 matrix (rows in the sentence) takes more than 17 all-0 rectangles",
+      "pr_open": 0,
+      "pr_numbers": [],
+      "parallel": 0
+    },
+    {
+      "id": "L-meta-10009",
+      "title": "Rectangles: the 0-entries of a 31 by 31 0/1 matrix (rows in the sentence) are covered by at most 19 all-0 rectangles",
+      "pr_open": 0,
+      "pr_numbers": [],
+      "parallel": 0
+    },
+    {
+      "id": "L-meta-10025",
+      "title": "Rectangles: the 0-entries of a 25 by 30 0/1 matrix (rows in the sentence) are covered by at most 15 all-0 rectangles",
+      "pr_open": 0,
+      "pr_numbers": [],
+      "parallel": 1
+    },
+    {
+      "id": "L-meta-171528",
+      "title": "25 points and five of the six line directions: no cover of the zeros by 13 maximal all-0 rectangles of area at most 44 has exactly four of area 44",
+      "pr_open": 0,
+      "pr_numbers": [],
+      "parallel": 1
+    }
+  ],
+  "previously_open": [
+    "L-meta-9341",
+    "L-meta-9345",
+    "L-meta-9348",
+    "L-meta-9350"
+  ],
+  "previous_ledger_utc": "2026-12-02T23:49:40.922Z",
+  "checked_bounds": {
+    "L-meta-9338": "lean/PEqualNP/Outside/L_meta_9338.lean",
+    "L-meta-9351": "lean/PEqualNP/Outside/L_meta_9351.lean"
+  },
+  "closed_prs_for_tracked_ids": {
+    "L-meta-9341": [],
+    "L-meta-9345": [],
+    "L-meta-9348": [],
+    "L-meta-9350": []
+  },
+  "rectangle_file_comparison": {
+    "base": "07dd3df603ac209b1eb2ca5a79268a56c1843c00",
+    "head": "4db4bf951404b36631eab8311508cfb712268273",
+    "upstream_new_commits": 14610,
+    "files": {
+      "L-meta-9338": {
+        "filename": "L_meta_9338.lean",
+        "previous_blob": "249fffe8a1e438c4697f3c793df74ccdc0b989d7",
+        "current_blob": "249fffe8a1e438c4697f3c793df74ccdc0b989d7"
+      },
+      "L-meta-9351": {
+        "filename": "L_meta_9351.lean",
+        "previous_blob": "cf3008ca36f6ec82c20ade17319e0916a50d56d5",
+        "current_blob": "cf3008ca36f6ec82c20ade17319e0916a50d56d5"
+      },
+      "L-meta-9341": {
+        "filename": "L_meta_9341.lean",
+        "previous_blob": null,
+        "current_blob": null
+      },
+      "L-meta-9345": {
+        "filename": "L_meta_9345.lean",
+        "previous_blob": null,
+        "current_blob": null
+      },
+      "L-meta-9348": {
+        "filename": "L_meta_9348.lean",
+        "previous_blob": null,
+        "current_blob": null
+      },
+      "L-meta-9350": {
+        "filename": "L_meta_9350.lean",
+        "previous_blob": null,
+        "current_blob": null
+      }
+    },
+    "changed_rectangle_files": []
+  },
+  "source_search": {
+    "head": "4db4bf951404b36631eab8311508cfb712268273",
+    "query": "1179809 repo:open-goat/pequalnp-proofs",
+    "code_results": 11,
+    "incomplete_results": false,
+    "scope": "Indexed code candidates plus checked cards 9322\u20139365 and tracked rectangle cards. GitHub code search omits some large files.",
+    "inspected": [
+      {
+        "file": "lean/PEqualNP/Outside/L_lib_27863.lean",
+        "source_sha256": "d845d778e760c643ca6caf2ab0a77f359b6332c424665e887033ea0e1aba338e",
+        "blob": "9f4efef237eba50117cf485ed4c085e5fb29ba68",
+        "contains_seed": true,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_137187.lean",
+        "source_sha256": "11539b5607880c85f1957b1c3163fd094e8062f48dfc58e48d05bdde35371bfa",
+        "blob": "69046abeec9e2802c9307496e64f359a198b6d2b",
+        "contains_seed": true,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_15507.lean",
+        "source_sha256": "13fa871a68498797a0a54cdd5f42b7e6025f75da5cea4f187f7ababa6f0dd676",
+        "blob": "d3619228be9df2a35be9065fc415e40540c3245b",
+        "contains_seed": true,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_77451.lean",
+        "source_sha256": "de58d6271c21850f801057d3a589eb8fb7cc7b44a153801d261e48fe76761036",
+        "blob": "fa0f19df27d7ad0aa5e62c40b3cf057ef38b7171",
+        "contains_seed": true,
+        "contains_first_three_masks": true
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_82491.lean",
+        "source_sha256": "3f2d935285167b8fe3a2e66902e5776319fbdc5641e83f8c179536d8135d9bad",
+        "blob": "3109aa7a959d26b5d5bf13e598462dd818d2dc7c",
+        "contains_seed": true,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9324.lean",
+        "source_sha256": "bfa4313b3b977ff83164b6e4523691c0fafdf137763b78c8ea82634a280a3392",
+        "blob": "4523b0e87e819a834c1faddfc99af63a5393452e",
+        "contains_seed": false,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9325.lean",
+        "source_sha256": "356d29908bd674d91f28eba9d1997ae548a84dcbaeb7128677977276cc9193fb",
+        "blob": "4ddf984d711585b5e8055735a6f02f1b6bd2b286",
+        "contains_seed": false,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9326.lean",
+        "source_sha256": "6c847fa4a01585ec003bee7dbdf004d5a680f87be6fda4e21702275fb9ef57e0",
+        "blob": "29142f5b4d1283b38863d08b633fa1c6b14de658",
+        "contains_seed": true,
+        "contains_first_three_masks": true
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9330.lean",
+        "source_sha256": "b7db15cb7460c819148318d8d63b13b99825f1b95312a19fad48f2b227abf73e",
+        "blob": "e37176d869952287c2019518062b36c88a2d5ff8",
+        "contains_seed": false,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9331.lean",
+        "source_sha256": "e537de70c0e79db9c92aa5772a3c7aa2964d70f7f585840d60fc25887caab959",
+        "blob": "c36dda779b9a12f81db1fea16903edf9ab0b7bed",
+        "contains_seed": false,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9334.lean",
+        "source_sha256": "ba908db5ffd713003ae3f26d1fede7dc3c5905a10bae2316e6a0c5dfa04f0d92",
+        "blob": "db33cdc9ab9df7b7d9e290c99784d7f780826629",
+        "contains_seed": true,
+        "contains_first_three_masks": true
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9337.lean",
+        "source_sha256": "ad7d7e9201ecf9e62898edb0ef0c85928b9b68fead0225d383d879e70ae8fcd6",
+        "blob": "b41e1d1b744128d4852fa45da6cc3d47e40a89db",
+        "contains_seed": false,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9338.lean",
+        "source_sha256": "d036a648649d11adbb25b8ed6d9e7ac34d1edd24e56b14e8891e6408502a093a",
+        "blob": "249fffe8a1e438c4697f3c793df74ccdc0b989d7",
+        "contains_seed": true,
+        "contains_first_three_masks": true
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9342.lean",
+        "source_sha256": "654bd18641c5b964f38205528fd3794632b67b47440adc8e0c705a923b47d93a",
+        "blob": "841097fd43ef04436e2cb9652ecd1d806edf4860",
+        "contains_seed": false,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9343.lean",
+        "source_sha256": "e9846a726672ae81c5ddb3063f5d8c12508b7589af1eb005f3ab1999fea792d6",
+        "blob": "6c835c7524fcbb52d9fb6ee22c9ef879d2378960",
+        "contains_seed": false,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9346.lean",
+        "source_sha256": "d27932097ef008fe9c8c6a79c1a46b55c842804c439a46430d1c1da329c24f04",
+        "blob": "79248de0e32cc912fb22e5ea56836a095e636a47",
+        "contains_seed": false,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9349.lean",
+        "source_sha256": "00da6ec5408d939ddb24554356c741eae7bb60fc71abbf090c715ae2a5eee777",
+        "blob": "68cc2e00723808d5acff26680659c88e2864702e",
+        "contains_seed": false,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9351.lean",
+        "source_sha256": "44969209a8127ad236e3afd380c9c6a5ea432999a83c627a65b93f29584e1a61",
+        "blob": "cf3008ca36f6ec82c20ade17319e0916a50d56d5",
+        "contains_seed": true,
+        "contains_first_three_masks": true
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9353.lean",
+        "source_sha256": "d9506de2898908299a3196590fd8e1e24d640c141d15d0e834578d654c1cd387",
+        "blob": "dd2913aee0327d572ccddba72a10795279b3bc20",
+        "contains_seed": false,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9357.lean",
+        "source_sha256": "9660de71beed378ee3f4cefcd00fe8f96c0f607e0e4ad09708091f9758820c6b",
+        "blob": "8a96a42edd86b49974223ff3611bebdc5d00d5e8",
+        "contains_seed": true,
+        "contains_first_three_masks": true
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9358.lean",
+        "source_sha256": "643a225d8de0d2cf31989d635fd194aa660843e0b208ac0bb61819c6e6d4cf68",
+        "blob": "fe654d9b9d34bf7471adcb4fa521aa92b461c581",
+        "contains_seed": false,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9361.lean",
+        "source_sha256": "9937080301e2c48bc100645cc447009af48cbade55cef619d731554a2b925834",
+        "blob": "77163ccb51a90714d55b949bc8ad53424b17b1f0",
+        "contains_seed": true,
+        "contains_first_three_masks": true
+      },
+      {
+        "file": "lean/PEqualNP/Outside/L_meta_9363.lean",
+        "source_sha256": "f2872029df662ff3d2885ef96ce34e44813a7620dbaed8b5dda279da3d7e14c9",
+        "blob": "3e6dd568d2574c513cfa7684587e95ac7a1da190",
+        "contains_seed": false,
+        "contains_first_three_masks": false
+      },
+      {
+        "file": "lean/PEqualNP/Outside/V_meta_126598__k12.lean",
+        "source_sha256": "107fcdb03f0ca602b3c51818d4b944673209b47428715dbde8d7ccfbe7116e92",
+        "blob": "d493ff00028a6536d3070291080ecd8a0bd045e0",
+        "contains_seed": true,
+        "contains_first_three_masks": false
+      }
+    ],
+    "same_matrix_declarations": {
+      "L_meta_77451": {
+        "negated": false,
+        "max_length": 16,
+        "requires_6x6": true
+      },
+      "L_meta_9326": {
+        "negated": true,
+        "max_length": 10,
+        "requires_6x6": false
+      },
+      "L_meta_9334": {
+        "negated": true,
+        "max_length": 11,
+        "requires_6x6": false
+      },
+      "L_meta_9338": {
+        "negated": true,
+        "max_length": 12,
+        "requires_6x6": false
+      },
+      "L_meta_9351": {
+        "negated": false,
+        "max_length": 15,
+        "requires_6x6": false
+      },
+      "L_meta_9357": {
+        "negated": false,
+        "max_length": 16,
+        "requires_6x6": false
+      },
+      "L_meta_9361": {
+        "negated": false,
+        "max_length": 17,
+        "requires_6x6": false
+      }
+    },
+    "checked_index_caveat": "Many checked-index rows carry only a file path, so absence of a mask from the desk companions alone does not rule out other accepted proofs."
+  },
+  "other_title_searches": {
+    "21 by 21": {
+      "count": 1,
+      "items": [
+        {
+          "number": 15225,
+          "state": "closed",
+          "title": "L-meta-9988: covering the 21 by 21 disjoint-pair matrix needs at least 13 rectangles",
+          "merged_at": "2026-11-25T19:31:17Z"
+        }
+      ]
+    },
+    "21-by-21": {
+      "count": 1,
+      "items": [
+        {
+          "number": 15225,
+          "state": "closed",
+          "title": "L-meta-9988: covering the 21 by 21 disjoint-pair matrix needs at least 13 rectangles",
+          "merged_at": "2026-11-25T19:31:17Z"
+        }
+      ]
+    },
+    "PG(2,4)": {
+      "count": 2,
+      "items": [
+        {
+          "number": 38806,
+          "state": "closed",
+          "title": "Add R_meta_8119_1 reduction (PG(2,4) vertex-avoidance + ReadsBack/output norm)",
+          "merged_at": "2026-11-27T12:29:45Z"
+        },
+        {
+          "number": 23612,
+          "state": "closed",
+          "title": "Reduce L-meta-1894 (PG(2,4) \u2264 124 gates) via minimal dirty AND & P\u0393L(3,4) orbits",
+          "merged_at": "2026-11-26T06:06:35Z"
+        }
+      ]
+    }
+  },
+  "issuing_context": {
+    "eligible_count_in_snapshot": 118,
+    "open_gaps": 572,
+    "held_now": 40,
+    "reason": "pr_feed_stale",
+    "lease_requested": false
+  }
+}
