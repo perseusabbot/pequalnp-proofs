@@ -1,0 +1,14 @@
+{
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "new_decisions": 20,
+  "repeated_trees": 3,
+  "repeated_nodes": 305566,
+  "repeated_marks": [
+    2736,
+    9236,
+    9241
+  ],
+  "marked_rectangle_controls": 3,
+  "rejected_missing_mark": 2736,
+  "fresh_decision_sha256": "6e5e4f2998afc9c11f44af1c5cda41a50321738b1c283d9f50b4a92baee06ed6"
+}

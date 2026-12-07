@@ -1,0 +1,200 @@
+{
+  "unrestricted_minimum_on_fork": [
+    14,
+    15
+  ],
+  "upstream_accepted_range": [
+    13,
+    15
+  ],
+  "fourteen_with_two_covering_triples": {
+    "maximum_covered": 334,
+    "number_of_triples": 2016,
+    "unordered_pairs": 2031120,
+    "unordered_disjoint_pairs": 1925280,
+    "orbit_count": 26,
+    "one_omission_search_states": 7917662286,
+    "disjoint_orbit_count": 23,
+    "disjoint_one_omission_states": 116938959,
+    "independent_public_run": true,
+    "search_source": "22a10dfe757a0ccc178f5b4e3753d55268b96eb5c3b3f8d745c788f1158275b3",
+    "small_board_regression_checks": 2048
+  },
+  "one_exception": {
+    "maximum_possible_upper_bound": 334,
+    "verified_construction": 330,
+    "exceptional_shapes": 8,
+    "shape_and_hole_classes": 88,
+    "physical_exception_hole_pairs": 7785120,
+    "tested_full_and_one_hole_cases": 96,
+    "search_states": 52016034,
+    "root_profiles": 16764455,
+    "positive_controls": 3,
+    "public_source_commit": "a40cddd036ed1f05d3bc071b1aa17ac1ebe406af"
+  },
+  "full_cover_pair_crosscheck": {
+    "fixed_first_orbits": 26,
+    "states": 215726576,
+    "row_classification": {
+      "same_row": {
+        "classes": 4,
+        "states": 156885358
+      },
+      "different_rows": {
+        "classes": 36,
+        "states": 201978771
+      }
+    }
+  },
+  "near_cover_examples": [
+    {
+      "maximum_rectangles": 7,
+      "covered": 334,
+      "holes": [
+        [
+          6,
+          18
+        ],
+        [
+          13,
+          10
+        ]
+      ],
+      "covering_triples": 4
+    },
+    {
+      "maximum_rectangles": 8,
+      "covered": 334,
+      "holes": [
+        [
+          11,
+          13
+        ],
+        [
+          14,
+          11
+        ]
+      ],
+      "covering_triples": 5
+    },
+    {
+      "maximum_rectangles": 9,
+      "covered": 334,
+      "holes": [
+        [
+          6,
+          18
+        ],
+        [
+          13,
+          10
+        ]
+      ],
+      "covering_triples": 6
+    }
+  ],
+  "original_neighborhood": {
+    "radius": 5,
+    "total_windows": 2002,
+    "states": 20288943,
+    "largest_tree": 527900,
+    "distinct_per_window_hull_families": 8719
+  },
+  "thirteen_reductions": {
+    "starting_sets": 110056,
+    "nonempty_maximal_rectangles": 25235,
+    "maximum_rectangles": 168,
+    "nonempty_cyclic_orbits": 1203
+  },
+  "full_cover_orbit_19": {
+    "physical_triples": 2016,
+    "eligible_marks": 1860,
+    "representative_marks": 17,
+    "recorded_states": 5127563,
+    "replayed_trees": 11,
+    "replayed_states": 52331
+  },
+  "fourteen_three_maxima": {
+    "total_marks": 6863,
+    "previous_exclusions": 5617,
+    "new_exclusions": 20,
+    "excluded": 5637,
+    "remaining": 1226,
+    "complete_orbits": [
+      1,
+      2,
+      4,
+      6,
+      11,
+      14,
+      15,
+      17,
+      18,
+      19
+    ],
+    "physical_triples_in_complete_orbits": 141176,
+    "new_search_nodes": 3526743,
+    "replayed_controls": 3,
+    "replay": {
+      "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+      "new_decisions": 20,
+      "repeated_trees": 3,
+      "repeated_nodes": 305566,
+      "repeated_marks": [
+        2736,
+        9236,
+        9241
+      ],
+      "marked_rectangle_controls": 3,
+      "rejected_missing_mark": 2736,
+      "fresh_decision_sha256": "6e5e4f2998afc9c11f44af1c5cda41a50321738b1c283d9f50b4a92baee06ed6"
+    }
+  },
+  "lean": {
+    "NearSeeds": {
+      "bytes": 2907,
+      "sha256": "a4882e48b629820ce599c31f520be0fac8359ca2feca1bb4b3026bebc574c26b",
+      "axioms": [
+        "'Checkpoint147.NearSeeds.seven_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Checkpoint147.NearSeeds.eight_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Checkpoint147.NearSeeds.nine_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "object_replayed": true
+    },
+    "PortableGeometry": {
+      "bytes": 9879,
+      "sha256": "1643d9e09c7d409acaf3df5213382012b919166b3775b48227a125460df24bfd",
+      "axioms": [
+        "'PortableGeometry.closed_cover_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'PortableGeometry.saturated_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'PortableGeometry.representative_complete' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "object_replayed": true
+    },
+    "PortableRows": {
+      "bytes": 2872,
+      "sha256": "a75ce52941d97fe8000fcef385a1502ec9a16514d4ad78a3d6c5698614be625a",
+      "axioms": [
+        "'PortableRows.desk_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "object_replayed": true
+    },
+    "Sharp15": {
+      "bytes": 3638,
+      "sha256": "b126712defa6bd65c5616d39b392be11287cc322257126221c38d1438b1c8459",
+      "axioms": [
+        "'Checkpoint147.Sharpness.cover_size_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Checkpoint147.Sharpness.covers_board' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Checkpoint147.Sharpness.six_distinct_covering_triples' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "object_replayed": true
+    },
+    "MatchesCard": {
+      "bytes": 1637,
+      "sha256": "cfd4ea78bb1f135d47f1d47fe3450f09df53d057d36bd81b1c69df018310be67",
+      "axioms": [],
+      "object_replayed": true
+    }
+  },
+  "public_near_and_lean_source_commit": "62415d170ebe412d7fea8bd9a48b96457a71b08f"
+}

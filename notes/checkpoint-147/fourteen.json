@@ -1,0 +1,304 @@
+{
+  "orbits": [
+    {
+      "orbit": 0,
+      "maximum": [
+        0,
+        1,
+        2
+      ],
+      "physical_triples": 120960,
+      "total_marks": 999,
+      "previous_exclusions": 785,
+      "new_exclusions": 0,
+      "remaining": 214,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 1,
+      "maximum": [
+        0,
+        1,
+        3
+      ],
+      "physical_triples": 30240,
+      "total_marks": 287,
+      "previous_exclusions": 287,
+      "new_exclusions": 0,
+      "remaining": 0,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 2,
+      "maximum": [
+        0,
+        2,
+        3
+      ],
+      "physical_triples": 2240,
+      "total_marks": 34,
+      "previous_exclusions": 34,
+      "new_exclusions": 0,
+      "remaining": 0,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 3,
+      "maximum": [
+        0,
+        1,
+        4
+      ],
+      "physical_triples": 30240,
+      "total_marks": 239,
+      "previous_exclusions": 205,
+      "new_exclusions": 0,
+      "remaining": 34,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 4,
+      "maximum": [
+        0,
+        2,
+        4
+      ],
+      "physical_triples": 10080,
+      "total_marks": 96,
+      "previous_exclusions": 96,
+      "new_exclusions": 0,
+      "remaining": 0,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 5,
+      "maximum": [
+        1,
+        2,
+        4
+      ],
+      "physical_triples": 60480,
+      "total_marks": 493,
+      "previous_exclusions": 423,
+      "new_exclusions": 0,
+      "remaining": 70,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 6,
+      "maximum": [
+        1,
+        2,
+        5
+      ],
+      "physical_triples": 20160,
+      "total_marks": 231,
+      "previous_exclusions": 211,
+      "new_exclusions": 20,
+      "remaining": 0,
+      "new_nodes": 3526743
+    },
+    {
+      "orbit": 7,
+      "maximum": [
+        2,
+        5,
+        6
+      ],
+      "physical_triples": 120960,
+      "total_marks": 1122,
+      "previous_exclusions": 790,
+      "new_exclusions": 0,
+      "remaining": 332,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 8,
+      "maximum": [
+        2,
+        5,
+        8
+      ],
+      "physical_triples": 60480,
+      "total_marks": 535,
+      "previous_exclusions": 425,
+      "new_exclusions": 0,
+      "remaining": 110,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 9,
+      "maximum": [
+        0,
+        7,
+        8
+      ],
+      "physical_triples": 20160,
+      "total_marks": 196,
+      "previous_exclusions": 170,
+      "new_exclusions": 0,
+      "remaining": 26,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 10,
+      "maximum": [
+        2,
+        6,
+        9
+      ],
+      "physical_triples": 60480,
+      "total_marks": 536,
+      "previous_exclusions": 415,
+      "new_exclusions": 0,
+      "remaining": 121,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 11,
+      "maximum": [
+        2,
+        11,
+        14
+      ],
+      "physical_triples": 5040,
+      "total_marks": 71,
+      "previous_exclusions": 71,
+      "new_exclusions": 0,
+      "remaining": 0,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 12,
+      "maximum": [
+        7,
+        11,
+        14
+      ],
+      "physical_triples": 60480,
+      "total_marks": 593,
+      "previous_exclusions": 413,
+      "new_exclusions": 0,
+      "remaining": 180,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 13,
+      "maximum": [
+        0,
+        13,
+        14
+      ],
+      "physical_triples": 60480,
+      "total_marks": 439,
+      "previous_exclusions": 400,
+      "new_exclusions": 0,
+      "remaining": 39,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 14,
+      "maximum": [
+        1,
+        13,
+        14
+      ],
+      "physical_triples": 30240,
+      "total_marks": 270,
+      "previous_exclusions": 270,
+      "new_exclusions": 0,
+      "remaining": 0,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 15,
+      "maximum": [
+        6,
+        13,
+        14
+      ],
+      "physical_triples": 3360,
+      "total_marks": 33,
+      "previous_exclusions": 33,
+      "new_exclusions": 0,
+      "remaining": 0,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 16,
+      "maximum": [
+        4,
+        11,
+        16
+      ],
+      "physical_triples": 40320,
+      "total_marks": 364,
+      "previous_exclusions": 264,
+      "new_exclusions": 0,
+      "remaining": 100,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 17,
+      "maximum": [
+        2,
+        23,
+        24
+      ],
+      "physical_triples": 30240,
+      "total_marks": 248,
+      "previous_exclusions": 248,
+      "new_exclusions": 0,
+      "remaining": 0,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 18,
+      "maximum": [
+        13,
+        14,
+        27
+      ],
+      "physical_triples": 7560,
+      "total_marks": 60,
+      "previous_exclusions": 60,
+      "new_exclusions": 0,
+      "remaining": 0,
+      "new_nodes": 0
+    },
+    {
+      "orbit": 19,
+      "maximum": [
+        35,
+        39,
+        57
+      ],
+      "physical_triples": 2016,
+      "total_marks": 17,
+      "previous_exclusions": 17,
+      "new_exclusions": 0,
+      "remaining": 0,
+      "new_nodes": 0
+    }
+  ],
+  "total_marks": 6863,
+  "previous_exclusions": 5617,
+  "new_exclusions": 20,
+  "excluded": 5637,
+  "remaining": 1226,
+  "complete_orbits": [
+    1,
+    2,
+    4,
+    6,
+    11,
+    14,
+    15,
+    17,
+    18,
+    19
+  ],
+  "physical_triples_in_complete_orbits": 141176,
+  "new_search_nodes": 3526743,
+  "replayed_controls": 3
+}
