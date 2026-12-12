@@ -1,0 +1,80 @@
+{
+  "first": [
+    0,
+    1
+  ],
+  "pair_classes": [
+    {
+      "second": [
+        0,
+        2
+      ],
+      "orbit": 30,
+      "stabilizer": 48,
+      "excluded": {
+        "0": {
+          "maximum_choices": 13204,
+          "certificates": 1,
+          "minimum_margin": 833324
+        },
+        "1": {
+          "maximum_choices": 14182,
+          "certificates": 12,
+          "minimum_margin": 16925
+        }
+      }
+    },
+    {
+      "second": [
+        3,
+        4
+      ],
+      "orbit": 120,
+      "stabilizer": 12,
+      "excluded": {
+        "0": {
+          "maximum_choices": 13696,
+          "certificates": 1,
+          "minimum_margin": 2499996
+        },
+        "1": {
+          "maximum_choices": 14194,
+          "certificates": 1,
+          "minimum_margin": 56569
+        },
+        "5": {
+          "maximum_choices": 9592,
+          "certificates": 1,
+          "minimum_margin": 394984
+        }
+      }
+    },
+    {
+      "second": [
+        8,
+        2
+      ],
+      "orbit": 45,
+      "stabilizer": 32,
+      "excluded": {
+        "0": {
+          "maximum_choices": 13862,
+          "certificates": 1,
+          "minimum_margin": 1875000
+        },
+        "1": {
+          "maximum_choices": 14196,
+          "certificates": 25,
+          "minimum_margin": 15221
+        },
+        "5": {
+          "maximum_choices": 9317,
+          "certificates": 1,
+          "minimum_margin": 226417
+        }
+      }
+    }
+  ],
+  "certificates": 43,
+  "weight_sha256": "20d3a0ce36c5a182b61eac477db2c3bc5e4355f66c97abfe8b689b1a5722510b"
+}

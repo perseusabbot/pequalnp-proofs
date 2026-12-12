@@ -1,0 +1,1541 @@
+{
+  "center": [
+    0,
+    1
+  ],
+  "stabilizer": 720,
+  "maximum_choices": 14197,
+  "classes": 51,
+  "direct": 46,
+  "marked_cases": 135,
+  "minimum_marked_margin": 9091,
+  "upper_bound": 5,
+  "roots": [
+    {
+      "maximum": [],
+      "multiplicity": 1,
+      "maxima_through_center": 0,
+      "demand": 13666746,
+      "capacity": 1000008,
+      "margin": -333366,
+      "through_cap": 1000003,
+      "seventh_hit_margin": 277745,
+      "eligible": 1460,
+      "marks": [
+        {
+          "mark": 5,
+          "multiplicity": 20,
+          "demand": 13014003,
+          "capacity": 13000076,
+          "margin": 13927
+        },
+        {
+          "mark": 6,
+          "multiplicity": 20,
+          "demand": 13076925,
+          "capacity": 13000022,
+          "margin": 76903
+        },
+        {
+          "mark": 13,
+          "multiplicity": 180,
+          "demand": 13049392,
+          "capacity": 13000034,
+          "margin": 49358
+        },
+        {
+          "mark": 21,
+          "multiplicity": 120,
+          "demand": 13113017,
+          "capacity": 13000046,
+          "margin": 112971
+        },
+        {
+          "mark": 29,
+          "multiplicity": 720,
+          "demand": 13148181,
+          "capacity": 13000039,
+          "margin": 148142
+        },
+        {
+          "mark": 37,
+          "multiplicity": 20,
+          "demand": 13009140,
+          "capacity": 13000049,
+          "margin": 9091
+        },
+        {
+          "mark": 38,
+          "multiplicity": 20,
+          "demand": 13009140,
+          "capacity": 13000049,
+          "margin": 9091
+        },
+        {
+          "mark": 58,
+          "multiplicity": 180,
+          "demand": 13112364,
+          "capacity": 13000040,
+          "margin": 112324
+        },
+        {
+          "mark": 106,
+          "multiplicity": 180,
+          "demand": 13119284,
+          "capacity": 13000040,
+          "margin": 119244
+        }
+      ]
+    },
+    {
+      "maximum": [
+        0
+      ],
+      "multiplicity": 18,
+      "maxima_through_center": 1,
+      "demand": 12684185,
+      "capacity": 1000008,
+      "margin": -315919,
+      "through_cap": 1000003,
+      "seventh_hit_margin": 341058,
+      "eligible": 760,
+      "marks": [
+        {
+          "mark": 5,
+          "multiplicity": 20,
+          "demand": 12145634,
+          "capacity": 12000036,
+          "margin": 145598
+        },
+        {
+          "mark": 6,
+          "multiplicity": 20,
+          "demand": 12178519,
+          "capacity": 12000038,
+          "margin": 178481
+        },
+        {
+          "mark": 13,
+          "multiplicity": 40,
+          "demand": 12227706,
+          "capacity": 12000031,
+          "margin": 227675
+        },
+        {
+          "mark": 37,
+          "multiplicity": 20,
+          "demand": 12111213,
+          "capacity": 12000036,
+          "margin": 111177
+        },
+        {
+          "mark": 38,
+          "multiplicity": 20,
+          "demand": 12112124,
+          "capacity": 12000036,
+          "margin": 112088
+        },
+        {
+          "mark": 41,
+          "multiplicity": 20,
+          "demand": 12313580,
+          "capacity": 12000014,
+          "margin": 313566
+        },
+        {
+          "mark": 45,
+          "multiplicity": 40,
+          "demand": 12411837,
+          "capacity": 12000043,
+          "margin": 411794
+        },
+        {
+          "mark": 127,
+          "multiplicity": 40,
+          "demand": 12376297,
+          "capacity": 12000038,
+          "margin": 376259
+        },
+        {
+          "mark": 143,
+          "multiplicity": 40,
+          "demand": 12213360,
+          "capacity": 12000036,
+          "margin": 213324
+        },
+        {
+          "mark": 145,
+          "multiplicity": 40,
+          "demand": 12475117,
+          "capacity": 12000036,
+          "margin": 475081
+        },
+        {
+          "mark": 150,
+          "multiplicity": 40,
+          "demand": 12416591,
+          "capacity": 12000024,
+          "margin": 416567
+        },
+        {
+          "mark": 151,
+          "multiplicity": 40,
+          "demand": 12522566,
+          "capacity": 12000031,
+          "margin": 522535
+        },
+        {
+          "mark": 158,
+          "multiplicity": 40,
+          "demand": 12457664,
+          "capacity": 12000031,
+          "margin": 457633
+        },
+        {
+          "mark": 335,
+          "multiplicity": 20,
+          "demand": 12223424,
+          "capacity": 12000043,
+          "margin": 223381
+        },
+        {
+          "mark": 431,
+          "multiplicity": 40,
+          "demand": 12515070,
+          "capacity": 12000031,
+          "margin": 515039
+        },
+        {
+          "mark": 628,
+          "multiplicity": 40,
+          "demand": 12445470,
+          "capacity": 12000043,
+          "margin": 445427
+        },
+        {
+          "mark": 847,
+          "multiplicity": 40,
+          "demand": 12321467,
+          "capacity": 12000029,
+          "margin": 321438
+        },
+        {
+          "mark": 1008,
+          "multiplicity": 40,
+          "demand": 12490005,
+          "capacity": 12000031,
+          "margin": 489974
+        },
+        {
+          "mark": 1264,
+          "multiplicity": 20,
+          "demand": 12197289,
+          "capacity": 12000031,
+          "margin": 197258
+        },
+        {
+          "mark": 1272,
+          "multiplicity": 40,
+          "demand": 12409369,
+          "capacity": 12000036,
+          "margin": 409333
+        },
+        {
+          "mark": 2401,
+          "multiplicity": 20,
+          "demand": 12241545,
+          "capacity": 12000043,
+          "margin": 241502
+        },
+        {
+          "mark": 2795,
+          "multiplicity": 40,
+          "demand": 12441404,
+          "capacity": 12000031,
+          "margin": 441373
+        },
+        {
+          "mark": 4539,
+          "multiplicity": 40,
+          "demand": 12545276,
+          "capacity": 12000031,
+          "margin": 545245
+        }
+      ]
+    },
+    {
+      "maximum": [
+        1
+      ],
+      "multiplicity": 90,
+      "maxima_through_center": 0,
+      "demand": 13021398,
+      "capacity": 1000006,
+      "margin": 21320
+    },
+    {
+      "maximum": [
+        2
+      ],
+      "multiplicity": 60,
+      "maxima_through_center": 0,
+      "demand": 13112427,
+      "capacity": 1000004,
+      "margin": 112375
+    },
+    {
+      "maximum": [
+        0,
+        1
+      ],
+      "multiplicity": 720,
+      "maxima_through_center": 1,
+      "demand": 12177711,
+      "capacity": 1000003,
+      "margin": 177675
+    },
+    {
+      "maximum": [
+        0,
+        2
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 1,
+      "demand": 12290959,
+      "capacity": 1000004,
+      "margin": 290911
+    },
+    {
+      "maximum": [
+        0,
+        3
+      ],
+      "multiplicity": 180,
+      "maxima_through_center": 1,
+      "demand": 12247584,
+      "capacity": 1000004,
+      "margin": 247536
+    },
+    {
+      "maximum": [
+        0,
+        6
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 1,
+      "demand": 12238624,
+      "capacity": 1000005,
+      "margin": 238564
+    },
+    {
+      "maximum": [
+        0,
+        8
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 1,
+      "demand": 12190029,
+      "capacity": 1000001,
+      "margin": 190017
+    },
+    {
+      "maximum": [
+        0,
+        9
+      ],
+      "multiplicity": 180,
+      "maxima_through_center": 1,
+      "demand": 12161349,
+      "capacity": 1000003,
+      "margin": 161313
+    },
+    {
+      "maximum": [
+        0,
+        10
+      ],
+      "multiplicity": 90,
+      "maxima_through_center": 2,
+      "demand": 11824526,
+      "capacity": 1000006,
+      "margin": -175546,
+      "through_cap": 1000001,
+      "seventh_hit_margin": 438085,
+      "eligible": 390,
+      "marks": [
+        {
+          "mark": 33,
+          "multiplicity": 8,
+          "demand": 11459612,
+          "capacity": 11000029,
+          "margin": 459583
+        },
+        {
+          "mark": 34,
+          "multiplicity": 8,
+          "demand": 11468959,
+          "capacity": 11000040,
+          "margin": 468919
+        },
+        {
+          "mark": 35,
+          "multiplicity": 4,
+          "demand": 11470082,
+          "capacity": 11000029,
+          "margin": 470053
+        },
+        {
+          "mark": 36,
+          "multiplicity": 4,
+          "demand": 11474294,
+          "capacity": 11000032,
+          "margin": 474262
+        },
+        {
+          "mark": 37,
+          "multiplicity": 8,
+          "demand": 11461658,
+          "capacity": 11000029,
+          "margin": 461629
+        },
+        {
+          "mark": 38,
+          "multiplicity": 8,
+          "demand": 11462694,
+          "capacity": 11000036,
+          "margin": 462658
+        },
+        {
+          "mark": 43,
+          "multiplicity": 4,
+          "demand": 11454712,
+          "capacity": 11000014,
+          "margin": 454698
+        },
+        {
+          "mark": 51,
+          "multiplicity": 8,
+          "demand": 11443480,
+          "capacity": 11000040,
+          "margin": 443440
+        },
+        {
+          "mark": 229,
+          "multiplicity": 8,
+          "demand": 11522168,
+          "capacity": 11000022,
+          "margin": 522146
+        },
+        {
+          "mark": 367,
+          "multiplicity": 8,
+          "demand": 11477096,
+          "capacity": 11000022,
+          "margin": 477074
+        },
+        {
+          "mark": 431,
+          "multiplicity": 8,
+          "demand": 11579707,
+          "capacity": 11000033,
+          "margin": 579674
+        },
+        {
+          "mark": 549,
+          "multiplicity": 8,
+          "demand": 11464641,
+          "capacity": 11000036,
+          "margin": 464605
+        },
+        {
+          "mark": 822,
+          "multiplicity": 4,
+          "demand": 11517420,
+          "capacity": 11000040,
+          "margin": 517380
+        },
+        {
+          "mark": 830,
+          "multiplicity": 8,
+          "demand": 11499907,
+          "capacity": 11000029,
+          "margin": 499878
+        },
+        {
+          "mark": 847,
+          "multiplicity": 8,
+          "demand": 11526925,
+          "capacity": 11000029,
+          "margin": 526896
+        },
+        {
+          "mark": 861,
+          "multiplicity": 8,
+          "demand": 11602150,
+          "capacity": 11000029,
+          "margin": 602121
+        },
+        {
+          "mark": 1008,
+          "multiplicity": 8,
+          "demand": 11515435,
+          "capacity": 11000029,
+          "margin": 515406
+        },
+        {
+          "mark": 1044,
+          "multiplicity": 8,
+          "demand": 11573152,
+          "capacity": 11000040,
+          "margin": 573112
+        },
+        {
+          "mark": 1834,
+          "multiplicity": 8,
+          "demand": 11462238,
+          "capacity": 11000030,
+          "margin": 462208
+        },
+        {
+          "mark": 1858,
+          "multiplicity": 8,
+          "demand": 11398726,
+          "capacity": 11000047,
+          "margin": 398679
+        },
+        {
+          "mark": 1860,
+          "multiplicity": 8,
+          "demand": 11488941,
+          "capacity": 11000036,
+          "margin": 488905
+        },
+        {
+          "mark": 2290,
+          "multiplicity": 8,
+          "demand": 11581828,
+          "capacity": 11000022,
+          "margin": 581806
+        },
+        {
+          "mark": 2401,
+          "multiplicity": 4,
+          "demand": 11595253,
+          "capacity": 11000052,
+          "margin": 595201
+        },
+        {
+          "mark": 2463,
+          "multiplicity": 8,
+          "demand": 11503972,
+          "capacity": 11000029,
+          "margin": 503943
+        },
+        {
+          "mark": 2928,
+          "multiplicity": 8,
+          "demand": 11552667,
+          "capacity": 11000036,
+          "margin": 552631
+        },
+        {
+          "mark": 3881,
+          "multiplicity": 2,
+          "demand": 11390489,
+          "capacity": 11000036,
+          "margin": 390453
+        },
+        {
+          "mark": 3882,
+          "multiplicity": 2,
+          "demand": 11403232,
+          "capacity": 11000040,
+          "margin": 403192
+        },
+        {
+          "mark": 3892,
+          "multiplicity": 8,
+          "demand": 11418613,
+          "capacity": 11000033,
+          "margin": 418580
+        },
+        {
+          "mark": 3953,
+          "multiplicity": 4,
+          "demand": 11441593,
+          "capacity": 11000033,
+          "margin": 441560
+        },
+        {
+          "mark": 4071,
+          "multiplicity": 8,
+          "demand": 11516718,
+          "capacity": 11000018,
+          "margin": 516700
+        },
+        {
+          "mark": 4099,
+          "multiplicity": 8,
+          "demand": 11491440,
+          "capacity": 11000036,
+          "margin": 491404
+        },
+        {
+          "mark": 4149,
+          "multiplicity": 8,
+          "demand": 11571895,
+          "capacity": 11000025,
+          "margin": 571870
+        },
+        {
+          "mark": 4340,
+          "multiplicity": 2,
+          "demand": 11491252,
+          "capacity": 11000029,
+          "margin": 491223
+        },
+        {
+          "mark": 4405,
+          "multiplicity": 8,
+          "demand": 11458985,
+          "capacity": 11000033,
+          "margin": 458952
+        },
+        {
+          "mark": 4604,
+          "multiplicity": 8,
+          "demand": 11571667,
+          "capacity": 11000025,
+          "margin": 571642
+        },
+        {
+          "mark": 4737,
+          "multiplicity": 8,
+          "demand": 11473171,
+          "capacity": 11000032,
+          "margin": 473139
+        },
+        {
+          "mark": 4963,
+          "multiplicity": 8,
+          "demand": 11571952,
+          "capacity": 11000029,
+          "margin": 571923
+        },
+        {
+          "mark": 5478,
+          "multiplicity": 8,
+          "demand": 11457089,
+          "capacity": 11000022,
+          "margin": 457067
+        },
+        {
+          "mark": 5582,
+          "multiplicity": 8,
+          "demand": 11575253,
+          "capacity": 11000040,
+          "margin": 575213
+        },
+        {
+          "mark": 5616,
+          "multiplicity": 4,
+          "demand": 11572812,
+          "capacity": 11000022,
+          "margin": 572790
+        },
+        {
+          "mark": 5742,
+          "multiplicity": 8,
+          "demand": 11438883,
+          "capacity": 11000018,
+          "margin": 438865
+        },
+        {
+          "mark": 5900,
+          "multiplicity": 4,
+          "demand": 11611165,
+          "capacity": 11000040,
+          "margin": 611125
+        },
+        {
+          "mark": 5918,
+          "multiplicity": 8,
+          "demand": 11524501,
+          "capacity": 11000018,
+          "margin": 524483
+        },
+        {
+          "mark": 7005,
+          "multiplicity": 4,
+          "demand": 11503183,
+          "capacity": 11000018,
+          "margin": 503165
+        },
+        {
+          "mark": 7086,
+          "multiplicity": 8,
+          "demand": 11509762,
+          "capacity": 11000029,
+          "margin": 509733
+        },
+        {
+          "mark": 7096,
+          "multiplicity": 8,
+          "demand": 11585592,
+          "capacity": 11000033,
+          "margin": 585559
+        },
+        {
+          "mark": 7102,
+          "multiplicity": 8,
+          "demand": 11564383,
+          "capacity": 11000036,
+          "margin": 564347
+        },
+        {
+          "mark": 7190,
+          "multiplicity": 4,
+          "demand": 11596330,
+          "capacity": 11000036,
+          "margin": 596294
+        },
+        {
+          "mark": 7542,
+          "multiplicity": 2,
+          "demand": 11348880,
+          "capacity": 11000029,
+          "margin": 348851
+        },
+        {
+          "mark": 7543,
+          "multiplicity": 2,
+          "demand": 11349159,
+          "capacity": 11000007,
+          "margin": 349152
+        },
+        {
+          "mark": 7727,
+          "multiplicity": 8,
+          "demand": 11506352,
+          "capacity": 11000033,
+          "margin": 506319
+        },
+        {
+          "mark": 7983,
+          "multiplicity": 2,
+          "demand": 11385826,
+          "capacity": 11000026,
+          "margin": 385800
+        },
+        {
+          "mark": 8191,
+          "multiplicity": 4,
+          "demand": 11536761,
+          "capacity": 11000029,
+          "margin": 536732
+        },
+        {
+          "mark": 8501,
+          "multiplicity": 4,
+          "demand": 11469744,
+          "capacity": 11000036,
+          "margin": 469708
+        },
+        {
+          "mark": 9626,
+          "multiplicity": 4,
+          "demand": 11537871,
+          "capacity": 11000025,
+          "margin": 537846
+        },
+        {
+          "mark": 9628,
+          "multiplicity": 4,
+          "demand": 11506929,
+          "capacity": 11000033,
+          "margin": 506896
+        },
+        {
+          "mark": 9643,
+          "multiplicity": 8,
+          "demand": 11454324,
+          "capacity": 11000022,
+          "margin": 454302
+        },
+        {
+          "mark": 9675,
+          "multiplicity": 8,
+          "demand": 11480088,
+          "capacity": 11000037,
+          "margin": 480051
+        },
+        {
+          "mark": 9966,
+          "multiplicity": 8,
+          "demand": 11587129,
+          "capacity": 11000033,
+          "margin": 587096
+        },
+        {
+          "mark": 13824,
+          "multiplicity": 2,
+          "demand": 11622736,
+          "capacity": 11000047,
+          "margin": 622689
+        },
+        {
+          "mark": 14913,
+          "multiplicity": 8,
+          "demand": 11602478,
+          "capacity": 11000040,
+          "margin": 602438
+        }
+      ]
+    },
+    {
+      "maximum": [
+        0,
+        13
+      ],
+      "multiplicity": 18,
+      "maxima_through_center": 2,
+      "demand": 11976088,
+      "capacity": 1000003,
+      "margin": -23948,
+      "through_cap": 1000003,
+      "seventh_hit_margin": 523899,
+      "eligible": 220,
+      "marks": [
+        {
+          "mark": 43,
+          "multiplicity": 40,
+          "demand": 11474852,
+          "capacity": 11000036,
+          "margin": 474816
+        },
+        {
+          "mark": 66,
+          "multiplicity": 20,
+          "demand": 11549561,
+          "capacity": 11000026,
+          "margin": 549535
+        },
+        {
+          "mark": 127,
+          "multiplicity": 40,
+          "demand": 11501295,
+          "capacity": 11000022,
+          "margin": 501273
+        },
+        {
+          "mark": 1272,
+          "multiplicity": 40,
+          "demand": 11489405,
+          "capacity": 11000022,
+          "margin": 489383
+        },
+        {
+          "mark": 3953,
+          "multiplicity": 20,
+          "demand": 11505663,
+          "capacity": 11000048,
+          "margin": 505615
+        },
+        {
+          "mark": 3962,
+          "multiplicity": 40,
+          "demand": 11536338,
+          "capacity": 11000029,
+          "margin": 536309
+        },
+        {
+          "mark": 10199,
+          "multiplicity": 20,
+          "demand": 11540437,
+          "capacity": 11000029,
+          "margin": 540408
+        }
+      ]
+    },
+    {
+      "maximum": [
+        0,
+        34
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 1,
+      "demand": 12295344,
+      "capacity": 1000002,
+      "margin": 295320
+    },
+    {
+      "maximum": [
+        0,
+        36
+      ],
+      "multiplicity": 180,
+      "maxima_through_center": 1,
+      "demand": 12208315,
+      "capacity": 1000003,
+      "margin": 208279
+    },
+    {
+      "maximum": [
+        0,
+        74
+      ],
+      "multiplicity": 45,
+      "maxima_through_center": 2,
+      "demand": 11829014,
+      "capacity": 1000002,
+      "margin": -171010,
+      "through_cap": 1000001,
+      "seventh_hit_margin": 479075,
+      "eligible": 368,
+      "marks": [
+        {
+          "mark": 5,
+          "multiplicity": 8,
+          "demand": 11471572,
+          "capacity": 11000040,
+          "margin": 471532
+        },
+        {
+          "mark": 6,
+          "multiplicity": 8,
+          "demand": 11477543,
+          "capacity": 11000036,
+          "margin": 477507
+        },
+        {
+          "mark": 13,
+          "multiplicity": 16,
+          "demand": 11483711,
+          "capacity": 11000022,
+          "margin": 483689
+        },
+        {
+          "mark": 37,
+          "multiplicity": 8,
+          "demand": 11444453,
+          "capacity": 11000037,
+          "margin": 444416
+        },
+        {
+          "mark": 38,
+          "multiplicity": 8,
+          "demand": 11444453,
+          "capacity": 11000037,
+          "margin": 444416
+        },
+        {
+          "mark": 41,
+          "multiplicity": 16,
+          "demand": 11552353,
+          "capacity": 11000033,
+          "margin": 552320
+        },
+        {
+          "mark": 43,
+          "multiplicity": 16,
+          "demand": 11410992,
+          "capacity": 11000026,
+          "margin": 410966
+        },
+        {
+          "mark": 66,
+          "multiplicity": 16,
+          "demand": 11473287,
+          "capacity": 11000033,
+          "margin": 473254
+        },
+        {
+          "mark": 143,
+          "multiplicity": 8,
+          "demand": 11379029,
+          "capacity": 11000044,
+          "margin": 378985
+        },
+        {
+          "mark": 150,
+          "multiplicity": 16,
+          "demand": 11410055,
+          "capacity": 11000040,
+          "margin": 410015
+        },
+        {
+          "mark": 229,
+          "multiplicity": 8,
+          "demand": 11398268,
+          "capacity": 11000029,
+          "margin": 398239
+        },
+        {
+          "mark": 304,
+          "multiplicity": 8,
+          "demand": 11496670,
+          "capacity": 11000026,
+          "margin": 496644
+        },
+        {
+          "mark": 383,
+          "multiplicity": 16,
+          "demand": 11531126,
+          "capacity": 11000022,
+          "margin": 531104
+        },
+        {
+          "mark": 549,
+          "multiplicity": 16,
+          "demand": 11430034,
+          "capacity": 11000029,
+          "margin": 430005
+        },
+        {
+          "mark": 553,
+          "multiplicity": 16,
+          "demand": 11509506,
+          "capacity": 11000029,
+          "margin": 509477
+        },
+        {
+          "mark": 847,
+          "multiplicity": 8,
+          "demand": 11516057,
+          "capacity": 11000030,
+          "margin": 516027
+        },
+        {
+          "mark": 1237,
+          "multiplicity": 8,
+          "demand": 11400332,
+          "capacity": 11000040,
+          "margin": 400292
+        },
+        {
+          "mark": 1262,
+          "multiplicity": 16,
+          "demand": 11565884,
+          "capacity": 11000029,
+          "margin": 565855
+        },
+        {
+          "mark": 1264,
+          "multiplicity": 16,
+          "demand": 11408412,
+          "capacity": 11000026,
+          "margin": 408386
+        },
+        {
+          "mark": 1288,
+          "multiplicity": 16,
+          "demand": 11421857,
+          "capacity": 11000029,
+          "margin": 421828
+        },
+        {
+          "mark": 1887,
+          "multiplicity": 8,
+          "demand": 11528347,
+          "capacity": 11000029,
+          "margin": 528318
+        },
+        {
+          "mark": 2401,
+          "multiplicity": 4,
+          "demand": 11390356,
+          "capacity": 11000040,
+          "margin": 390316
+        },
+        {
+          "mark": 2403,
+          "multiplicity": 8,
+          "demand": 11588161,
+          "capacity": 11000036,
+          "margin": 588125
+        },
+        {
+          "mark": 3002,
+          "multiplicity": 16,
+          "demand": 11570890,
+          "capacity": 11000033,
+          "margin": 570857
+        },
+        {
+          "mark": 3470,
+          "multiplicity": 16,
+          "demand": 11592210,
+          "capacity": 11000025,
+          "margin": 592185
+        },
+        {
+          "mark": 3881,
+          "multiplicity": 4,
+          "demand": 11502886,
+          "capacity": 11000015,
+          "margin": 502871
+        },
+        {
+          "mark": 3882,
+          "multiplicity": 4,
+          "demand": 11506402,
+          "capacity": 11000025,
+          "margin": 506377
+        },
+        {
+          "mark": 3885,
+          "multiplicity": 4,
+          "demand": 11277620,
+          "capacity": 11000036,
+          "margin": 277584
+        },
+        {
+          "mark": 3886,
+          "multiplicity": 4,
+          "demand": 11279592,
+          "capacity": 11000040,
+          "margin": 279552
+        },
+        {
+          "mark": 3892,
+          "multiplicity": 16,
+          "demand": 11521175,
+          "capacity": 11000032,
+          "margin": 521143
+        },
+        {
+          "mark": 3953,
+          "multiplicity": 8,
+          "demand": 11384751,
+          "capacity": 11000036,
+          "margin": 384715
+        },
+        {
+          "mark": 4008,
+          "multiplicity": 4,
+          "demand": 11506308,
+          "capacity": 11000029,
+          "margin": 506279
+        },
+        {
+          "mark": 4053,
+          "multiplicity": 8,
+          "demand": 11603421,
+          "capacity": 11000015,
+          "margin": 603406
+        },
+        {
+          "mark": 4514,
+          "multiplicity": 8,
+          "demand": 11395380,
+          "capacity": 11000011,
+          "margin": 395369
+        },
+        {
+          "mark": 7102,
+          "multiplicity": 8,
+          "demand": 11586599,
+          "capacity": 11000029,
+          "margin": 586570
+        }
+      ]
+    },
+    {
+      "maximum": [
+        1,
+        2
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 0,
+      "demand": 12708700,
+      "capacity": 1000004,
+      "margin": 708652
+    },
+    {
+      "maximum": [
+        1,
+        3
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 0,
+      "demand": 12487472,
+      "capacity": 1000002,
+      "margin": 487448
+    },
+    {
+      "maximum": [
+        1,
+        4
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 0,
+      "demand": 12661775,
+      "capacity": 1000003,
+      "margin": 661739
+    },
+    {
+      "maximum": [
+        1,
+        5
+      ],
+      "multiplicity": 180,
+      "maxima_through_center": 0,
+      "demand": 12713544,
+      "capacity": 1000002,
+      "margin": 713520
+    },
+    {
+      "maximum": [
+        1,
+        6
+      ],
+      "multiplicity": 720,
+      "maxima_through_center": 0,
+      "demand": 12763118,
+      "capacity": 1000003,
+      "margin": 763082
+    },
+    {
+      "maximum": [
+        1,
+        7
+      ],
+      "multiplicity": 720,
+      "maxima_through_center": 0,
+      "demand": 12676244,
+      "capacity": 1000002,
+      "margin": 676220
+    },
+    {
+      "maximum": [
+        1,
+        11
+      ],
+      "multiplicity": 720,
+      "maxima_through_center": 0,
+      "demand": 12698224,
+      "capacity": 1000003,
+      "margin": 698188
+    },
+    {
+      "maximum": [
+        1,
+        12
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 0,
+      "demand": 12581686,
+      "capacity": 1000003,
+      "margin": 581650
+    },
+    {
+      "maximum": [
+        1,
+        14
+      ],
+      "multiplicity": 180,
+      "maxima_through_center": 0,
+      "demand": 12522784,
+      "capacity": 1000002,
+      "margin": 522760
+    },
+    {
+      "maximum": [
+        1,
+        17
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 0,
+      "demand": 12535793,
+      "capacity": 1000002,
+      "margin": 535769
+    },
+    {
+      "maximum": [
+        1,
+        18
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 0,
+      "demand": 12689480,
+      "capacity": 1000005,
+      "margin": 689420
+    },
+    {
+      "maximum": [
+        1,
+        20
+      ],
+      "multiplicity": 720,
+      "maxima_through_center": 0,
+      "demand": 12618372,
+      "capacity": 1000003,
+      "margin": 618336
+    },
+    {
+      "maximum": [
+        1,
+        21
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 0,
+      "demand": 12797399,
+      "capacity": 1000004,
+      "margin": 797351
+    },
+    {
+      "maximum": [
+        1,
+        22
+      ],
+      "multiplicity": 720,
+      "maxima_through_center": 0,
+      "demand": 12629532,
+      "capacity": 1000003,
+      "margin": 629496
+    },
+    {
+      "maximum": [
+        1,
+        24
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 0,
+      "demand": 12761523,
+      "capacity": 1000003,
+      "margin": 761487
+    },
+    {
+      "maximum": [
+        1,
+        26
+      ],
+      "multiplicity": 90,
+      "maxima_through_center": 0,
+      "demand": 12594656,
+      "capacity": 1000002,
+      "margin": 594632
+    },
+    {
+      "maximum": [
+        1,
+        30
+      ],
+      "multiplicity": 180,
+      "maxima_through_center": 0,
+      "demand": 12584549,
+      "capacity": 1000004,
+      "margin": 584501
+    },
+    {
+      "maximum": [
+        1,
+        32
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 0,
+      "demand": 12717639,
+      "capacity": 1000002,
+      "margin": 717615
+    },
+    {
+      "maximum": [
+        1,
+        34
+      ],
+      "multiplicity": 720,
+      "maxima_through_center": 0,
+      "demand": 12618570,
+      "capacity": 1000003,
+      "margin": 618534
+    },
+    {
+      "maximum": [
+        1,
+        40
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 0,
+      "demand": 12519517,
+      "capacity": 1000003,
+      "margin": 519481
+    },
+    {
+      "maximum": [
+        1,
+        47
+      ],
+      "multiplicity": 180,
+      "maxima_through_center": 0,
+      "demand": 12612530,
+      "capacity": 1000002,
+      "margin": 612506
+    },
+    {
+      "maximum": [
+        1,
+        49
+      ],
+      "multiplicity": 45,
+      "maxima_through_center": 0,
+      "demand": 12459350,
+      "capacity": 1000005,
+      "margin": 459290
+    },
+    {
+      "maximum": [
+        1,
+        55
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 0,
+      "demand": 12620873,
+      "capacity": 1000001,
+      "margin": 620861
+    },
+    {
+      "maximum": [
+        1,
+        56
+      ],
+      "multiplicity": 180,
+      "maxima_through_center": 0,
+      "demand": 12741969,
+      "capacity": 1000004,
+      "margin": 741921
+    },
+    {
+      "maximum": [
+        1,
+        81
+      ],
+      "multiplicity": 90,
+      "maxima_through_center": 0,
+      "demand": 12476528,
+      "capacity": 1000004,
+      "margin": 476480
+    },
+    {
+      "maximum": [
+        2,
+        5
+      ],
+      "multiplicity": 180,
+      "maxima_through_center": 0,
+      "demand": 12721302,
+      "capacity": 1000004,
+      "margin": 721254
+    },
+    {
+      "maximum": [
+        2,
+        6
+      ],
+      "multiplicity": 180,
+      "maxima_through_center": 0,
+      "demand": 12765205,
+      "capacity": 1000003,
+      "margin": 765169
+    },
+    {
+      "maximum": [
+        2,
+        7
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 0,
+      "demand": 12810028,
+      "capacity": 1000003,
+      "margin": 809992
+    },
+    {
+      "maximum": [
+        2,
+        11
+      ],
+      "multiplicity": 180,
+      "maxima_through_center": 0,
+      "demand": 12734072,
+      "capacity": 1000002,
+      "margin": 734048
+    },
+    {
+      "maximum": [
+        2,
+        16
+      ],
+      "multiplicity": 180,
+      "maxima_through_center": 0,
+      "demand": 12819469,
+      "capacity": 1000001,
+      "margin": 819457
+    },
+    {
+      "maximum": [
+        2,
+        31
+      ],
+      "multiplicity": 360,
+      "maxima_through_center": 0,
+      "demand": 12795512,
+      "capacity": 1000001,
+      "margin": 795500
+    },
+    {
+      "maximum": [
+        2,
+        38
+      ],
+      "multiplicity": 90,
+      "maxima_through_center": 0,
+      "demand": 12621981,
+      "capacity": 1000004,
+      "margin": 621933
+    },
+    {
+      "maximum": [
+        2,
+        59
+      ],
+      "multiplicity": 90,
+      "maxima_through_center": 0,
+      "demand": 12866010,
+      "capacity": 1000002,
+      "margin": 865986
+    },
+    {
+      "maximum": [
+        2,
+        66
+      ],
+      "multiplicity": 60,
+      "maxima_through_center": 0,
+      "demand": 12681024,
+      "capacity": 1000004,
+      "margin": 680976
+    },
+    {
+      "maximum": [
+        2,
+        67
+      ],
+      "multiplicity": 60,
+      "maxima_through_center": 0,
+      "demand": 12866952,
+      "capacity": 1000003,
+      "margin": 866916
+    },
+    {
+      "maximum": [
+        2,
+        152
+      ],
+      "multiplicity": 30,
+      "maxima_through_center": 0,
+      "demand": 12710397,
+      "capacity": 999999,
+      "margin": 710409
+    }
+  ],
+  "weight_sha256": "f5cfcd74b4d303075acf70260c56b6ff6d06bdac3cb142be55fd5341b9bebad0"
+}

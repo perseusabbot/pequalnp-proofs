@@ -1,0 +1,60 @@
+{
+  "returned_titles_and_available": [
+    1162,
+    805
+  ],
+  "at_utc": "2026-12-12T01:59:40.386930+00:00",
+  "sources": {
+    "board": {
+      "url": "https://opengoat.com/desk/board?cause=pnp",
+      "sha256": "4bea858a7db54b7fb2e4d6179d834b4e91df86273ec025e93a4903bca02082d0"
+    },
+    "tasks": {
+      "url": "https://opengoat.com/c/pnp/index.json?cause=pnp",
+      "sha256": "0fdf0a0b845bbbe13dc237ba00c4432b451a69748732d5da7c4162fa3c1f870b"
+    },
+    "proofs": {
+      "url": "https://opengoat.com/c/pnp/proofs/index.json?cause=pnp",
+      "sha256": "ff928e4a52078e22107a003bcca9fa7289f2a3d0decaf46f548db1b6a8610a66"
+    }
+  },
+  "board": {
+    "updated_at": "2026-12-12T01:57:49.889Z",
+    "open_gaps": 1162,
+    "offerable_now": 805,
+    "held_now": 194
+  },
+  "terms": [
+    "21 by 21",
+    "21x21",
+    "21 \u00d7 21",
+    "21 rows",
+    "21 points",
+    "PG(2,4)",
+    "PG(2, 4)",
+    "1179809",
+    "projective plane of order four",
+    "projective plane of order 4",
+    "L-meta-9341",
+    "L-meta-9345",
+    "L-meta-9348",
+    "L-meta-9350"
+  ],
+  "offers_without_titles": 0,
+  "related": [],
+  "titles": {
+    "count": 1162,
+    "with_text": 1144,
+    "matches": []
+  },
+  "tasks": {
+    "count": 946,
+    "with_text": 946,
+    "matches": []
+  },
+  "proofs": {
+    "count": 25814,
+    "with_text": 25814,
+    "matches": []
+  }
+}
