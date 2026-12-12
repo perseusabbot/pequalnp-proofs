@@ -1,0 +1,302 @@
+{
+  "weight_sha256": "54ce58b67d0a8b19ddb51350f37567b067c2369661f113f446cd226f43e161a3",
+  "antichain_counts": [
+    {
+      "missing": 4,
+      "free": 0,
+      "count": 6
+    },
+    {
+      "missing": 5,
+      "free": 0,
+      "count": 1246
+    },
+    {
+      "missing": 5,
+      "free": 1,
+      "count": 840
+    },
+    {
+      "missing": 5,
+      "free": 2,
+      "count": 60
+    }
+  ],
+  "affine": {
+    "trace_gaps": {
+      "240": 207360,
+      "241": 204218,
+      "242": 190728,
+      "243": 166890,
+      "244": 132704,
+      "245": 129642,
+      "246": 116232,
+      "247": 92474,
+      "248": 58368,
+      "249": 55386,
+      "250": 42056,
+      "251": 18378
+    },
+    "largest_column_union": 14,
+    "total_width_cap": 46
+  },
+  "paired_cases": [
+    {
+      "size": 2,
+      "pair": [
+        1120,
+        23563
+      ],
+      "orbit": 16,
+      "one_maximum_margin": 148931,
+      "two_maximum_margin": -63836,
+      "excluded_pairs": {
+        "capacity": 939,
+        "filter": 189
+      },
+      "final_margins": []
+    },
+    {
+      "size": 2,
+      "pair": [
+        1124,
+        23563
+      ],
+      "orbit": 144,
+      "one_maximum_margin": 200919,
+      "two_maximum_margin": -13932,
+      "excluded_pairs": {
+        "capacity": 1048,
+        "filter": 80
+      },
+      "final_margins": []
+    },
+    {
+      "size": 2,
+      "pair": [
+        1609,
+        23561
+      ],
+      "orbit": 288,
+      "one_maximum_margin": 243012,
+      "two_maximum_margin": 39324
+    },
+    {
+      "size": 2,
+      "pair": [
+        2616,
+        23550
+      ],
+      "orbit": 24,
+      "one_maximum_margin": 245302,
+      "two_maximum_margin": 50497
+    },
+    {
+      "size": 2,
+      "pair": [
+        2616,
+        23557
+      ],
+      "orbit": 96,
+      "one_maximum_margin": 322089,
+      "two_maximum_margin": 117060
+    },
+    {
+      "size": 2,
+      "pair": [
+        4666,
+        23465
+      ],
+      "orbit": 36,
+      "one_maximum_margin": 73834,
+      "two_maximum_margin": -139810,
+      "excluded_pairs": {
+        "capacity": 782,
+        "filter": 346
+      },
+      "final_margins": []
+    },
+    {
+      "size": 2,
+      "pair": [
+        4666,
+        23477
+      ],
+      "orbit": 144,
+      "one_maximum_margin": 238983,
+      "two_maximum_margin": 29027
+    },
+    {
+      "size": 2,
+      "pair": [
+        9523,
+        22891
+      ],
+      "orbit": 48,
+      "one_maximum_margin": 346376,
+      "two_maximum_margin": 136376
+    },
+    {
+      "size": 3,
+      "pair": [
+        526,
+        23562
+      ],
+      "orbit": 16,
+      "one_maximum_margin": 161441,
+      "two_maximum_margin": -44129,
+      "excluded_pairs": {
+        "capacity": 858,
+        "filter": 270
+      },
+      "final_margins": []
+    },
+    {
+      "size": 3,
+      "pair": [
+        1535,
+        23558
+      ],
+      "orbit": 48,
+      "one_maximum_margin": 123790,
+      "two_maximum_margin": -82968,
+      "excluded_pairs": {
+        "capacity": 804,
+        "filter": 324
+      },
+      "final_margins": []
+    },
+    {
+      "size": 3,
+      "pair": [
+        1535,
+        23560
+      ],
+      "orbit": 96,
+      "one_maximum_margin": 211635,
+      "two_maximum_margin": 15677
+    },
+    {
+      "size": 3,
+      "pair": [
+        2591,
+        23535
+      ],
+      "orbit": 18,
+      "one_maximum_margin": 91770,
+      "two_maximum_margin": -141452,
+      "excluded_pairs": {
+        "capacity": 836,
+        "filter": 204,
+        "new_weight": 88
+      },
+      "final_margins": [
+        6142857,
+        5800000,
+        5207309,
+        5550000,
+        5214278
+      ]
+    },
+    {
+      "size": 3,
+      "pair": [
+        2591,
+        23538
+      ],
+      "orbit": 144,
+      "one_maximum_margin": 192188,
+      "two_maximum_margin": -19370,
+      "excluded_pairs": {
+        "capacity": 994,
+        "filter": 134
+      },
+      "final_margins": []
+    },
+    {
+      "size": 3,
+      "pair": [
+        2591,
+        23548
+      ],
+      "orbit": 144,
+      "one_maximum_margin": 265353,
+      "two_maximum_margin": 45539
+    },
+    {
+      "size": 3,
+      "pair": [
+        4851,
+        23427
+      ],
+      "orbit": 16,
+      "one_maximum_margin": 263148,
+      "two_maximum_margin": -12,
+      "excluded_pairs": {
+        "capacity": 1020,
+        "filter": 108
+      },
+      "final_margins": []
+    },
+    {
+      "size": 3,
+      "pair": [
+        4851,
+        23429
+      ],
+      "orbit": 96,
+      "one_maximum_margin": 284872,
+      "two_maximum_margin": 75689
+    },
+    {
+      "size": 3,
+      "pair": [
+        4851,
+        23468
+      ],
+      "orbit": 96,
+      "one_maximum_margin": 359521,
+      "two_maximum_margin": 149050
+    },
+    {
+      "size": 3,
+      "pair": [
+        5001,
+        23415
+      ],
+      "orbit": 144,
+      "one_maximum_margin": 302924,
+      "two_maximum_margin": 97977
+    },
+    {
+      "size": 3,
+      "pair": [
+        5001,
+        23441
+      ],
+      "orbit": 72,
+      "one_maximum_margin": 308543,
+      "two_maximum_margin": 103450
+    },
+    {
+      "size": 3,
+      "pair": [
+        5001,
+        23462
+      ],
+      "orbit": 288,
+      "one_maximum_margin": 379732,
+      "two_maximum_margin": 166007
+    },
+    {
+      "size": 3,
+      "pair": [
+        9518,
+        22882
+      ],
+      "orbit": 72,
+      "one_maximum_margin": 430760,
+      "two_maximum_margin": 210804
+    }
+  ]
+}
