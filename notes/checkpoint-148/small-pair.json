@@ -1,0 +1,14 @@
+{
+  "maxima": 11,
+  "representatives": 3394,
+  "physical_unordered_triples": 267935185,
+  "physical_unordered_triples_with_hole": 75441905280,
+  "representative_hole_tests": 958234,
+  "surviving_profiles": 0,
+  "compared_roots": 72,
+  "nonempty_comparisons": 0,
+  "input_sha256": "ab1bfd8f035d7d22dda608a4612aed70187eb287b18d233265bb36e080a0980b",
+  "source_sha256": "7bada51dad21fa3af34c69cfec73cf2de1c62470250c9c0a7c79da57f2b48390",
+  "inherited_solver_sha256": "2bd83c90a285b8d2dc0468f5a59ffd8212011e8db9a3dbf54f2e87dbee035eb7",
+  "counts_sha256": "c2a6fd55b097d4ed449cd2ce426b7729a52619d61f9a4d963f1cb0a3b7e22fbf"
+}

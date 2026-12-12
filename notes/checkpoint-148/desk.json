@@ -1,0 +1,146 @@
+{
+  "observed_utc": "2026-12-12T01:11:08.877101+00:00",
+  "hub": "https://opengoat.com/desk?cause=pnp",
+  "sources": {
+    "board": {
+      "url": "https://opengoat.com/desk/board?cause=pnp",
+      "sha256": "4c1cde2c268679acde1b7410577be3ff3077d649256cba917818b4570071f4b8"
+    },
+    "status": {
+      "url": "https://opengoat.com/desk/status?cause=pnp",
+      "sha256": "7f1cced7427cbfa77c45cfb9a9923122b98f55974cf0a744af5f881cc42a9a1c"
+    },
+    "tasks": {
+      "url": "https://opengoat.com/c/pnp/index.json?cause=pnp",
+      "sha256": "007bdd2cde43610a9ad0dfaed2f2fc6537c87dd66834558621e0aaf39e86b6dc"
+    },
+    "proofs": {
+      "url": "https://opengoat.com/c/pnp/proofs/index.json?cause=pnp",
+      "sha256": "e9f88dd85a303267cb2addb5fee9cc54a7a7891eb241b985562c5edaf84a01cc"
+    },
+    "legacy": {
+      "url": "https://data.pequalnp.com/data/desk/gaps.json",
+      "sha256": "e1b1ab4f9019c8cb2df3ed086850838538e706dd3b6d5a80dbae97c5ec48a327"
+    }
+  },
+  "board": {
+    "updated_at": "2026-12-12T01:08:40.160Z",
+    "open_gaps": 1410,
+    "offerable_now": 1110,
+    "held_now": 142,
+    "join_open": true
+  },
+  "types_of_offers": {
+    "prove": 1110
+  },
+  "same_area_offers": [
+    {
+      "id": "og-b3548c42828a",
+      "title": "piece 1 of 2 of a certified cut (depth 3): prove the formal statement shown with this task, which is narrower than the task the cut began at: AG25-COVER-AREA50 (Mathlib only; open finite case; effort 30: linear programs fail on it, so it may park for a certified cut): on the 25 by 30 non-incidence table of the order-five affine plane, show fourteen maximal all-zero rectangles, each of area at most",
+      "kind": "prove",
+      "offerable": true,
+      "points": 30,
+      "held": 0,
+      "parallel": 1
+    },
+    {
+      "id": "og-9a6566da67d5",
+      "title": "piece 2 of 2 of a certified cut (depth 3): prove the formal statement shown with this task, which is narrower than the task the cut began at: AG25-COVER-AREA50 (Mathlib only; open finite case; effort 30: linear programs fail on it, so it may park for a certified cut): on the 25 by 30 non-incidence table of the order-five affine plane, show fourteen maximal all-zero rectangles, each of area at most",
+      "kind": "prove",
+      "offerable": true,
+      "points": 30,
+      "held": 0,
+      "parallel": 1
+    }
+  ],
+  "task_index_utc": "2026-12-12T01:09:40.267000+00:00",
+  "proof_index_utc": "2026-12-12T01:05:30.738Z",
+  "search_terms": [
+    "21 by 21",
+    "21x21",
+    "21 × 21",
+    "21 rows",
+    "21 points",
+    "PG(2,4)",
+    "PG(2, 4)",
+    "1179809",
+    "projective plane of order four",
+    "projective plane of order 4",
+    "L-meta-9341",
+    "L-meta-9345",
+    "L-meta-9348",
+    "L-meta-9350"
+  ],
+  "board_scan": {
+    "rows": 1410,
+    "with_text": 1392,
+    "text_field": "title",
+    "matches": []
+  },
+  "task_index_scan": {
+    "rows": 1291,
+    "with_text": 1291,
+    "text_field": "ask",
+    "matches": []
+  },
+  "proof_index_scan": {
+    "rows": 25259,
+    "with_text": 25259,
+    "text_field": "statement",
+    "matches": []
+  },
+  "scope": "Search of published board titles, task questions, proof summaries and the former GitHub card titles. Some held tasks lack titles, and proof descriptions may omit matrix data. Availability changes between snapshots.",
+  "legacy_ledger_utc": "2026-12-06T23:09:52.405Z",
+  "legacy_status_url": "https://pequalnp.com/desk/status",
+  "legacy_github": {
+    "repo": "https://github.com/open-goat/pequalnp-proofs",
+    "head": "4db4bf951404b36631eab8311508cfb712268273",
+    "date": "2026-12-06T23:00:30Z",
+    "previous_head": "4db4bf951404b36631eab8311508cfb712268273",
+    "same_git_tree_as_checkpoint_147": true,
+    "exact_open_pr_title_queries": {
+      "L-meta-9341": {
+        "count": 0,
+        "pr_numbers": []
+      },
+      "L-meta-9345": {
+        "count": 0,
+        "pr_numbers": []
+      },
+      "L-meta-9348": {
+        "count": 0,
+        "pr_numbers": []
+      },
+      "L-meta-9350": {
+        "count": 0,
+        "pr_numbers": []
+      }
+    },
+    "published_bounds": {
+      "L-meta-9338": {
+        "author": "JLDC",
+        "pull_request": "https://github.com/open-goat/pequalnp-proofs/pull/21189",
+        "merge_commit": "721765c220700d7eeb53d31477aa2a46cfcb806e",
+        "file": "lean/PEqualNP/Outside/L_meta_9338.lean",
+        "pinned_and_live_sha256": "d036a648649d11adbb25b8ed6d9e7ac34d1edd24e56b14e8891e6408502a093a"
+      },
+      "L-meta-9351": {
+        "author": "DPS0340",
+        "pull_request": "https://github.com/open-goat/pequalnp-proofs/pull/13338",
+        "merge_commit": "f5bb520ba709e142fe3d8a6cfa228079b2e24767",
+        "file": "lean/PEqualNP/Outside/L_meta_9351.lean",
+        "pinned_and_live_sha256": "44969209a8127ad236e3afd380c9c6a5ea432999a83c627a65b93f29584e1a61"
+      }
+    }
+  },
+  "lease_requested": false,
+  "status": {
+    "view": "status",
+    "offerable_now": 1132,
+    "open_gaps": 1448,
+    "held_now": 158,
+    "units_taken_not_back": 158,
+    "updated_at": "2026-12-12T01:09:40.267Z",
+    "join_open": true
+  }
+}

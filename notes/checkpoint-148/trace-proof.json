@@ -1,0 +1,59 @@
+{
+  "RankBound": {
+    "sha256": "671dc8e08a5c413596f2328526b31f8d90e79f45e7b992d433afa9e073901456",
+    "declarations": [
+      "Checkpoint141.boardGram",
+      "Checkpoint141.oneArea",
+      "Checkpoint141.twoLargeAreas",
+      "Checkpoint141.boardProduct",
+      "Checkpoint141.boardDifference",
+      "Checkpoint141.boardEnergy",
+      "Checkpoint141.entryCost",
+      "Checkpoint141.rankArea",
+      "Checkpoint141.listRankArea",
+      "Checkpoint141.thirteenArea",
+      "Checkpoint141.fourteenArea"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "ShapeConcentration": {
+    "sha256": "cc9fc1ca135b4b5c62a482d6864e0aad6d5661098c6e08c25b64c08337bc01ec",
+    "declarations": [
+      "Checkpoint142.Concentration.rowOverlap",
+      "Checkpoint142.Concentration.fourteenEveryRow",
+      "Checkpoint142.Concentration.pairsWhenAtMostThree",
+      "Checkpoint142.Concentration.fourteenProfile",
+      "Checkpoint142.Concentration.listFourteenTriple",
+      "Checkpoint142.Concentration.overlapMoment",
+      "Checkpoint142.Concentration.twoMaximumPairs",
+      "Checkpoint142.Concentration.thirteenTriple",
+      "Checkpoint142.Concentration.fourteenTriple"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "ShiftedTrace": {
+    "sha256": "171760e8e4212dfbeedb4737f339fcc0cf13bf07eb29051f4e24e610b53f3ec8",
+    "declarations": [
+      "Checkpoint148.shiftedMoment",
+      "Checkpoint148.fourteenMultiple",
+      "Checkpoint148.fourteenExcess",
+      "Checkpoint148.fourteenProfile"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  }
+}
