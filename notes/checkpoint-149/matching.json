@@ -1,0 +1,541 @@
+{
+  "weight_sha256": "16cd20b81a08956f37201437ebb07b21c754440328e1f3599c39bfc862f146e4",
+  "matching_checks": [
+    {
+      "size": 3,
+      "containing_first": 5670,
+      "physical_matchings": 635040,
+      "classes": 11,
+      "roots": [
+        {
+          "cell_ids": [
+            0,
+            50,
+            102
+          ],
+          "anchored_orbit": 1080,
+          "stabilizer": 2,
+          "required_common": 1,
+          "common_margin": 129474,
+          "candidate_maxima": 0,
+          "fixed_margins": []
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            104
+          ],
+          "anchored_orbit": 1080,
+          "stabilizer": 2,
+          "required_common": 1,
+          "common_margin": 170719,
+          "candidate_maxima": 23,
+          "fixed_margins": [
+            374693,
+            545558,
+            494990,
+            503431,
+            472526,
+            486463,
+            442695,
+            497792,
+            525325,
+            515502,
+            434871,
+            393291
+          ]
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            105
+          ],
+          "anchored_orbit": 540,
+          "stabilizer": 4,
+          "required_common": 1,
+          "common_margin": 213634,
+          "candidate_maxima": 18,
+          "fixed_margins": [
+            454430,
+            475099,
+            410533,
+            445992,
+            480075
+          ]
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            106
+          ],
+          "anchored_orbit": 540,
+          "stabilizer": 4,
+          "required_common": 1,
+          "common_margin": 139194,
+          "candidate_maxima": 10,
+          "fixed_margins": [
+            448491,
+            489260,
+            426428
+          ]
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            109
+          ],
+          "anchored_orbit": 1080,
+          "stabilizer": 2,
+          "required_common": 1,
+          "common_margin": 198953,
+          "candidate_maxima": 0,
+          "fixed_margins": []
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            110
+          ],
+          "anchored_orbit": 360,
+          "stabilizer": 6,
+          "required_common": 1,
+          "common_margin": 182142,
+          "candidate_maxima": 0,
+          "fixed_margins": []
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            118
+          ],
+          "anchored_orbit": 540,
+          "stabilizer": 4,
+          "required_common": 2,
+          "common_margin": 20091,
+          "candidate_maxima": 12,
+          "fixed_margins": [
+            496320,
+            483499,
+            525779,
+            495186
+          ]
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            125
+          ],
+          "anchored_orbit": 180,
+          "stabilizer": 12,
+          "required_common": 2,
+          "common_margin": 42574,
+          "candidate_maxima": 0,
+          "fixed_margins": []
+        },
+        {
+          "cell_ids": [
+            0,
+            55,
+            118
+          ],
+          "anchored_orbit": 180,
+          "stabilizer": 12,
+          "required_common": 2,
+          "common_margin": 18296,
+          "candidate_maxima": 42,
+          "fixed_margins": [
+            496502,
+            470774,
+            367617,
+            480982,
+            516759
+          ]
+        },
+        {
+          "cell_ids": [
+            0,
+            55,
+            219
+          ],
+          "anchored_orbit": 45,
+          "stabilizer": 48,
+          "required_common": 2,
+          "common_margin": 20304,
+          "candidate_maxima": 0,
+          "fixed_margins": []
+        },
+        {
+          "cell_ids": [
+            0,
+            55,
+            220
+          ],
+          "anchored_orbit": 45,
+          "stabilizer": 48,
+          "required_common": 2,
+          "common_margin": 104,
+          "candidate_maxima": 6,
+          "fixed_margins": [
+            352995
+          ]
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "containing_first": 39630,
+      "physical_matchings": 3328920,
+      "classes": 31,
+      "roots": [
+        {
+          "cell_ids": [
+            0,
+            50,
+            102,
+            122
+          ],
+          "anchored_orbit": 1440,
+          "stabilizer": 2,
+          "margin": 123066
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            102,
+            123
+          ],
+          "anchored_orbit": 360,
+          "stabilizer": 8,
+          "margin": 144708
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            102,
+            125
+          ],
+          "anchored_orbit": 2880,
+          "stabilizer": 1,
+          "margin": 145307
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            102,
+            126
+          ],
+          "anchored_orbit": 2880,
+          "stabilizer": 1,
+          "margin": 149949
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            102,
+            185
+          ],
+          "anchored_orbit": 2880,
+          "stabilizer": 1,
+          "margin": 140646
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            102,
+            187
+          ],
+          "anchored_orbit": 1440,
+          "stabilizer": 2,
+          "margin": 136450
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            102,
+            190
+          ],
+          "anchored_orbit": 2880,
+          "stabilizer": 1,
+          "margin": 142421
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            102,
+            204
+          ],
+          "anchored_orbit": 1440,
+          "stabilizer": 2,
+          "margin": 133785
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            102,
+            234
+          ],
+          "anchored_orbit": 2880,
+          "stabilizer": 1,
+          "margin": 150518
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            102,
+            238
+          ],
+          "anchored_orbit": 1440,
+          "stabilizer": 2,
+          "margin": 158856
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            102,
+            270
+          ],
+          "anchored_orbit": 1440,
+          "stabilizer": 2,
+          "margin": 151171
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            104,
+            155
+          ],
+          "anchored_orbit": 720,
+          "stabilizer": 4,
+          "margin": 165236
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            104,
+            171
+          ],
+          "anchored_orbit": 2880,
+          "stabilizer": 1,
+          "margin": 144445
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            104,
+            190
+          ],
+          "anchored_orbit": 2880,
+          "stabilizer": 1,
+          "margin": 134930
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            104,
+            311
+          ],
+          "anchored_orbit": 720,
+          "stabilizer": 4,
+          "margin": 136552
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            104,
+            316
+          ],
+          "anchored_orbit": 1440,
+          "stabilizer": 2,
+          "margin": 168043
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            105,
+            172
+          ],
+          "anchored_orbit": 1440,
+          "stabilizer": 2,
+          "margin": 133816
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            105,
+            174
+          ],
+          "anchored_orbit": 720,
+          "stabilizer": 4,
+          "margin": 120403
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            105,
+            269
+          ],
+          "anchored_orbit": 720,
+          "stabilizer": 4,
+          "margin": 150388
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            106,
+            118
+          ],
+          "anchored_orbit": 720,
+          "stabilizer": 4,
+          "margin": 111505
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            106,
+            126
+          ],
+          "anchored_orbit": 720,
+          "stabilizer": 4,
+          "margin": 139772
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            106,
+            206
+          ],
+          "anchored_orbit": 360,
+          "stabilizer": 8,
+          "margin": 114127
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            109,
+            118
+          ],
+          "anchored_orbit": 1440,
+          "stabilizer": 2,
+          "margin": 141408
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            109,
+            200
+          ],
+          "anchored_orbit": 720,
+          "stabilizer": 4,
+          "margin": 149446
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            109,
+            267
+          ],
+          "anchored_orbit": 480,
+          "stabilizer": 6,
+          "margin": 167444
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            110,
+            125
+          ],
+          "anchored_orbit": 480,
+          "stabilizer": 6,
+          "margin": 164652
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            118,
+            202
+          ],
+          "anchored_orbit": 720,
+          "stabilizer": 4,
+          "margin": 158804
+        },
+        {
+          "cell_ids": [
+            0,
+            50,
+            118,
+            266
+          ],
+          "anchored_orbit": 240,
+          "stabilizer": 12,
+          "margin": 149220
+        },
+        {
+          "cell_ids": [
+            0,
+            55,
+            118,
+            142
+          ],
+          "anchored_orbit": 240,
+          "stabilizer": 12,
+          "margin": 172108
+        },
+        {
+          "cell_ids": [
+            0,
+            55,
+            219,
+            333
+          ],
+          "anchored_orbit": 15,
+          "stabilizer": 192,
+          "margin": 298736
+        },
+        {
+          "cell_ids": [
+            0,
+            55,
+            220,
+            332
+          ],
+          "anchored_orbit": 15,
+          "stabilizer": 192,
+          "margin": 159144
+        }
+      ]
+    }
+  ]
+}

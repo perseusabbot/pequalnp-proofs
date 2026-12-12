@@ -1,0 +1,47 @@
+{
+  "shift": 294,
+  "tilts": [
+    -24,
+    -22,
+    -20,
+    -18,
+    -16,
+    -14,
+    -12,
+    -10,
+    -8,
+    -6,
+    -4,
+    -2,
+    0
+  ],
+  "checks": [
+    {
+      "area": 399,
+      "maxima": 1,
+      "tested_excess_pair_cap": 6,
+      "square_profiles": 2354,
+      "residue_profiles": 76,
+      "oriented_multisets": 26,
+      "minimum_margin": 1510
+    },
+    {
+      "area": 405,
+      "maxima": 2,
+      "tested_excess_pair_cap": 5,
+      "square_profiles": 1996,
+      "residue_profiles": 58,
+      "oriented_multisets": 52,
+      "minimum_margin": 3607
+    },
+    {
+      "area": 406,
+      "maxima": 2,
+      "tested_excess_pair_cap": 5,
+      "square_profiles": 3194,
+      "residue_profiles": 111,
+      "oriented_multisets": 33,
+      "minimum_margin": 1190
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "members_fitting_maxima": 0,
+    "tested_excess_pair_cap": 7,
+    "area_through": 392,
+    "square_profiles": 1851,
+    "surviving_areas": [
+      {
+        "area": 390,
+        "shift": 279,
+        "tilt": 0,
+        "profiles": 1,
+        "profile_pairs": 1,
+        "smallest_margin": 13400
+      },
+      {
+        "area": 391,
+        "shift": 279,
+        "tilt": 0,
+        "profiles": 8,
+        "profile_pairs": 36,
+        "smallest_margin": 6596
+      },
+      {
+        "area": 392,
+        "shift": 280,
+        "tilt": 0,
+        "profiles": 18,
+        "profile_pairs": 171,
+        "smallest_margin": 2670
+      }
+    ]
+  },
+  {
+    "members_fitting_maxima": 1,
+    "tested_excess_pair_cap": 6,
+    "area_through": 398,
+    "square_profiles": 2650,
+    "surviving_areas": [
+      {
+        "area": 395,
+        "shift": 282,
+        "tilt": 0,
+        "profiles": 3,
+        "profile_pairs": 6,
+        "smallest_margin": 13999
+      },
+      {
+        "area": 396,
+        "shift": 283,
+        "tilt": 0,
+        "profiles": 8,
+        "profile_pairs": 36,
+        "smallest_margin": 9866
+      },
+      {
+        "area": 397,
+        "shift": 284,
+        "tilt": 0,
+        "profiles": 22,
+        "profile_pairs": 253,
+        "smallest_margin": 4660
+      },
+      {
+        "area": 398,
+        "shift": 284,
+        "tilt": 0,
+        "profiles": 42,
+        "profile_pairs": 903,
+        "smallest_margin": 1860
+      }
+    ]
+  },
+  {
+    "members_fitting_maxima": 2,
+    "tested_excess_pair_cap": 5,
+    "area_through": 404,
+    "square_profiles": 2251,
+    "surviving_areas": [
+      {
+        "area": 399,
+        "shift": 285,
+        "tilt": 0,
+        "profiles": 2,
+        "profile_pairs": 3,
+        "smallest_margin": 21456
+      },
+      {
+        "area": 400,
+        "shift": 286,
+        "tilt": 0,
+        "profiles": 2,
+        "profile_pairs": 3,
+        "smallest_margin": 17092
+      },
+      {
+        "area": 401,
+        "shift": 286,
+        "tilt": 0,
+        "profiles": 4,
+        "profile_pairs": 10,
+        "smallest_margin": 11836
+      },
+      {
+        "area": 402,
+        "shift": 287,
+        "tilt": 0,
+        "profiles": 8,
+        "profile_pairs": 36,
+        "smallest_margin": 8496
+      },
+      {
+        "area": 403,
+        "shift": 288,
+        "tilt": 0,
+        "profiles": 17,
+        "profile_pairs": 153,
+        "smallest_margin": 4816
+      },
+      {
+        "area": 404,
+        "shift": 294,
+        "tilt": -14,
+        "profiles": 30,
+        "profile_pairs": 465,
+        "smallest_margin": 5609
+      }
+    ]
+  }
+]

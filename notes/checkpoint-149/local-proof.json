@@ -1,0 +1,89 @@
+{
+  "Pivot": {
+    "sha256": "d7330b1af032622deda86e02365e46fc26f550aca618c87429ff5bad727f7bf4",
+    "checked_declarations": [
+      "Checkpoint149.lower"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "Board": {
+    "sha256": "f63fd5c50ccfc9dc6317e99704b884aa4da20e2e431fbd0a6ef64aedb837df00",
+    "checked_declarations": [
+      "Checkpoint149.misses",
+      "Checkpoint149.liftBack"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "Motions": {
+    "sha256": "f2b521353591766ec841ba678026447af9bf6f08351fee72b7350c736cbfb3c3",
+    "checked_declarations": [
+      "Checkpoint149.firstReduces",
+      "Checkpoint149.secondReduces"
+    ],
+    "axioms": [
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "PairData": {
+    "sha256": "311be5ce8d383e6f52286e041a6b9ea762549376beff58aabff2f4cee51d96f0",
+    "checked_declarations": [
+      "Checkpoint149.oneCrossWitness",
+      "Checkpoint149.twoCrossWitness",
+      "Checkpoint149.singleLineWitness",
+      "Checkpoint149.clearAWitness",
+      "Checkpoint149.clearBWitness"
+    ],
+    "axioms": [
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "PairBounds": {
+    "sha256": "cf1077876b9b832ac3546b749b5cfc7b5aa9879b9d704c2f23296ebe3ce1de01",
+    "checked_declarations": [
+      "Checkpoint149.pairBound",
+      "Checkpoint149.oneForbidden"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "PeakData": {
+    "sha256": "1f68a62cf93317654494397f2ffa40e034df03d131ccadd71b7aa16e7d4b4497",
+    "checked_declarations": [
+      "Checkpoint149.peakWitness"
+    ],
+    "axioms": [
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "PeakBound": {
+    "sha256": "4a8edc4bf57d742a45bb39b5ecfc8117092c659c41ddddd53be622ed761e1a77",
+    "checked_declarations": [
+      "Checkpoint149.singleBound",
+      "Checkpoint149.fourteenAtMostSix",
+      "Checkpoint149.sixLimitsNeighbor"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  }
+}

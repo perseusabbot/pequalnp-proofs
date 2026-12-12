@@ -1,0 +1,138 @@
+[
+  {
+    "area": 400,
+    "maxima": 1,
+    "tested_excess_pair_cap": 6,
+    "square_profiles": 3775,
+    "residue_profiles": 142,
+    "shift": 287,
+    "tests": [
+      {
+        "common_rows": 0,
+        "margins_by_number_of_width_seven": {
+          "5": 6345,
+          "6": 6037,
+          "7": 6037,
+          "8": 6345
+        },
+        "smallest_margin": 6037
+      }
+    ]
+  },
+  {
+    "area": 407,
+    "maxima": 2,
+    "tested_excess_pair_cap": 5,
+    "square_profiles": 4305,
+    "residue_profiles": 180,
+    "shift": 292,
+    "tests": [
+      {
+        "common_rows": 0,
+        "margins_by_number_of_width_seven": {
+          "2": 12978,
+          "3": 5516,
+          "4": 4313,
+          "5": 4470,
+          "6": 5228,
+          "7": 5355,
+          "8": 6023
+        },
+        "smallest_margin": 4313
+      },
+      {
+        "common_rows": 1,
+        "margins_by_number_of_width_seven": {
+          "3": 4140,
+          "4": 3950,
+          "5": 3746,
+          "6": 4335,
+          "7": 4623,
+          "8": 7754
+        },
+        "smallest_margin": 3746
+      },
+      {
+        "common_rows": 2,
+        "margins_by_number_of_width_seven": {
+          "3": 3984,
+          "4": 3328,
+          "5": 2907,
+          "6": 3586,
+          "7": 7819
+        },
+        "smallest_margin": 2907
+      },
+      {
+        "common_rows": 3,
+        "margins_by_number_of_width_seven": {
+          "3": 4103,
+          "4": 3467,
+          "5": 2832,
+          "6": 2960
+        },
+        "smallest_margin": 2832
+      }
+    ]
+  },
+  {
+    "area": 408,
+    "maxima": 2,
+    "tested_excess_pair_cap": 5,
+    "square_profiles": 6380,
+    "residue_profiles": 317,
+    "shift": 292,
+    "tests": [
+      {
+        "common_rows": 0,
+        "margins_by_number_of_width_seven": {
+          "4": 2570,
+          "5": 1770,
+          "6": 2628,
+          "7": 1770,
+          "8": 2570
+        },
+        "smallest_margin": 1770
+      },
+      {
+        "common_rows": 1,
+        "margins_by_number_of_width_seven": {
+          "3": 1973,
+          "4": 1901,
+          "5": 1570,
+          "6": 1322,
+          "7": 1570,
+          "8": 1901,
+          "9": 1973
+        },
+        "smallest_margin": 1322
+      },
+      {
+        "common_rows": 2,
+        "margins_by_number_of_width_seven": {
+          "3": 1663,
+          "4": 668,
+          "5": 449,
+          "6": 988,
+          "7": 449,
+          "8": 668,
+          "9": 1663
+        },
+        "smallest_margin": 449
+      },
+      {
+        "common_rows": 3,
+        "margins_by_number_of_width_seven": {
+          "3": 37,
+          "4": 698,
+          "5": 610,
+          "6": 198,
+          "7": 610,
+          "8": 698,
+          "9": 37
+        },
+        "smallest_margin": 37
+      }
+    ]
+  }
+]

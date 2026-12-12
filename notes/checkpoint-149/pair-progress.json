@@ -1,11 +1,11 @@
 {
   "total": 400,
   "previous_exclusions": 277,
-  "new_exclusions": 96,
-  "excluded": 373,
-  "remaining": 27,
-  "complete_physical_pairs": 840,
-  "new_nodes": 7135500,
+  "new_exclusions": 113,
+  "excluded": 390,
+  "remaining": 10,
+  "complete_physical_pairs": 4200,
+  "new_nodes": 18658320,
   "roots": [
     {
       "pair_class": 0,
@@ -17,24 +17,15 @@
       "physical_pairs": 6048,
       "total": 140,
       "previous_open": 42,
-      "new_exclusions": 28,
-      "new_nodes": 2916243,
-      "remaining": 14,
+      "new_exclusions": 37,
+      "new_nodes": 10351829,
+      "remaining": 5,
       "open_marks": [
-        1452,
-        1835,
         1842,
-        1861,
-        2463,
-        2498,
-        2535,
         2587,
         4746,
         4787,
-        4828,
-        5038,
-        7323,
-        7330
+        7323
       ]
     },
     {
@@ -47,13 +38,10 @@
       "physical_pairs": 3360,
       "total": 104,
       "previous_open": 31,
-      "new_exclusions": 29,
-      "new_nodes": 1307832,
-      "remaining": 2,
-      "open_marks": [
-        2780,
-        5429
-      ]
+      "new_exclusions": 31,
+      "new_nodes": 2004966,
+      "remaining": 0,
+      "open_marks": []
     },
     {
       "pair_class": 2,
@@ -65,17 +53,11 @@
       "physical_pairs": 3780,
       "total": 125,
       "previous_open": 40,
-      "new_exclusions": 29,
-      "new_nodes": 2316277,
-      "remaining": 11,
+      "new_exclusions": 35,
+      "new_nodes": 5706377,
+      "remaining": 5,
       "open_marks": [
-        253,
-        766,
-        807,
-        1890,
-        1952,
         2183,
-        9785,
         10421,
         11266,
         11272,
