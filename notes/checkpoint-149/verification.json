@@ -1,0 +1,104 @@
+{
+  "verified_utc": "2026-12-12T02:24:47.077538+00:00",
+  "source": "https://github.com/perseusabbot/pequalnp-proofs",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "compiler": "g++ 14.2.0",
+    "lean": "4.36.0",
+    "upstream": "501dda8586110abcaebe0ea32060309d020bb2ee"
+  },
+  "scope": "All 221 recorded searches for exactly two maxima, the 169 direct decisions, new Lean modules, integer and rational checks. Earlier results on other branches are inherited. Search decisions are computational.",
+  "fresh_checkouts": [
+    "0b4d7f7541877718f549558653479ce0d80918e2",
+    "301c6b0d9525e8e78618cea8c7891165b4672289"
+  ],
+  "summary_commit": "301c6b0d9525e8e78618cea8c7891165b4672289",
+  "marks_excluded": 390,
+  "marks_open": 10,
+  "tree_replays": [
+    {
+      "source_commit": "0b4d7f7541877718f549558653479ce0d80918e2",
+      "program": "pair_check.py --jobs 2",
+      "trees": 96,
+      "nodes": 7135500
+    },
+    {
+      "source_commit": "0b4d7f7541877718f549558653479ce0d80918e2",
+      "program": "Same prepare, compile_engine, controls and query functions on the 17 additional inputs. Every output row matched the journal in the second checkout.",
+      "trees": 17,
+      "nodes": 11522820
+    },
+    {
+      "source_commit": "301c6b0d9525e8e78618cea8c7891165b4672289",
+      "program": "../checkpoint-148/pair_trees.py --jobs 4",
+      "trees": 108,
+      "nodes": 5445666
+    }
+  ],
+  "total_nodes": 24103986,
+  "inventory": "pair_check.py --audit-only on second checkout",
+  "reports": [
+    {
+      "source_commit": "0b4d7f7541877718f549558653479ce0d80918e2",
+      "program": "local_proof.py",
+      "matched": "local-proof.json",
+      "sha256": "125eb07d144cb4f59a71249afe4c2c1d5e562255fef4fa2bf86bd4e4c2bc745c"
+    },
+    {
+      "source_commit": "0b4d7f7541877718f549558653479ce0d80918e2",
+      "program": "five_hits.py",
+      "matched": "five-hits.json",
+      "sha256": "53e0efb4f95a4a89a62a6df90b875526066203a3991adae0c01ef24bbbe39c09"
+    },
+    {
+      "source_commit": "0b4d7f7541877718f549558653479ce0d80918e2",
+      "program": "five_pairs.py",
+      "matched": "five-pairs.json",
+      "sha256": "e85896f06df084845982c013f2d84ae4bae1d53fe4e0e97c26ffefacf727a197"
+    },
+    {
+      "source_commit": "0b4d7f7541877718f549558653479ce0d80918e2",
+      "program": "fixed_mark.py",
+      "matched": "fixed-mark.json",
+      "sha256": "f3ad592a341a018b55244d0924bc0a6976f80ea78e31ab03a8857523594d0e9e"
+    },
+    {
+      "source_commit": "0b4d7f7541877718f549558653479ce0d80918e2",
+      "program": "controls.py",
+      "matched": "controls.json",
+      "sha256": "7875fd6c64d2f505a9d4cef506518cb72fe3b57e39f55a4c483ff738a789113a"
+    },
+    {
+      "source_commit": "301c6b0d9525e8e78618cea8c7891165b4672289",
+      "program": "matching.py",
+      "matched": "matching.json",
+      "sha256": "d1656fd9e6d983f202bb67c5d0da980678aad143717e88b8a8a96fc66a57e788"
+    },
+    {
+      "source_commit": "301c6b0d9525e8e78618cea8c7891165b4672289",
+      "program": "local_examples.py",
+      "matched": "local-examples.json",
+      "sha256": "73efdbaa7da68fb1b0c565f8e421e42a3572763ad61c3ce33cce72fb79de7fcc"
+    },
+    {
+      "source_commit": "301c6b0d9525e8e78618cea8c7891165b4672289",
+      "program": "original.py",
+      "matched": "original.json",
+      "sha256": "c2850bb18cb0468db19793789fd6e2cc4536e4b29b61322073c81cf3666e2c5a"
+    },
+    {
+      "source_commit": "301c6b0d9525e8e78618cea8c7891165b4672289",
+      "program": "tilt.py",
+      "matched": "tilt.json",
+      "sha256": "bf26934f6dd9e01cae7c35022ac098d2e90d7877773b9e72404408d338073658"
+    },
+    {
+      "source_commit": "301c6b0d9525e8e78618cea8c7891165b4672289",
+      "program": "profiled.py",
+      "matched": "profiled.json",
+      "sha256": "f60b52cca9daeebbd5ac82d67f71c2cdf6f71f98350097d3c2ec5c2a90435708"
+    }
+  ]
+}
