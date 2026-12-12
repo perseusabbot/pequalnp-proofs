@@ -1,0 +1,73 @@
+{
+  "stabilizer": 720,
+  "single": {
+    "tight": 770,
+    "tight_maxima": 90,
+    "positive": 285,
+    "states_by_depth": [
+      [
+        1,
+        90
+      ],
+      [
+        2,
+        180
+      ]
+    ],
+    "upper_bound": 6
+  },
+  "pairs": [
+    {
+      "second": [
+        1,
+        2
+      ],
+      "orbit": 120,
+      "forbidden_crossings": 1,
+      "unit": 3,
+      "demand": 15,
+      "ordinary_cap": 3,
+      "maximum_cap": 3,
+      "upper_bound": 9
+    },
+    {
+      "second": [
+        17,
+        0
+      ],
+      "orbit": 20,
+      "forbidden_crossings": 2,
+      "unit": 386,
+      "demand": 2871,
+      "ordinary_cap": 477,
+      "maximum_cap": 503,
+      "upper_bound": 9
+    },
+    {
+      "second": [
+        3,
+        4
+      ],
+      "orbit": 120,
+      "forbidden_crossings": 0,
+      "unit": 106,
+      "demand": 2175,
+      "ordinary_cap": 241,
+      "maximum_cap": 277,
+      "upper_bound": 11
+    },
+    {
+      "second": [
+        8,
+        2
+      ],
+      "orbit": 45,
+      "forbidden_crossings": 0,
+      "unit": 288,
+      "demand": 5854,
+      "ordinary_cap": 654,
+      "maximum_cap": 730,
+      "upper_bound": 11
+    }
+  ]
+}

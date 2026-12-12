@@ -1,0 +1,120 @@
+[
+  {
+    "maxima": 0,
+    "area_cap": 392,
+    "tested_excess_pair_cap": 7,
+    "profiles": 1851,
+    "residue_survivors": 27,
+    "remaining_areas": [
+      {
+        "area": 390,
+        "shift": 279,
+        "profiles": 1,
+        "unordered_pairs": 1,
+        "smallest_margin": 13400
+      },
+      {
+        "area": 391,
+        "shift": 279,
+        "profiles": 8,
+        "unordered_pairs": 36,
+        "smallest_margin": 6596
+      },
+      {
+        "area": 392,
+        "shift": 280,
+        "profiles": 18,
+        "unordered_pairs": 171,
+        "smallest_margin": 2670
+      }
+    ]
+  },
+  {
+    "maxima": 1,
+    "area_cap": 398,
+    "tested_excess_pair_cap": 6,
+    "profiles": 2650,
+    "residue_survivors": 75,
+    "remaining_areas": [
+      {
+        "area": 395,
+        "shift": 282,
+        "profiles": 3,
+        "unordered_pairs": 6,
+        "smallest_margin": 14737
+      },
+      {
+        "area": 396,
+        "shift": 283,
+        "profiles": 8,
+        "unordered_pairs": 36,
+        "smallest_margin": 10714
+      },
+      {
+        "area": 397,
+        "shift": 284,
+        "profiles": 22,
+        "unordered_pairs": 253,
+        "smallest_margin": 4660
+      },
+      {
+        "area": 398,
+        "shift": 284,
+        "profiles": 42,
+        "unordered_pairs": 903,
+        "smallest_margin": 1860
+      }
+    ]
+  },
+  {
+    "maxima": 2,
+    "area_cap": 404,
+    "tested_excess_pair_cap": 5,
+    "profiles": 2251,
+    "residue_survivors": 63,
+    "remaining_areas": [
+      {
+        "area": 399,
+        "shift": 285,
+        "profiles": 2,
+        "unordered_pairs": 3,
+        "smallest_margin": 22621
+      },
+      {
+        "area": 400,
+        "shift": 286,
+        "profiles": 2,
+        "unordered_pairs": 3,
+        "smallest_margin": 18492
+      },
+      {
+        "area": 401,
+        "shift": 286,
+        "profiles": 4,
+        "unordered_pairs": 10,
+        "smallest_margin": 12372
+      },
+      {
+        "area": 402,
+        "shift": 287,
+        "profiles": 8,
+        "unordered_pairs": 36,
+        "smallest_margin": 8496
+      },
+      {
+        "area": 403,
+        "shift": 288,
+        "profiles": 17,
+        "unordered_pairs": 153,
+        "smallest_margin": 6082
+      },
+      {
+        "area": 404,
+        "shift": 289,
+        "profiles": 30,
+        "unordered_pairs": 465,
+        "smallest_margin": 862
+      }
+    ]
+  }
+]
