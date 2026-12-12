@@ -1,0 +1,137 @@
+{
+  "verified_utc": "2026-12-12T04:26:32.324505+00:00",
+  "source": "https://github.com/perseusabbot/pequalnp-proofs",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "compiler": "g++ 14.2.0",
+    "lean": "4.36.0",
+    "upstream": "501dda8586110abcaebe0ea32060309d020bb2ee"
+  },
+  "scope": "Every new search record regenerated from a fresh public checkout with matching counters. Prior checkpoints supply earlier decisions. Lean checks the area-dependent excess-pair implications. The searches are computational.",
+  "fresh_checkouts": [
+    "c1957c4e33ed03298e46469611ec1e05df6d7adb",
+    "6d1445477e32c55cd3d647b688cce9257cc86b56",
+    "595abbc808c1880e8885dc09b91e3d314f9eaed9",
+    "8038eebe6b8686932420d79b83c20f30a85cae6d",
+    "e7d8a48a818728755a684fa333980a017ad37a8e",
+    "249758fd6bb43df684ea5ed3b788f239dcee1f14"
+  ],
+  "total_new_nodes": 11748151,
+  "tree_replays": [
+    {
+      "source_commit": "c1957c4e33ed03298e46469611ec1e05df6d7adb",
+      "program": "pair.py --generate regenerated.tsv --jobs 3",
+      "matched": "pairs.tsv",
+      "sha256": "db08b2701f2c4ee6fea278e2cb4e1977bc15a24ce705fddb2bc7a43c14eff820",
+      "records": 10,
+      "nodes": 10330715
+    },
+    {
+      "source_commit": "595abbc808c1880e8885dc09b91e3d314f9eaed9",
+      "program": "companions.py --generate regenerated-1.tsv --jobs 3",
+      "matched": "companions.tsv",
+      "sha256": "868c2b620e4c651c212359b8667a498dfe5dc806572b5df4f18e06307e38bc7f",
+      "records": 16,
+      "nodes": 1050909
+    },
+    {
+      "source_commit": "8038eebe6b8686932420d79b83c20f30a85cae6d",
+      "program": "refine.py --generate regenerated-127.tsv --jobs 3",
+      "matched": "mark-127.tsv",
+      "sha256": "c575c7c07f13a61a2f1b3e99bc5e2a77f99294445b5be165834441690fe9eb79",
+      "records": 352,
+      "nodes": 246139
+    },
+    {
+      "source_commit": "e7d8a48a818728755a684fa333980a017ad37a8e",
+      "program": "remaining.py --generate regenerated-threshold.tsv --jobs 3",
+      "matched": "threshold.tsv",
+      "sha256": "b99803bdeee3848d6607912eb26e5c4e2f2b95ce6465a9a27998ad8661c4db08",
+      "records": 204,
+      "nodes": 120388
+    }
+  ],
+  "two_maxima": {
+    "direct": 169,
+    "inherited_searches": 221,
+    "new_searches": 10,
+    "marks_excluded": 400,
+    "marks_open": 0
+  },
+  "one_maximum": {
+    "direct": 5,
+    "full_searches": 11,
+    "restricted_searches": 5,
+    "additional_mark_excluded": 127,
+    "marks_open": 4,
+    "second_orbits_open": 1776
+  },
+  "reports": [
+    {
+      "source_commit": "6d1445477e32c55cd3d647b688cce9257cc86b56",
+      "program": "threshold_proof.py <upstream>",
+      "matched": "threshold-proof.json",
+      "sha256": "7db4fd9c2df6368ec9c6b6c37222c3a45513d6a94a6b521fdc88b8a12c6b7a69"
+    },
+    {
+      "source_commit": "6d1445477e32c55cd3d647b688cce9257cc86b56",
+      "program": "axis.py",
+      "matched": "axis.json",
+      "sha256": "6b1b49b810bed9e5db0cbb30a0fc0f86ec73609890811071a0a3f81f2912005b"
+    },
+    {
+      "source_commit": "6d1445477e32c55cd3d647b688cce9257cc86b56",
+      "program": "eight.py",
+      "matched": "eight.json",
+      "sha256": "1f1326d96f509f6b27675041b31ee14327de0b521b60987056413663d53dcfd4"
+    },
+    {
+      "source_commit": "6d1445477e32c55cd3d647b688cce9257cc86b56",
+      "program": "single.py",
+      "matched": "single.json",
+      "sha256": "a5e4731c95571ee6552730c90f073fb55c3586540fdf3a34d8f79b16c7098434"
+    },
+    {
+      "source_commit": "8038eebe6b8686932420d79b83c20f30a85cae6d",
+      "program": "area.py",
+      "matched": "area.json",
+      "sha256": "d362024f4fa8a07677d96586f9145e768af54b0fde27883498b74315196b7440"
+    },
+    {
+      "source_commit": "8038eebe6b8686932420d79b83c20f30a85cae6d",
+      "program": "seven.py",
+      "matched": "seven.json",
+      "sha256": "5e047e3f915dac2aac9df2a830f237c9c4ecffa425a8730c97d38995e2a0137b"
+    },
+    {
+      "source_commit": "e7d8a48a818728755a684fa333980a017ad37a8e",
+      "program": "tests.py",
+      "matched": "tests.json",
+      "sha256": "5f26787b7fce9d39108ac236b76ec404797d744e00961bcebf9d368d88c4d3fa"
+    },
+    {
+      "source_commit": "e7d8a48a818728755a684fa333980a017ad37a8e",
+      "program": "large.py",
+      "matched": "large.json",
+      "sha256": "b17707f60dc371cb97f54827cb61fc827bae025dcb305f6f3ef3fa11d988743e"
+    },
+    {
+      "source_commit": "249758fd6bb43df684ea5ed3b788f239dcee1f14",
+      "program": "anchor.py",
+      "matched": "anchor.json",
+      "sha256": "25dc0964edf44a4b80983178f5a000c55e21b8c750b99c0c9af91ef6ce73e5c3"
+    },
+    {
+      "source_commit": "249758fd6bb43df684ea5ed3b788f239dcee1f14",
+      "program": "anchored.py",
+      "matched": "anchored.json",
+      "sha256": "1744a113ec0fa0c8f675ef7d740b2a4bdf5fbb322a5711d9d7b80da8912561a6"
+    }
+  ],
+  "zero_maxima": {
+    "marks": 310,
+    "marks_open": 196
+  }
+}
