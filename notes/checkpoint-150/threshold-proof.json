@@ -1,0 +1,112 @@
+{
+  "RankBound": {
+    "sha256": "671dc8e08a5c413596f2328526b31f8d90e79f45e7b992d433afa9e073901456",
+    "declarations": [
+      "Checkpoint141.boardGram",
+      "Checkpoint141.oneArea",
+      "Checkpoint141.twoLargeAreas",
+      "Checkpoint141.boardProduct",
+      "Checkpoint141.boardDifference",
+      "Checkpoint141.boardEnergy",
+      "Checkpoint141.entryCost",
+      "Checkpoint141.rankArea",
+      "Checkpoint141.listRankArea",
+      "Checkpoint141.thirteenArea",
+      "Checkpoint141.fourteenArea"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "ShapeConcentration": {
+    "sha256": "cc9fc1ca135b4b5c62a482d6864e0aad6d5661098c6e08c25b64c08337bc01ec",
+    "declarations": [
+      "Checkpoint142.Concentration.rowOverlap",
+      "Checkpoint142.Concentration.fourteenEveryRow",
+      "Checkpoint142.Concentration.pairsWhenAtMostThree",
+      "Checkpoint142.Concentration.fourteenProfile",
+      "Checkpoint142.Concentration.listFourteenTriple",
+      "Checkpoint142.Concentration.overlapMoment",
+      "Checkpoint142.Concentration.twoMaximumPairs",
+      "Checkpoint142.Concentration.thirteenTriple",
+      "Checkpoint142.Concentration.fourteenTriple"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "ShiftedTrace": {
+    "sha256": "171760e8e4212dfbeedb4737f339fcc0cf13bf07eb29051f4e24e610b53f3ec8",
+    "declarations": [
+      "Checkpoint148.shiftedMoment",
+      "Checkpoint148.fourteenMultiple",
+      "Checkpoint148.fourteenExcess",
+      "Checkpoint148.fourteenProfile"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "Skew": {
+    "sha256": "b2bea0e290c3a60b0e2921472b4f69c7393d5222efa307f1b8c46c179cd9e22c",
+    "declarations": [
+      "Checkpoint150.skewTrace"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "Residue": {
+    "sha256": "4be524192099ab21d435605beaf1cafa2cc510c198041a7c1ed6a6ebe5996cdd",
+    "declarations": [
+      "Checkpoint150.skewCost",
+      "Checkpoint150.pairCost"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "Degree": {
+    "sha256": "424224439fb196d90cd3037fe21f0e457ceb08782d308ae25bf73e5f9bdd9b94",
+    "declarations": [
+      "Checkpoint150.degreeGap",
+      "Checkpoint150.appliedSkew",
+      "Checkpoint150.necessary"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  },
+  "Threshold": {
+    "sha256": "275d219e7c3512938036c7c937aa7317c1488d28fb5003508ce4c7aa5d78213e",
+    "declarations": [
+      "Checkpoint150.threshold",
+      "Checkpoint150.fourteenThresholds",
+      "Checkpoint150.fiveTriples"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "object_replayed": true
+  }
+}

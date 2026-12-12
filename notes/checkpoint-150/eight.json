@@ -1,0 +1,44 @@
+{
+  "trace_gap": 108768,
+  "impossible_sizes": 25392,
+  "fewer_than_three_free": 257550,
+  "remaining": [
+    {
+      "forced_column_counts": [
+        2,
+        2
+      ],
+      "antichains": 135
+    },
+    {
+      "forced_column_counts": [
+        2,
+        2,
+        3
+      ],
+      "antichains": 10500
+    },
+    {
+      "forced_column_counts": [
+        2,
+        3
+      ],
+      "antichains": 540
+    },
+    {
+      "forced_column_counts": [
+        2,
+        3,
+        3
+      ],
+      "antichains": 10500
+    },
+    {
+      "forced_column_counts": [
+        3,
+        3
+      ],
+      "antichains": 135
+    }
+  ]
+}
