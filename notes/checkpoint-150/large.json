@@ -1,0 +1,26 @@
+[
+  {
+    "smaller_members": 0,
+    "viable_oriented_multisets": 1,
+    "paired_scores": 1,
+    "minimum_gap": 70
+  },
+  {
+    "smaller_members": 1,
+    "viable_oriented_multisets": 1,
+    "paired_scores": 4,
+    "minimum_gap": 37
+  },
+  {
+    "smaller_members": 2,
+    "viable_oriented_multisets": 11,
+    "paired_scores": 62,
+    "minimum_gap": 10
+  },
+  {
+    "smaller_members": 3,
+    "viable_oriented_multisets": 1,
+    "paired_scores": 2,
+    "minimum_gap": 3
+  }
+]

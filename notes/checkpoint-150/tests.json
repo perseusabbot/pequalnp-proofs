@@ -1,0 +1,11 @@
+{
+  "basic": 6,
+  "marked": {
+    "positive": 296,
+    "negative": 184
+  },
+  "grouped": {
+    "positive": 12,
+    "negative": 12
+  }
+}
