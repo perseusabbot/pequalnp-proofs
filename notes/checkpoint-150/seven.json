@@ -1,0 +1,183 @@
+{
+  "initial": [
+    {
+      "missing": 4,
+      "free": 0,
+      "count": 6,
+      "area_cap": 246
+    },
+    {
+      "missing": 5,
+      "free": 0,
+      "count": 1246,
+      "area_cap": 222
+    },
+    {
+      "missing": 5,
+      "free": 1,
+      "count": 780,
+      "area_cap": 246
+    },
+    {
+      "missing": 5,
+      "free": 2,
+      "count": 60,
+      "area_cap": 264
+    },
+    {
+      "missing": 6,
+      "free": 0,
+      "count": 42540,
+      "area_cap": 198
+    },
+    {
+      "missing": 6,
+      "free": 1,
+      "count": 120780,
+      "area_cap": 222
+    },
+    {
+      "missing": 6,
+      "free": 2,
+      "count": 94230,
+      "area_cap": 246
+    },
+    {
+      "missing": 6,
+      "free": 3,
+      "count": 21000,
+      "area_cap": 267
+    },
+    {
+      "missing": 6,
+      "free": 4,
+      "count": 810,
+      "area_cap": null
+    }
+  ],
+  "column_pairs": 25920,
+  "cases": [
+    {
+      "masks": [
+        11,
+        21,
+        6,
+        6,
+        24,
+        24
+      ],
+      "free": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "joined": 0,
+      "repeat_conflict": 0,
+      "by_doubly_used_columns": {}
+    },
+    {
+      "masks": [
+        11,
+        5,
+        22,
+        22,
+        24,
+        24
+      ],
+      "free": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "joined": 0,
+      "repeat_conflict": 0,
+      "by_doubly_used_columns": {}
+    },
+    {
+      "masks": [
+        19,
+        13,
+        6,
+        10,
+        20,
+        24
+      ],
+      "free": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "joined": 0,
+      "repeat_conflict": 0,
+      "by_doubly_used_columns": {}
+    },
+    {
+      "masks": [
+        3,
+        13,
+        22,
+        26,
+        20,
+        24
+      ],
+      "free": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "joined": 96,
+      "repeat_conflict": 96,
+      "by_doubly_used_columns": {}
+    },
+    {
+      "masks": [
+        7,
+        7,
+        9,
+        18,
+        28,
+        28
+      ],
+      "free": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "joined": 1296,
+      "repeat_conflict": 0,
+      "by_doubly_used_columns": {
+        "0": 24,
+        "4": 1248,
+        "8": 24
+      }
+    },
+    {
+      "masks": [
+        3,
+        13,
+        21,
+        14,
+        22,
+        24
+      ],
+      "free": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "joined": 1296,
+      "repeat_conflict": 0,
+      "by_doubly_used_columns": {
+        "0": 24,
+        "2": 1248,
+        "4": 24
+      }
+    }
+  ]
+}
