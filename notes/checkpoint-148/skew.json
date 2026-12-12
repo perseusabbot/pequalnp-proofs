@@ -1,0 +1,307 @@
+[
+  {
+    "maxima": 0,
+    "area_cap": 392,
+    "tested_excess_pair_cap": 6,
+    "profiles": 0,
+    "residue_survivors": [],
+    "correction_tests": [],
+    "by_shape": []
+  },
+  {
+    "maxima": 1,
+    "area_cap": 400,
+    "tested_excess_pair_cap": 5,
+    "profiles": 50,
+    "residue_survivors": [
+      {
+        "area": 399,
+        "totals": [
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            20,
+            1
+          ]
+        ],
+        "slack_times_14": 735
+      },
+      {
+        "area": 399,
+        "totals": [
+          [
+            19,
+            21
+          ]
+        ],
+        "slack_times_14": 37674
+      },
+      {
+        "area": 400,
+        "totals": [
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            20,
+            2
+          ]
+        ],
+        "slack_times_14": 10302
+      },
+      {
+        "area": 400,
+        "totals": [
+          [
+            19,
+            20
+          ],
+          [
+            20,
+            1
+          ]
+        ],
+        "slack_times_14": 46968
+      }
+    ],
+    "correction_tests": [
+      {
+        "area": 399,
+        "row_min": 18,
+        "column_min": 18,
+        "cost_times_14": 15561,
+        "slack_times_14": 735
+      },
+      {
+        "area": 399,
+        "row_min": 18,
+        "column_min": 19,
+        "cost_times_14": 20748,
+        "slack_times_14": 735
+      },
+      {
+        "area": 399,
+        "row_min": 19,
+        "column_min": 18,
+        "cost_times_14": 0,
+        "slack_times_14": 37674
+      },
+      {
+        "area": 399,
+        "row_min": 19,
+        "column_min": 19,
+        "cost_times_14": 0,
+        "slack_times_14": 37674
+      },
+      {
+        "area": 400,
+        "row_min": 18,
+        "column_min": 18,
+        "cost_times_14": 10374,
+        "slack_times_14": 10302
+      },
+      {
+        "area": 400,
+        "row_min": 18,
+        "column_min": 19,
+        "cost_times_14": 15561,
+        "slack_times_14": 10302
+      },
+      {
+        "area": 400,
+        "row_min": 19,
+        "column_min": 18,
+        "cost_times_14": 0,
+        "slack_times_14": 46968
+      },
+      {
+        "area": 400,
+        "row_min": 19,
+        "column_min": 19,
+        "cost_times_14": 0,
+        "slack_times_14": 46968
+      }
+    ],
+    "by_shape": [
+      {
+        "area": 399,
+        "totals": [
+          [
+            19,
+            21
+          ]
+        ],
+        "reason": "too few rows can meet the single maximum"
+      },
+      {
+        "area": 400,
+        "totals": [
+          [
+            19,
+            20
+          ],
+          [
+            20,
+            1
+          ]
+        ],
+        "reason": "too few rows can meet the single maximum"
+      }
+    ]
+  },
+  {
+    "maxima": 2,
+    "area_cap": 408,
+    "tested_excess_pair_cap": 4,
+    "profiles": 164,
+    "residue_survivors": [],
+    "correction_tests": [],
+    "by_shape": []
+  },
+  {
+    "maxima": 3,
+    "area_cap": 416,
+    "tested_excess_pair_cap": 3,
+    "profiles": 120,
+    "residue_survivors": [
+      {
+        "area": 416,
+        "totals": [
+          [
+            16,
+            1
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "slack_times_14": 18756
+      },
+      {
+        "area": 416,
+        "totals": [
+          [
+            17,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            20,
+            19
+          ]
+        ],
+        "slack_times_14": 15732
+      },
+      {
+        "area": 416,
+        "totals": [
+          [
+            19,
+            4
+          ],
+          [
+            20,
+            17
+          ]
+        ],
+        "slack_times_14": 18168
+      }
+    ],
+    "correction_tests": [
+      {
+        "area": 416,
+        "row_min": 16,
+        "column_min": 16,
+        "cost_times_14": 0,
+        "slack_times_14": 18756
+      },
+      {
+        "area": 416,
+        "row_min": 16,
+        "column_min": 17,
+        "cost_times_14": 0,
+        "slack_times_14": 18756
+      },
+      {
+        "area": 416,
+        "row_min": 16,
+        "column_min": 19,
+        "cost_times_14": 0,
+        "slack_times_14": 18756
+      },
+      {
+        "area": 416,
+        "row_min": 17,
+        "column_min": 16,
+        "cost_times_14": 23205,
+        "slack_times_14": 15732
+      },
+      {
+        "area": 416,
+        "row_min": 17,
+        "column_min": 17,
+        "cost_times_14": 23205,
+        "slack_times_14": 15732
+      },
+      {
+        "area": 416,
+        "row_min": 17,
+        "column_min": 19,
+        "cost_times_14": 23205,
+        "slack_times_14": 15732
+      },
+      {
+        "area": 416,
+        "row_min": 19,
+        "column_min": 16,
+        "cost_times_14": 20748,
+        "slack_times_14": 18168
+      },
+      {
+        "area": 416,
+        "row_min": 19,
+        "column_min": 17,
+        "cost_times_14": 20748,
+        "slack_times_14": 18168
+      },
+      {
+        "area": 416,
+        "row_min": 19,
+        "column_min": 19,
+        "cost_times_14": 20748,
+        "slack_times_14": 18168
+      }
+    ],
+    "by_shape": [
+      {
+        "area": 416,
+        "totals": [
+          [
+            16,
+            1
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "reason": "the eleven area-28 rectangles cannot split equally by orientation"
+      }
+    ]
+  }
+]
