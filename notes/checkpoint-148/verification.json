@@ -1,0 +1,128 @@
+{
+  "verified_utc": "2026-12-12T01:39:24.152250+00:00",
+  "source": "https://github.com/perseusabbot/pequalnp-proofs",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "compiler": "g++ 14.2.0",
+    "lean": "4.36.0",
+    "upstream": "501dda8586110abcaebe0ea32060309d020bb2ee"
+  },
+  "scope": "New computations and their direct evidence, using the stated older theorems and reductions. The exhaustive searches are not formal Lean proofs.",
+  "new_tree_count": 1226,
+  "remaining_pair_cases": 123,
+  "public_replays": [
+    {
+      "source_commit": "adac936de4c7088cb1d2ff55641b45e9ebde0822",
+      "command": "python3 -B trace_proof.py \"$upstream\"",
+      "output_matches": "trace-proof.json"
+    },
+    {
+      "source_commit": "adac936de4c7088cb1d2ff55641b45e9ebde0822",
+      "command": "python3 -B two_exceptions.py --replay",
+      "result": "Full replay 715389 hole tests, 68675 profiles, 6151573 search states"
+    },
+    {
+      "source_commit": "adac936de4c7088cb1d2ff55641b45e9ebde0822",
+      "command": "python3 -B small_pair.py",
+      "result": "3394 representatives, 958234 hole tests, zero surviving profiles"
+    },
+    {
+      "source_commit": "7a14db684d2421802d13b68a4e9012c2d72b4ed2",
+      "command": "python3 -B fourteen.py --jobs 3 --generate /tmp/regenerated.tsv",
+      "result": "1523 trees regenerated",
+      "exact_match_to_trees_tsv": "632590c6de63c36748556fecdee8fed7020338b98bb7663a194280e309749dde"
+    },
+    {
+      "source_commit": "7a14db684d2421802d13b68a4e9012c2d72b4ed2",
+      "command": "python3 -B one_small.py",
+      "result": "264340 representatives, 2829 profiles, 168844 one-hole states, 94812 full-cover states"
+    },
+    {
+      "source_commit": "7a14db684d2421802d13b68a4e9012c2d72b4ed2",
+      "command": "python3 -B skew.py",
+      "output_matches": "skew.json"
+    },
+    {
+      "source_commit": "91796d4603e85d7397fccfccf55bb65d3faf7e47",
+      "command": "python3 -B two_maximum.py",
+      "result": "14028 maximum pairs in four classes with exact fractional optima, 400 marked cases, 231 open"
+    },
+    {
+      "source_commit": "91796d4603e85d7397fccfccf55bb65d3faf7e47",
+      "command": "python3 -B pair_trees.py --jobs 2",
+      "result": "108/108 trees repeated, 5445666 recorded nodes, 277/400 marked pair cases excluded"
+    },
+    {
+      "source_commit": "91796d4603e85d7397fccfccf55bb65d3faf7e47",
+      "command": "python3 -B search_controls.py",
+      "output_matches": "search-controls.json"
+    },
+    {
+      "source_commit": "91796d4603e85d7397fccfccf55bb65d3faf7e47",
+      "command": "python3 -B indicator.py",
+      "output_matches": "indicator.json"
+    },
+    {
+      "source_commit": "91796d4603e85d7397fccfccf55bb65d3faf7e47",
+      "command": "python3 -B multiplicity.py",
+      "output_matches": "multiplicity.json"
+    },
+    {
+      "source_commit": "ace8f615c2b27e6a0b9429ffe5aab16e80c28fa2",
+      "command": "python3 -B fourteen.py --reference --sample 64",
+      "result": "64/1523 trees repeated, 19765693 recorded nodes, 6863 marks across 776216 triples"
+    },
+    {
+      "source_commit": "ace8f615c2b27e6a0b9429ffe5aab16e80c28fa2",
+      "command": "python3 -B pair_trees.py --case 0 446",
+      "result": "EXCLUDED 0 446 40 931799 20318 18 0 15 3"
+    }
+  ],
+  "checked_files": {
+    "desk-refresh.json": "b5c810684767e62f3981115a58752200ed2f76373e9c3d61a254e59d50bb20a2",
+    "desk.json": "5284390a9ba702f7d78ebbb890ea83a38f6c349d5dc79306dec8e615723600e7",
+    "fourteen.json": "487667df989e61f9498df78532d3e00ab14d3ab3f9ef371f51ecc68aaf7e1c06",
+    "fourteen.py": "40f92e448437fbd249b127ff505c1b941b4531f8d24841012be2d07b36a44e4d",
+    "indicator.json": "700bbdbaf1e25d8288386705e607b448d8e268a939a2a80c8c738b87cf7995be",
+    "indicator.md": "b7c223158e502f00ed4c764351521f5e60b03ba3d229d997df53f3e995447c88",
+    "indicator.py": "6a5bd374ad5d33261393619d571e68744b2d4a9847a8155d2a316fa729fcebda",
+    "marked-search.md": "4ecc85103062dfa1530a448aab5a322efa84f43a3201aa5a2b5d61674f11166c",
+    "marked.cpp": "75ca30254f743cf6a147cb40f31195cbedfda1fa91f1e49a3815db983ec4e75a",
+    "multiplicity.json": "814412ff212fb2be66cec267e26af5383a2132fd85f5d420986636afc337738c",
+    "multiplicity.md": "814da2ed7b44e59fef2c37b7cdd397d54d1cf3c2908bf46ce97902b8b3bf48b1",
+    "multiplicity.py": "8cc342638b82534ee273497149585d7c2f20dd9c46952cf2b21090d892e7b742",
+    "one-small.json": "7f4913879b9cd02783d574c7f5e5f67f52adf9521f21df5b96024a742942e68b",
+    "one-small.md": "17d7160fbe52040e31a072d328f61c891de85d270f2245c52215ec3b06b6e1ce",
+    "one_small.cpp": "d90fa991fd7b82346dc3ddfca8d7e5ad3cd8538a7fcfd88ff8a0e62585603943",
+    "one_small.py": "ec2a5bc6cd0861111ba7b73f2ceef5f3e72ee1b8213dc7407944a2efdc0210a1",
+    "pair-progress.json": "28fdaa5f175a822c6d81cb061363a575f0fa5512668662fa6990971065fd54c2",
+    "pair-tree-weights.json.gz": "bd7d8487e8c81fe6bcd709e3be0bd12516c35e230f471fbb1538c3d6d8226883",
+    "pair-trees.tsv": "310c4827c3cb3bc38b9d8b618412fda9fcc1a2dbb13e6326e0c57c8479dc9f30",
+    "pair-weights.json": "af2ae6270cd9ede8c978d07db61faf3205b450dcc0792fd474983729feae7448",
+    "pair_trees.py": "f1bfac1f2ad5390f31f4155336d1f548c003a8bd647f8dd61befba305b7de397",
+    "search-controls.json": "ddaf19e2c45a8f9ec4d32cabfd71d01b40848cd13c986543d5cc2068069472c1",
+    "search_controls.py": "d08614b72720edda1b785c636fd971ea35047318cdc90279b950cb442261d553",
+    "shifted-trace.md": "22954da3c0ff3cc5d4c48db45ad11cda0d3fdb7d7f875bd2d8d4c64ee7aec3e7",
+    "skew.json": "5839ee29084691b44d2becf509049497078120ac69f2bf02475aeb247eb82e1a",
+    "skew.md": "061150f26eb5fbedeb8ddb30d5f76ffe33e5a1af01338fdd65c556be1d3cbfbf",
+    "skew.py": "13e9792afc426685699e97fad7d14df7dbc770f4375f355f7668fa386bf53b47",
+    "small-pair.json": "19147208a8916164e9148f5234b67ed23fc9c49812281fb197fe63c4f64e53cf",
+    "small_pair.py": "f7d7891ed94c2d4f201789b3d36624dbf6e7d99bcb51b9db5e585b8b3e038442",
+    "src/ShiftedTrace.lean": "171760e8e4212dfbeedb4737f339fcc0cf13bf07eb29051f4e24e610b53f3ec8",
+    "trace-proof.json": "ad0e372f5a2f354dcdcdeb264af55c2531570a9e64641a6c3451976f9a9f1179",
+    "trace_proof.py": "62126e2dd9fa29717a202258b2938356fc68480576b63619cab03d083e1c9781",
+    "tree-weights.json.gz": "21e2041993a57a30274da0a3179ac0b41ef028c3ebe2610adbae0218c222e3dc",
+    "trees.tsv": "632590c6de63c36748556fecdee8fed7020338b98bb7663a194280e309749dde",
+    "two-exceptions.json": "302d022e84c4e2f98d560ee9283b359df09720566d4abe1d4e45e637f0e70568",
+    "two-exceptions.md": "854e60a695ed3f67a8303315d79152f26fca29aab232641453971cf740c3c68f",
+    "two-maximum-duals.json.gz": "13a663bbedf707322752fb42f4244efc450fcc081125ee53a072b51c953031ba",
+    "two-maximum-fractions.json": "b7b2410cee1d2ef1ab0b8ee3c9babfa96cc0be8555a3be5f78448c278f1b02e0",
+    "two-maximum.json": "abef93bfe7f98dedfc1d0e8cef5b610e39d736a7597a9e812ccc13e2da91df75",
+    "two-maximum.md": "cf03159af74912b1041c842d05cb636044f71bb21a899f9ff51f8f23c4c901f5",
+    "two_exceptions.cpp": "7bada51dad21fa3af34c69cfec73cf2de1c62470250c9c0a7c79da57f2b48390",
+    "two_exceptions.py": "1ed50805fd8801f1d12e6d15bdd92d8d0bcce95d410c883870f238861e843a1c",
+    "two_maximum.py": "36a2f413c18dc1648f1ca97ec971d9533faa3e5e0fb9bb980f6067275b2efe2c"
+  }
+}
